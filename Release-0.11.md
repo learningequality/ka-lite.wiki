@@ -13,7 +13,7 @@ Augment KA Lite with translations, dubbed videos, and other internationalization
 ### High-level Plan ###
 
 * Implement "language packs", with special "language pack" updates, along with a basic command-line tool for downloading dubbed videos.
-* 
+* Implement the "language-switching toolbar", allowing single users to use a specific translation, or for administrators to set the installation-wide translation.
 
 ### Release criteria ###
 
