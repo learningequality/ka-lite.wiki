@@ -16,3 +16,5 @@ Implement 0.11 and 0.13, then disable features we don't feel are ready.
 * [**done**] Unit tests (central and distributed server) work in release mode.
 * Language pack downloads/updates provide subtitles only.
 
+Status: central server has been released; distributed server has not.
+
