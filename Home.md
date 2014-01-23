@@ -1,9 +1,17 @@
 Welcome to the ka-lite wiki!
 
-Currently, our development docs are mostly off-site:
+### Dev team resources: ###
+* Our [dev calendar](https://www.google.com/calendar/embed?src=bGVhcm5pbmdlcXVhbGl0eS5vcmdfdGU2cmpkdnBkMXJhbjNzamNtMnQ3dTd0YTRAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ), defining (online) dev meetings, deliverable dates, and milestones along the way.
+* Our [dev Google group](https://groups.google.com/a/learningequality.org/forum/#!forum/dev), where we send notifications and updates.
+* (coming soon!) Our dev roster, defining people, their areas of interest & expertise, and contact information.
+
+### Product resources: ###
+Currently, our docs about KA Lite and our codebase are mostly off-site:
 http://kalitewiki.learningequality.org/development
 
-Here, we are defining the upcoming releases, including purpose, timeline, goals, and release criteria.  Currently, we have 4 releases planned:
+### Current Deliverables ###
+
+Currently, we have 4 releases planned (check the calendar for scheduled dates):
 * [Release 0.10.3](https://github.com/learningequality/ka-lite/wiki/Release-0.10.3) - iterative release
 * [Release 0.11](https://github.com/learningequality/ka-lite/wiki/Release-0.11) - Internationalization
 * [Release 0.12](https://github.com/learningequality/ka-lite/wiki/Release-0.12) - Refactoring and community-building
