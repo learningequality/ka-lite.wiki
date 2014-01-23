@@ -11,3 +11,4 @@ Augment KA Lite with translations, dubbed videos, and other internationalization
 Implement "language packs", with special "language pack" updates, along with a basic command-line tool for downloading dubbed videos.
 
 ### Release criteria and status ###
+* 
