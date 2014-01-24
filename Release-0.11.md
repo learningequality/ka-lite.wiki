@@ -1,6 +1,6 @@
 ### Release Status ###
 
-_**Target release date**_: Mid-February, 2014
+_**Target release date**_: Mid-February, 2014 (Central server: January 31, 2014)
 
 _**Status**_: In active development
 
