@@ -12,15 +12,17 @@ Augment KA Lite with translations, dubbed videos, and other internationalization
 
 ### High-level Plan ###
 
-* Implement "language packs", with special "language pack" updates, along with a basic command-line tool for downloading dubbed videos.
-* Implement the "language-switching toolbar", allowing single users to use a specific translation, or for administrators to set the installation-wide translation.
+* Implement "language packs", with special "language pack" updates
+* Implement, a basic command-line tool for downloading dubbed videos.
+* Implement the "language-switching toolbar", allowing single users to use a specific translation
+* Implement methods for administrators to set device-wide translation.
 
 ### Release criteria ###
 
-
-Implement "language packs", with special "language pack" updates, along with a basic command-line tool for downloading dubbed videos.
-
-
-* [**done**] Cross-version syncing (push and pull from/to 0.9.2, 0.10.0, 0.10.3)
-* [**done**] Unit tests (central and distributed server) work in release mode.
-* Language pack downloads/updates provide subtitles only.
+* Cross-version syncing (push and pull from/to 0.9.2, 0.10.0, 0.10.3, 0.11.1)
+* Unit tests (central and distributed server) work in release mode.
+* Language packs work for previous releases (0.10.3)
+* Language pack updates reload the server
+* Language pack updates invalidate the cache
+* Language pack updates regenerate the relevant django javascript file
+* [**done**] Language packs are composed of all appropriate parts, across providers
