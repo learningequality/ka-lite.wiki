@@ -29,4 +29,3 @@ Augment KA Lite with translations, dubbed videos, and other internationalization
 * [**done**] Language packs are composed of all appropriate parts, across providers
 * Test performance with the current topic tree calculations and two language packs installed.
 * Functional testing for language packs, language-switching toolbar
-* 
