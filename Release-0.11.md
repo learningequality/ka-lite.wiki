@@ -21,8 +21,12 @@ Augment KA Lite with translations, dubbed videos, and other internationalization
 
 * Cross-version syncing (push and pull from/to 0.9.2, 0.10.0, 0.10.3, 0.11.1)
 * Unit tests (central and distributed server) work in release mode.
+* Language pack version changes work and trigger distributed server "update" links
 * Language packs work for previous releases (0.10.3)
 * Language pack updates reload the server
 * Language pack updates invalidate the cache
 * Language pack updates regenerate the relevant django javascript file
 * [**done**] Language packs are composed of all appropriate parts, across providers
+* Test performance with the current topic tree calculations and two language packs installed.
+* Functional testing for language packs, language-switching toolbar
+* 
