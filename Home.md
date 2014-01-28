@@ -14,5 +14,5 @@ http://kalitewiki.learningequality.org/development
 Currently, we have 4 releases planned (check the calendar for scheduled dates):
 * [Release 0.10.3](https://github.com/learningequality/ka-lite/wiki/Release-0.10.3) - iterative release
 * [Release 0.11](https://github.com/learningequality/ka-lite/wiki/Release-0.11) - Internationalization
-* [Release 0.12](https://github.com/learningequality/ka-lite/wiki/Release-0.12) - Refactoring and community-building
+* [Release 0.12](https://github.com/learningequality/ka-lite/wiki/Release-0.12) - Community-building via refactoring, documentation, data mining, and internal tool development.
 * [Release 0.13](https://github.com/learningequality/ka-lite/wiki/Release-0.13) - Installation & Registration streamlining
