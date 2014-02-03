@@ -8,6 +8,10 @@ Here's a snippet of the Khan Academy topic tree, as it appears in KA Lite:
 
 Topic tree data is stored in memory, so that any page requiring Khan Academy metadata can be generated quickly.  We also store details about the # of videos available, what their URLs are, and more!
 
+Topic tree data would need to be reloaded when:
+* # of videos change (on disk, or in the database)
+* subtitles change (URLs need to be recomputed)
+
 ## Code
 
 ### Initial loading
@@ -26,3 +30,4 @@ The decorator `main/views.py:refresh_topic_cache` is the entry point in the code
 The main workhorse there is `main/views.py:refresh_topic_cache|refresh_topic_cache_wrapper_fn`, which examines a node (usually representing the requested page's position in the topic tree), and does all relevant checks for resource changes.
 
 If the cache needs to be reloaded, then all relevant properties are deleted, and the function to compute those properties is called.
+
