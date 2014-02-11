@@ -1,3 +1,9 @@
+KA Lite is a medium-size project, so keeping a well-defined structure is essential to making it understandable.
+
+Below is an outline of the directory structure for the project, as well as how apps are currently structured.
+
+
+## Directories
 The KA Lite project has the following subdirectories:
 
 ### Code
@@ -10,3 +16,11 @@ The KA Lite project has the following subdirectories:
 * [data](https://github.com/learningequality/ka-lite/tree/develop/data) - private json data files the server uses
 * [docs](https://github.com/learningequality/ka-lite/tree/master/docs) - .md files for developers and KA Lite users
 * [locale](https://github.com/learningequality/ka-lite/tree/master/locale) - contains translations that are downloaded via language pack updates
+
+## App structure
+
+### Files
+* Each app contains relevant standard Django files (`forms.py`, `models.py`, `views.py`, `urls.py`)
+* Some apps have both HTML views as well as API/JSON views.  These are defined by `api_xxx.py` files, such as `api_views.py`, `api_urls.py`, etc.
+* Any shared functions across the app/module with other apps should be defined within the `__init__.py` file
+* Some apps have additional functionality, especially for central server - distributed server interactions (e.g. `api_client.py`).  This may get refactored...
