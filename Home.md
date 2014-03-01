@@ -16,9 +16,10 @@ http://kalitewiki.learningequality.org/development
 
 ### Current deliverables ###
 
-Currently, we have 4 releases planned (check the calendar for scheduled dates):
-* [Release 0.11](https://github.com/learningequality/ka-lite/wiki/Release-0.11) - Internationalization (estimated ship date: Feb 19, 2014)
-* [Release 0.12](https://github.com/learningequality/ka-lite/wiki/Release-0.12) - Community-building via refactoring, documentation, data mining, and internal tool development.
+Currently, we have 4 releases planned (check the [dev calendar](https://www.google.com/calendar/embed?src=bGVhcm5pbmdlcXVhbGl0eS5vcmdfdGU2cmpkdnBkMXJhbjNzamNtMnQ3dTd0YTRAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ) for scheduled dates):
+* [Release 0.11](https://github.com/learningequality/ka-lite/wiki/Release-0.11) - Internationalization (estimated ship date: March 5, 2014)
+* Nalanda RCT - enabling research of KA Lite's efficacy through better data collection and simplified setup / admin experience.
+* [Release 0.12](https://github.com/learningequality/ka-lite/wiki/Release-0.12) - Community-building via refactoring, documentation, and improving test coverage.
 * [Release 0.13](https://github.com/learningequality/ka-lite/wiki/Release-0.13) - Installation & Registration streamlining
 
 ### Recent deliverables ###
