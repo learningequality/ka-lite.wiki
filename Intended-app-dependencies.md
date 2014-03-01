@@ -33,4 +33,8 @@ The relationship between apps should be explicit and intentional.
 * `stats` - depends on `main`, `i18n`
 
 #### Suggestion:
-* Separate `distributed` server website from `main` data app and data manipulation tools, to reduce the # of circular dependencies.
+* Separate `distributed` server website from `main` data app and data manipulation tools, to reduce the # of circular dependencies and make a clearer inter-app API for the data manipulations within `main`
+* Try to separate `updates` into parts that are more independent / related to `chronograph`, and parts that are more related to `distributed`.
+* Remove all references of `khanload` from `main` - `khanload` needs main, but not the other way around.
+* Remove all references of `i18n` from main (or vice verse), to avoid circular dependency.  Or, move relevant `i18n` code into `main`, as a fundamental circular dependency may indicate an arbitrary separation (in terms of apps)
+
