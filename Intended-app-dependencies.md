@@ -2,7 +2,7 @@ The relationship between apps should be explicit and intentional.
 
 **All** apps within the `kalite` directory are dependent on `settings.py` (at least until #1644 is complete).
 
-#### Downloaded, tweaked, but don't have intra-app dependencies (outside of `settings`):
+#### Downloaded, tweaked, but don't have intra-app dependencies (outside of `settings.py`):
 * `django_cherrypy_wsgiserver` - the main server process for the distributed server
 * `faq` - used on the central server for our FAQ page
 * `registration` - used on the central server for user registration / activation / password reset.
