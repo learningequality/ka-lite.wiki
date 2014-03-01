@@ -13,14 +13,15 @@ Welcome to the ka-lite wiki!
 http://kalitewiki.learningequality.org/development
 
 
+### Current deliverables ##
+* Release 0.11 ([issues](https://github.com/learningequality/ka-lite/issues?milestone=8&page=1&state=open)) ([description](https://github.com/learningequality/ka-lite/wiki/Release-0.11)) - Internationalization (estimated ship date: March 5, 2014))
 
-### Current deliverables ###
+### Planned deliverables ###
 
-Currently, we have 4 releases planned (check the [dev calendar](https://www.google.com/calendar/embed?src=bGVhcm5pbmdlcXVhbGl0eS5vcmdfdGU2cmpkdnBkMXJhbjNzamNtMnQ3dTd0YTRAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ) for scheduled dates):
-* [Release 0.11](https://github.com/learningequality/ka-lite/wiki/Release-0.11) - Internationalization (estimated ship date: March 5, 2014)
-* Nalanda RCT - enabling research of KA Lite's efficacy through better data collection and simplified setup / admin experience.
-* [Release 0.12](https://github.com/learningequality/ka-lite/wiki/Release-0.12) - Community-building via refactoring, documentation, and improving test coverage.
-* [Release 0.13](https://github.com/learningequality/ka-lite/wiki/Release-0.13) - Installation & Registration streamlining
+Currently, we have 3 releases planned (check the [dev calendar](https://www.google.com/calendar/embed?src=bGVhcm5pbmdlcXVhbGl0eS5vcmdfdGU2cmpkdnBkMXJhbjNzamNtMnQ3dTd0YTRAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ) for scheduled dates):
+* Nalanda RCT ([issues](https://github.com/learningequality/ka-lite/issues?milestone=23&page=1&state=open)) - enabling research of KA Lite's efficacy through better data collection and simplified setup / admin experience.
+* Release 0.12 ([issues](https://github.com/learningequality/ka-lite/issues?milestone=31&state=open)) ([description](https://github.com/learningequality/ka-lite/wiki/Release-0.12)) - Community-building via refactoring, documentation, and improving test coverage.
+* Release 0.13 ([issues](https://github.com/learningequality/ka-lite/issues?milestone=21&page=1&state=open)) ([description](https://github.com/learningequality/ka-lite/wiki/Release-0.13)) - Installation & Registration streamlining
 
 ### Recent deliverables ###
 
