@@ -18,13 +18,13 @@ The relationship between apps should be explicit and intentional.
 * `control_panel` - Depends on `main` (for models) and `coachreports` (to integrate them into the interface)
 * `facility` - depends on `config` (for default facility) and `securesync`
 * `i18n` - depends on `config` (for default language), `main` (for mappings of youtube_id to video_id)
+* `kalite` - The project; depends on all apps :)
 * `main` - depends on `facility` (for facility user logins).  SHOULD not have circular dependencies, but currently depends on `i18n` (to map youtube_ids to video_ids) and `khanload` (unnecessarily).
 * `shared` - None / Not applicable
 * `testing` - None / Not applicable
 
 #### Distributed server:
 * `distributed` - Depends on all apps that have distributed server end-points (`coachreports`, `control_panel`, `facility`, `main`, etc.)
-* `kalite` - Depends on all apps :)
 * `khanload` - Depends on `main` (so it can write into main's data structures; could be refactored)
 * `updates` - Depends on `main`... but could be refactored to become an independent library
 
