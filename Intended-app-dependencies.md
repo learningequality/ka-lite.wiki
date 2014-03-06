@@ -10,7 +10,7 @@ The relationship between apps should be explicit and intentional.
 #### Soon-to-be project-independent (and so won't be included in the list of dependencies):
 * `chronograph` - no dependencies.
 * `config` - no dependencies. Similar to `settings.py`, but written into the database.
-* `fle-utils` - no dependencies. internal utilities for FLE. pretty much everything depends on it :)
+* `fle-utils` - (now project-independent!) no dependencies. internal utilities for FLE. pretty much everything depends on it :)
 * `securesync` - depends on `config` (to store the crypto keys) and `fle-utils`
 
 #### Shared across distributed and central server:
