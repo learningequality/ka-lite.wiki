@@ -18,11 +18,12 @@ The relationship between apps should be explicit and intentional.
 * `control_panel` - Depends on `main` (for models) and `coachreports` (to integrate them into the interface)
 * `facility` - depends on `config` (for default facility) and `securesync`
 * `i18n` - depends on `config` (for default language), `main` (for mappings of youtube_id to video_id)
-* `main` - depends on `facility` (for facility user logins).  SHOULD not have circular dependencies, but currently depends on: `i18n` (to map youtube_ids to video_ids), `khanload`, and anybody else that exposes urls (`control_panel`).
+* `main` - depends on `facility` (for facility user logins).  SHOULD not have circular dependencies, but currently depends on `i18n` (to map youtube_ids to video_ids) and `khanload` (unnecessarily).
 * `shared` - None / Not applicable
 * `testing` - None / Not applicable
 
 #### Distributed server:
+* `distributed` - Depends on all apps that have distributed server end-points (`coachreports`, `control_panel`, `facility`, `main`, etc.)
 * `kalite` - Depends on all apps :)
 * `khanload` - Depends on `main` (so it can write into main's data structures; could be refactored)
 * `updates` - Depends on `main`... but could be refactored to become an independent library
@@ -33,7 +34,7 @@ The relationship between apps should be explicit and intentional.
 * `stats` - depends on `main`, `i18n`
 
 #### Suggestion:
-1. *(easy)* Remove all references of `khanload` from `main` - `khanload` needs main, but not the other way around.
+1. **DONE** Remove all references of `khanload` from `main` - `khanload` needs main, but not the other way around.
 2. *(hard but important)* Remove all references of `i18n` from main (or vice verse), to avoid circular dependency.  Or, move relevant `i18n` code into `main`, as a fundamental circular dependency may indicate an arbitrary separation (in terms of apps)
-3. *(hard but important)* Separate `distributed` server website from `main` data app and data manipulation tools, to reduce the # of circular dependencies and make a clearer inter-app API for the data manipulations within `main`
+3. **DONE** Separate `distributed` server website from `main` data app and data manipulation tools, to reduce the # of circular dependencies and make a clearer inter-app API for the data manipulations within `main`
 4. *(not fun at all)* Try to separate `updates` into parts that are more independent / related to `chronograph`, and parts that are more related to `distributed`.
