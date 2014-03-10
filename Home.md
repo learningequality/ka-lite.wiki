@@ -4,6 +4,7 @@ Welcome to the ka-lite wiki!
 * Our [dev calendar](https://www.google.com/calendar/embed?src=bGVhcm5pbmdlcXVhbGl0eS5vcmdfdGU2cmpkdnBkMXJhbjNzamNtMnQ3dTd0YTRAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ), defining (online) dev meetings, deliverable dates, and milestones along the way.
 * Our [dev Google group](https://groups.google.com/a/learningequality.org/forum/#!forum/dev), where we send notifications and updates.
 * Our [dev roster](KA-Lite-dev-roster), defining people, their areas of interest & expertise, and contact information.
+* Our [HipChat dev room](https://www.hipchat.com/gep6eeoD7), a live chatroom where you can stop by and ask questions or hang out with other developers.
 
 ### Software documentation: ###
 
