@@ -24,14 +24,14 @@ KA Lite lists Python 2.6 or 2.7 as a dependency, and thus any code written needs
 
 ### Style guides
 
-We roughly try to follow the [PEP8 conventions](http://www.python.org/dev/peps/pep-0008/), with a few exceptions/clarifications:
+For code, we generally follow the [PEP8 conventions](http://www.python.org/dev/peps/pep-0008/), with a few exceptions/clarifications:
 
 * Limit line length to 119 characters (PEP8 limits lines to 79 characters, but this can lead to a lot of wrapping)
 * We're somewhat flexible in where we put empty lines; the goal is to use empty lines as punctuation to separate semantic units.
 
-For comments,we follow [Google's Python Style Guide](http://google-styleguide.googlecode.com/svn/trunk/pyguide.html?showone=Comments#Comments), which contain docstring formatting instructions.
+For comments, we follow [Google's Python Style Guide](http://google-styleguide.googlecode.com/svn/trunk/pyguide.html?showone=Comments#Comments), which contain docstring formatting instructions.
 
-Read more about expectations related to [documentation and testing](Submitting Pull Requests#Documentation and Testing).
+* Read more about expectations related to [documentation and testing](Submitting Pull Requests#Documentation and Testing).
 
 ### CSS: overriding Khan Academy's styling.
 
