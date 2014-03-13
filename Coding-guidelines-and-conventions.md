@@ -33,6 +33,19 @@ For comments, we follow [Google's Python Style Guide](http://google-styleguide.g
 
 * Read more about expectations related to [documentation and testing](Submitting Pull Requests#Documentation and Testing).
 
+
+### Naming conventions
+
+Besides styles, variable names should be kept consistent.
+
+Paths
+* variables/functions for directory paths: `my_varname_dirpath`
+* variables/functions for file paths: `my_varname_filepath`
+
+File pointers:
+* `with open('fil.txt') as fp:"`
+
+
 ### CSS: overriding Khan Academy's styling.
 
 The file `khan-site.css` is from khan-exercises, and we don't want to modify it, in case we want to update it from there in the future. Instead, most CSS styling goes in khan-lite.css, and will override any styles defined in `khan-site.css`. 
