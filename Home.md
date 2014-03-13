@@ -9,7 +9,7 @@ Welcome to the ka-lite wiki!
 ### Software documentation: ###
 
 * [Getting started](Getting-started)
-* [Coding conventions & Gotchas](Coding conventions & Gotchas)
+* [Coding guidelines and conventions](Coding guidelines and conventions)
 * [Project structure](Project-structure)
 
 * Some documentation about high-level design and code are off-site:
