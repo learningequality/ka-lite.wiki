@@ -18,6 +18,7 @@ Welcome to the ka-lite wiki!  Use this page to get to know our dev processes and
 * [Project structure](Project structure)
 * [Inter-app dependencies](Inter-app dependencies)
 
+<a name="deliverables"></a>
 ## Deliverables
 
 Check the [dev calendar](https://www.google.com/calendar/embed?src=bGVhcm5pbmdlcXVhbGl0eS5vcmdfdGU2cmpkdnBkMXJhbjNzamNtMnQ3dTd0YTRAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ) for planned deliverable milestones and release dates
