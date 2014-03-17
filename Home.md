@@ -1,4 +1,4 @@
-Welcome to the ka-lite wiki!
+Welcome to the ka-lite wiki!  Use this page to get to know our dev processes and to join the project! 
 
 ## Dev team resources:
 
