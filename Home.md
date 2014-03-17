@@ -9,12 +9,12 @@ Welcome to the ka-lite wiki!  Use this page to get to know our dev processes and
 
 ## Software documentation:
 
-#### Contributing ####
+#### Guide to Contributing ####
 * [Getting started](Getting started)
 * [Coding guidelines and conventions](Coding guidelines and conventions)
 * [Submitting pull requests](Submitting pull requests)
 
-#### About our project ####
+#### Project (code) documentation ####
 * [Project structure](Project structure)
 * [Inter-app dependencies](Inter-app dependencies)
 
