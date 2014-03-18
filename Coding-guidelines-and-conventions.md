@@ -21,6 +21,22 @@ KA Lite lists Python 2.6 or 2.7 as a dependency, and thus any code written needs
 4. Do not use the `viewkeys()`, `viewvalues()`, and `viewitems()` methods of the dict class.
 5. Do not define set literals using braces (e.g. `{4,5,6,7}`). Instead, use the set constructor (e.g. `set([4,5,6,7])`).
 
+### i18n-everything
+
+Internationalization is core to our project and is sprinkled throughout the code, in terms of features we've created and exposing strings to users.
+
+In order to expose strings to users, please follow the following conventions:
+* In `.py` files (python code), 
+    * Make sure to import `ugettext` (`from django.utils.translation import ugettext as _`)
+    * Wrap any user-facing string with `_("String")`, with 
+* In `.html` files (Django template files)
+    * Make sure to import `i18n` (`{% load i18n %}' on the second line of the template)
+    * Wrap any user-facing string with `{% trans 'String' %}` or `{% blocktrans %}String{% endblocktrans %}`
+* In `.js` files (JavaScript files)
+    * Wrap any user-facing string with `gettext("String")`
+
+
+
 
 ### Style guides
 
