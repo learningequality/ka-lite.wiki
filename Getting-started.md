@@ -18,10 +18,11 @@ There are a couple of ways  to put a local copy of your fork into your local mac
   1. Fork `learningequality/ka-lite`
   2. In your console, type in `git clone git@github.com:$USERNAME/ka-lite.git` where $USERNAME is your github username.
   3. Once the cloning is done, run `cd ka-lite`.
-  4. Run `git checkout develop` to get you into the latest changes in KA Lite.
-  5. Run `cd kalite`.
-  6. Run `echo "DEBUG = True" > local_settings.py`
-  7. Run `python manage.py setup --username=admin --password=pass --noinput`
+  4. Add the upstream remote so you can pull in the most recent changes: `git remote add upstream git@github.com:learningequality/ka-lite.git`
+  5. Run `git checkout develop` to get you into the latest changes in KA Lite.
+  6. Run `cd kalite`.
+  7. Run `echo "DEBUG = True" > local_settings.py`
+  8. Run `python manage.py setup --username=admin --password=pass --noinput`
 
 You should be all set and ready to go! To check, run `python manage.py kaserve`, wait for the output to stop scrolling, and then visit `127.0.0.1:8000` in your browser.
 
