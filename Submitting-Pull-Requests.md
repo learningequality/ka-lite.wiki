@@ -55,10 +55,19 @@ def public_fn_with_googley_docstring(name, state=None):
 
 We have four types of tests in our repository.
 
-* `Unit tests` - These tests are direct tests of function inputs and outputs.
-* `API tests` - These tests use a programmable HTTP client to test API inputs and outputs. 
-* `Browser tests` - These tests use a browser to click links, submit forms, examine elements, and test end-user experience.
-* `Ecosystem tests` - These tests must be run from our [central server repository](https://github.com/fle-internal/ka-lite-central/wiki).  These tests install multiple versions of KA Lite (including the central server) to test data sharing across installations.
+* `Unit tests` - These tests are direct tests of function inputs and outputs. Unit tests are meant to test python functions that will be called by the Django framework. They're meant to do test most of the business logic inside our app.
+* `API tests` - These tests use a programmable HTTP client to test API endpoints. In general, API tests have to make sure that they either 
+  1. have the correct input and output
+  2. throw the right exceptions when given bad input
+  3. call into the right function, which is sufficiently tested by unit tests.
+
+  In general, both API and unit tests work in tandem. You don't want to duplicate testing across these two types of tests. For example, if you've tested a certain utility function, you just want to make sure that a view just calls that function with the right arguments. Re-testing the logic of the view function is just duplication of testing and should be avoided as much as possible.
+* `Browser tests` - Also known as integration tests, wherein you test that the entire feature works, from frontend to backend. These tests use a browser to click links, submit forms, examine elements, and test end-user experience.
+* `Ecosystem tests` - Another type of integration test, specifically for testing interactions between different server types. These tests must be run from our [central server repository](https://github.com/fle-internal/ka-lite-central/wiki).  These tests install multiple versions of KA Lite (including the central server) to test data sharing across installations.
+
+Note that these 4 tests all work in tandem to fully test the code. 
+
+
 
 We use Django's extension of the `unittest` framework for `unit tests`, Django's `LiveServerTest` for any tests requiring KA Lite to be running (`API`, `Browser`, and `Ecosystem` tests), and `selenium` to launch and run `Browser` tests.
 
