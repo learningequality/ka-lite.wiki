@@ -1,5 +1,4 @@
-Guidelines
-===
+## General Guidelines
 
 ### Priority on efficiency
 
@@ -60,6 +59,36 @@ Paths
 
 File pointers:
 * `with open('fil.txt') as fp:"`
+
+
+## Code Structure Guidelines
+
+### App-independence
+
+#### App creation / editing
+
+We aim to create apps with a very simple dependency structure.  This allows for apps to represent features, and therefore to be turned on or off via the `INSTALLED_APPS` Django variable without causing unexpected failures.
+
+In order to do this, we follow the following conventions:
+* Encapsulation: each app should only use Django-defined globals and globally defined css rules.  All other variables, resources, and styles should be defined within the app.
+    * No new global Django `settings`; each app should define and use their own `settings` in a `settings.py` file.
+    * All app templates should be defined at `{app}/templates/{app}/[template].html`
+    * All static files (images, css, js) should be defined at `{app}/static/{app}/[static files]`
+    * All data files should be defined at `{app}/data/{app}/[data files]`
+
+
+#### Commits
+
+In order to promote reduced inter-app dependencies, we suggest that **commits be separated by app**.  In some cases, this is an absolute necessity (due to the use of `git subtree`); however, we use this as a project-wide convention.
+
+### Project-independent Libraries: Python-packages directory
+
+This directory contains code from external projects, and as such should not be modified.  Only code within the `ka-lite` directory should be modified.  A few notable exceptions:
+
+* `kalite/distributed/static/khan-exercises` - this generally should not be changed
+* `python-packages/fle_utils` - this can be changed (they are our utilities), but it is best to change in the `fle-utils` repo directly (adding unit tests to test the functions), then to pull the changes into KA Lite via `git subtree pull`
+* `python-packages/securesync` - same as `fle_utils` above.
+
 
 
 ### CSS: overriding Khan Academy's styling.
