@@ -1,26 +1,9 @@
-## App creation / editing
+Before submitting a Pull Request, please review each of the following items.
 
-We aim to create apps with a very simple dependency structure.  This allows for apps to represent features, and therefore to be turned on or off via the `INSTALLED_APPS` Django variable without causing unexpected failures.
+## Coding Guidelines and Conventions
 
-In order to do this, we follow the following conventions:
-* Encapsulation: each app should only use Django-defined globals and globally defined css rules.  All other variables, resources, and styles should be defined within the app.
-    * No new global Django `settings`; each app should define and use their own `settings` in a `settings.py` file.
-    * All app templates should be defined at `{app}/templates/{app}/[template].html`
-    * All static files (images, css, js) should be defined at `{app}/static/{app}/[static files]`
-    * All data files should be defined at `{app}/data/{app}/[data files]`
+We expect submitted code to follow our [code conventions and styling](https://github.com/learningequality/ka-lite/wiki/Coding-guidelines-and-conventions).  We also have careful guidelines about [app structure and inter-app dependencies](https://github.com/learningequality/ka-lite/wiki/Coding-guidelines-and-conventions), including expectations about how commits are structured.
 
-## Python-packages directory
-
-This directory contains code from external projects, and as such should not be modified.  Only code within the `ka-lite` directory should be modified.  A few notable exceptions:
-
-* `kalite/distributed/static/khan-exercises` - this generally should not be changed
-* `python-packages/fle_utils` - this can be changed (they are our utilities), but it is best to change in the `fle-utils` repo directly (adding unit tests to test the functions), then to pull the changes into KA Lite via `git subtree pull`
-* `python-packages/securesync` - same as `fle_utils` above.
-
-
-## Commits
-
-In order to promote reduced inter-app dependencies, we suggest that **commits be separated by app**.  In some cases, this is an absolute necessity (due to the use of `git subtree`); however, we use this as a project-wide convention.
 
 ## Documentation
 
@@ -68,5 +51,34 @@ def public_fn_with_googley_docstring(name, state=None):
 
 ## Testing
 
-We require unit tests for all new features, selenium-based in-browser tests for front-end testing, and `ecosystem tests` to tests changes to KA Lite's interaction with our central data repository.
+### Test Types
+
+We have four types of tests in our repository.
+
+* `Unit tests` - These tests are direct tests of function inputs and outputs.
+* `API tests` - These tests use a programmable HTTP client to test API inputs and outputs. 
+* `Browser tests` - These tests use a browser to click links, submit forms, examine elements, and test end-user experience.
+* `Ecosystem tests` - These tests must be run from our [central server repository](https://github.com/fle-internal/ka-lite-central/wiki).  These tests install multiple versions of KA Lite (including the central server) to test data sharing across installations.
+
+We use Django's extension of the `unittest` framework for `unit tests`, Django's `LiveServerTest` for any tests requiring KA Lite to be running (`API`, `Browser`, and `Ecosystem` tests), and `selenium` to launch and run `Browser` tests.
+
+
+### Test Requirements
+
+All new features must have unit tests, and should use other types of tests as applicable (see below for examples).  Regression tests (tests for bugs that have been found) can be in whatever test type is applicable as well.
+
+### Test Structure and Tools
+
+Files should be contained within the app in a `tests` directory.  
+* If no such directory exists, create one!  Copy an `__init__.py` from an existing test repository--it contains code needed for loading all tests into the `kalite.{app}.
+
+
+### Test Classes and Examples
+
+`Unit Tests`
+
+`API Tests`
+
+`Browser Tests`
+
 
