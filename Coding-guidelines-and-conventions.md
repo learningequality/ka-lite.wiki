@@ -76,10 +76,49 @@ In order to do this, we follow the following conventions:
     * All static files (images, css, js) should be defined at `{app}/static/{app}/[static files]`
     * All data files should be defined at `{app}/data/{app}/[data files]`
 
-
 #### Commits
 
 In order to promote reduced inter-app dependencies, we suggest that **commits be separated by app**.  In some cases, this is an absolute necessity (due to the use of `git subtree`); however, we use this as a project-wide convention.
+
+#### Imports 
+
+Below are the general rules we follow.  At the end, find an example that shows each.
+
+We separate our imports into 3 sections:
+1. Libraries that can be installed via `requirements.txt` (but are currently contained in `python-packages`)
+2. Django imports
+3. FLE apps (including KA Lite apps as well as apps in other FLE projects, such as `securesync` and `fle-utils`).
+
+We have the following conventions:
+* Imports within an app should use relative imports
+* Imports across apps should use absolute import paths
+
+We order our imports by:
+* Putting all `import {module}` before `from {module} import {function}` lines.
+* Alphabetizing within `import` and `from` sub-sections
+
+Example:
+```python
+import re  # First section is for external packages that could be installed via requirements.txt
+import time
+import unittest
+from selenium import webdriver  # "from {module} import {function/class}" come after "import module" 
+from selenium.common.exceptions import NoSuchElementException
+from selenium.webdriver.common.keys import Keys
+from selenium.webdriver.support import expected_conditions, ui  # Note the careful alphabetization
+from selenium.webdriver.firefox.webdriver import WebDriver
+
+from django.core.urlresolvers import reverse  # Django goes second.  No "import {module} statements, so "from..." appears first.
+from django.test import TestCase
+from django.utils.translation import ugettext as _
+
+import kalite.i18n  # All KA Lite imports are prefaced with kalite.
+from fle_utils.testing.browser import BrowserTestCase  # All FLE imports also appear here.
+from kalite.facility.models import Facility, FacilityGroup, FacilityUser
+from kalite.main.models import ExerciseLog
+from kalite.main.topic_tools import get_exercise_paths
+```
+
 
 ### Project-independent Libraries: Python-packages directory
 
