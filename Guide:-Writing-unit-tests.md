@@ -31,7 +31,7 @@ To get ourselves motivated, let's first test "The Happy Path." This is when the 
 
 
 ##### Preparing our file
-Let's get to writing tests for it then. First off, make sure you have a clone of the `fle-utils` project on your local machine and that you are running Python 2.7. Then navigate to the `testing` directory and make sure you `testing/platforms_tests.py` exists with these lines in it:
+Let's get to writing tests for it then. First off, make sure you have a clone of the `fle-utils` project on your local machine and that you are running Python 2.7. After that, cd into your `fle-utils` directory and then run `pip install -r requirements.txt` to install all required files into your system. Then navigate to the `testing` directory and make sure you `testing/platforms_tests.py` exists with these lines in it:
 
 ```python
 import os
@@ -47,3 +47,50 @@ if __name__ == '__main__':
 If it already exists and has these lines, then someone already followed this tutorial :) If so, for the sake of this tutorial, feel free to delete the contents of this file and insert those lines instead. Just remember NOT TO COMMIT IT AFTER. I REPEAT, DO NOT COMMIT IT, OR YOUR PULL REQUESTS WILL BE REJECTED TO THE HIGH HEAVENS.
 
 
+##### Introducing the `mock` library
+One of the libraries installed in your system when you ran `pip install` was the mock library. Mock allows us to reliably dictate the output of certain functions, to make tests both reproducible across systems and  make them run faster. Check out the full [mock documentation](http://www.voidspace.org.uk/python/mock/). It's a really awesome library.
+
+##### Writing our first test
+Alright, let's start writing our tests! Let's start by writing the test class (insert between `from platforms import system_script_extension` and `if __name__ == '__main__'` lines)
+
+```python
+class SystemScriptExtensionTests(unittest.TestCase):
+    pass
+```
+
+That's the beginnings of our test class, which is empty for now. Next, let's ask ourselves what do we want to test. Looking at the function, let's first test if it will return `.bat` for windows machines!
+
+```python
+class SystemScriptExtensionTests(unittest.TestCase):
+
+    def test_returns_bat_on_windows(self):
+        pass
+```
+
+The function name can be anything as long as it starts with `test`. We then fill out an assert statement to test if it's returning the right extension:
+
+```python
+class SystemScriptExtensionTests(unittest.TestCase):
+
+    def test_returns_bat_on_windows(self):
+        self.assertEquals(system_script_extension(), '.bat')
+        self.assertEquals(system_script_extension('Windows'), '.bat')
+```
+
+Cool! However, the first assertion will only succeed if we're running the test on a Windows machine! Now, we want to have this test be portable across different OSes, and not just succeed on the Windows platform. This is where the `mock` library comes in: we want to basically mock and hijack the `platform.system()` function to always return `Windows` for the scope of this function.
+
+I won't go into the details of how to use the mock library (check it out [here](http://www.voidspace.org.uk/python/mock/patch.html#patch-object)), so i'll just throw in the end result:
+
+
+```python
+class SystemScriptExtensionTests(unittest.TestCase):
+
+    @patch.object(platform, 'system')
+    def test_returns_bat_on_windows(self, system_method):
+        system_method.return_value = 'Windows'
+
+        self.assertEquals(system_script_extension(), '.bat')
+        self.assertEquals(system_script_extension('Windows'), '.bat')
+```
+
+As you can see, we "patch" the system function to always have a `return_value` of `'Windows'`. With that, our function succeeds, and all is well!
