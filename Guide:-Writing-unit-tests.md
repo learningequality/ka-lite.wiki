@@ -93,4 +93,50 @@ class SystemScriptExtensionTests(unittest.TestCase):
         self.assertEquals(system_script_extension('Windows'), '.bat')
 ```
 
-As you can see, we "patch" the system function to always have a `return_value` of `'Windows'`. With that, our function succeeds, and all is well!
+As you can see, we "patch" the system function to always have a `return_value` of `'Windows'`. With that, our function succeeds, and all is well! Tests for the other OSes plus our default return value of `.sh` should be pretty easy to formulate now based on how we did this test for Windows. Can you try doing them? After you've done so, you can compare your answers to the ones I've written way down below:
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+* 
+
+ 
+Your class should now look similar to this:
+```python
+class SystemScriptExtensionTests(unittest.TestCase):
+
+    @patch.object(platform, 'system')
+    def test_returns_bat_on_windows(self, system_method):
+        system_method.return_value = 'Windows'
+
+        self.assertEquals(system_script_extension(), '.bat')
+        self.assertEquals(system_script_extension('Windows'), '.bat')
+
+    @patch.object(platform, 'system')
+    def test_returns_command_on_darwin(self, system_method):
+        system_method.return_value = 'Darwin' # the Mac kernel
+
+        self.assertEquals(system_script_extension(), '.command')
+        self.assertEquals(system_script_extension('Darwin'), '.command')
+
+    @patch.object(platform, 'system')
+    def test_returns_sh_on_linux(self, system_method):
+        system_method.return_value = 'Linux'
+
+        self.assertEquals(system_script_extension(), '.sh')
+        self.assertEquals(system_script_extension('Linux'), '.sh')
+
+    @patch.object(platform, 'system')
+    def test_returns_sh_by_default(self, system_method):
+        system_method.return_value = 'Random OS'
+
+        self.assertEquals(system_script_extension(), '.sh')
+        self.assertEquals(system_script_extension('Random OS'), '.sh')
+```
