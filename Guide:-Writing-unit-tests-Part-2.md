@@ -272,3 +272,14 @@ Ran 6 tests in 0.003s
 OK
 ```
 Hooray! Everything works perfectly.
+
+I think those should be enough for now. Knowledge from both [Part 1](https://github.com/learningequality/ka-lite/wiki/Guide:-Writing-unit-tests---Part-1) and Part 2 should allow you to be able to test a majority of python functions' behavior.
+
+Here's a summary of things we learned so far:
+* Test that exceptions are raised using `self.assertRaises`
+* `__file__` points to the current source file
+* `setUp` and `tearDown` is run on every test
+* We can chain multiple `patch.object`s for one test. They follow a LIFO sequence: the top `patch.object` corresponds to the last parameter, the second topmost corresponds to the second to the last parameter etc. Up until we get to the bottom `patch.object`, we corresponds to the second parameter of the test (the first is `self`).
+* We test if a mocked function is called once with the `assert_called_once_with` method of the stubbed function.
+
+See you on Part 3!
