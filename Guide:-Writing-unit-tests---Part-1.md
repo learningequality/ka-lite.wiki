@@ -177,6 +177,10 @@ OK
 ```
 And all is well in unittest-land. To make sure your tests are working perfectly, try to change the outputs of `system_specific_extension` a bit. Add a few letters here and there. You'll find that our tests will fail. We are now a little confident about this function :+1:
 
+Here's a summary of the things we learned so far:
+* We can mock functions and methods using the `patch.object` of the `mock` library
+* We can use `self.assertEquals` to test if two things are equal. If not, then the test fails.
+
 Before we end this basic tutorial, here's what your `testing/platforms_test.py` should look like once you've completed this:
 ```python
 import os
