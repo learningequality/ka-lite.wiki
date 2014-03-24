@@ -1,5 +1,5 @@
 ### Preliminaries
-First, read up on Unit testing for Python. See this link [here](https://docs.djangoproject.com/en/dev/topics/testing/overview/). Note that this document is not a comprehensive overview of testing in Django, but is simply a walkthrough on how to begin writing tests for KA Lite with the project's bundled libraries. Check the given link for a more comprehensive overview of testing.
+First, read up on Unit testing for Python. See this link [here](https://docs.djangoproject.com/en/dev/topics/testing/overview/). Note that this document is not a comprehensive overview of testing in Python, but is simply a walkthrough on how to begin writing tests for KA Lite with the project's bundled libraries. Check the given link for a more comprehensive overview of testing.
 
 
 ### Writing unit tests for already-existing functions
