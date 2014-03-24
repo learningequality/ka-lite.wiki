@@ -191,3 +191,84 @@ class SystemSpecificUnzippingTests(unittest.TestCase):
     def test_if_dest_dir_created(self, exists_method):
         exists_method.return_value = False
 ```
+
+Next, we want to check if `os.mkdir` is indeed called when `os.path.exists` is `False` (which we ensured in the previous line that it always will be for that test). To be able to check that, we first have to mock the `os.mkdir` function too. Mocks of functions provide a `assert_called_once_with` function that tests if the function has been called once and with the given arguments. With that, let's complete our test:
+```python
+class SystemSpecificUnzippingTests(unittest.TestCase):
+
+    def setUp(self):
+        self.dest_dir = os.path.join(os.path.dirname(__file__), 'extract_dir')
+
+    def tearDown(self):
+        shutil.rmtree(self.dest_dir, ignore_errors=True)
+
+    def test_raises_exception_on_invalid_zipfile(self):
+        with self.assertRaises(Exception):
+            system_specific_unzipping(__file__, self.dest_dir)
+
+    @patch.object(os, 'mkdir')
+    @patch.object(os.path, 'exists')
+    def test_if_dest_dir_created(self, exists_method, mkdir_method):
+        exists_method.return_value = False
+
+        system_specific_unzipping('nonexistent.zip', self.dest_dir)
+
+        mkdir_method.assert_called_once_with(self.dest_dir)
+```
+Take note of the special ordering between our `@patch.object` decorators and the mock method parameters. Mock method parameters follow the patch decorator sequence in reverse: whatever patch decorator we have on top becomes the last parameter in our test, and so on and so forth. When we run that, we get this output:
+```
+....E.
+======================================================================
+ERROR: test_if_dest_dir_created (__main__.SystemSpecificUnzippingTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/home/aron/Dropbox/src/virtualenvs/utils/local/lib/python2.7/site-packages/mock.py", line 1201, in patched
+    return func(*args, **keywargs)
+  File "testing/platforms_test.py", line 65, in test_if_dest_dir_created
+    system_specific_unzipping('nonexistent.zip', self.dest_dir)
+  File "/home/aron/Dropbox/src/fle-utils/platforms.py", line 127, in system_specific_unzipping
+    raise Exception("bad zip file")
+Exception: bad zip file
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.004s
+
+FAILED (errors=1)
+```
+
+Damn! That exception we tested previously is interfering with this test now. Since it is not in the scope of this test to see that our function runs correctly, we can ignore the exception that is raised her to allow us to proceed to the last line, which contains our assert call:
+```python
+class SystemSpecificUnzippingTests(unittest.TestCase):
+
+    def setUp(self):
+        self.dest_dir = os.path.join(os.path.dirname(__file__), 'extract_dir')
+
+    def tearDown(self):
+        shutil.rmtree(self.dest_dir, ignore_errors=True)
+
+    def test_raises_exception_on_invalid_zipfile(self):
+        with self.assertRaises(Exception):
+            system_specific_unzipping(__file__, self.dest_dir)
+
+    @patch.object(os, 'mkdir')
+    @patch.object(os.path, 'exists')
+    def test_if_dest_dir_created(self, exists_method, mkdir_method):
+        exists_method.return_value = False
+
+        try:
+            system_specific_unzipping('nonexistent.zip', self.dest_dir)
+        except:
+            pass
+
+        mkdir_method.assert_called_once_with(self.dest_dir)
+```
+
+Run that and we get this console output:
+```
+......
+----------------------------------------------------------------------
+Ran 6 tests in 0.003s
+
+OK
+```
+Hooray! Everything works perfectly.
