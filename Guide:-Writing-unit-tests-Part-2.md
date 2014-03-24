@@ -69,7 +69,7 @@ class SystemSpecificUnzippingTests(unittest.TestCase):
 ```
 Don't forget to add a `import shutil` line in our import statements.
 
-Now, what we want to test here is if it raises an exception somehow. Now, what file do we know is not a zip file? Why, our current file of course, represented by `__file__`! Let's add in a call to `system_specific_unzipping` and have that as our zip file:
+Now, what we want to test here is if it raises an exception somehow. Now, what file do we know is not a zip file? Why, our current file of course, a source code file, represented by `__file__`! Let's add in a call to `system_specific_unzipping` and have that as our zip file:
 ```python
 class SystemSpecificUnzippingTests(unittest.TestCase):
 
