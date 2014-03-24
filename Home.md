@@ -18,6 +18,10 @@ Welcome to the ka-lite wiki!  Use this page to get to know our dev processes and
 * [Project structure](Project structure)
 * [Inter-app dependencies](Inter-app dependencies)
 
+#### Guide to Testing ####
+* [Unit tests Part 1](https://github.com/learningequality/ka-lite/wiki/Guide:-Writing-unit-tests---Part-1)
+* [Unit tests Part 2](https://github.com/learningequality/ka-lite/wiki/Guide:-Writing-unit-tests-Part-2)
+
 <a name="deliverables"></a>
 ## Deliverables
 
