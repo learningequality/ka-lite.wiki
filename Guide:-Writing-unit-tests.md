@@ -176,3 +176,52 @@ Ran 4 tests in 0.002s
 OK
 ```
 And all is well in unittest-land. To make sure your tests are working perfectly, try to change the outputs of `system_specific_extension` a bit. Add a few letters here and there. You'll find that our tests will fail. We are now a little confident about this function :+1:
+
+Before we end this basic tutorial, here's what your `testing/platforms_test.py` should look like once you've completed this:
+```python
+import os
+import platform
+import sys
+import unittest
+
+import mock
+from mock import patch
+
+sys.path += [os.path.realpath('..'), os.path.realpath('.')]
+
+from platforms import system_script_extension
+
+class SystemScriptExtensionTests(unittest.TestCase):
+
+    @patch.object(platform, 'system')
+    def test_returns_bat_on_windows(self, system_method):
+        system_method.return_value = 'Windows'
+
+        self.assertEquals(system_script_extension(), '.bat')
+        self.assertEquals(system_script_extension('Windows'), '.bat')
+
+    @patch.object(platform, 'system')
+    def test_returns_command_on_darwin(self, system_method):
+        system_method.return_value = 'Darwin' # the Mac kernel
+
+        self.assertEquals(system_script_extension(), '.command')
+        self.assertEquals(system_script_extension('Darwin'), '.command')
+
+    @patch.object(platform, 'system')
+    def test_returns_sh_on_linux(self, system_method):
+        system_method.return_value = 'Linux'
+
+        self.assertEquals(system_script_extension(), '.sh')
+        self.assertEquals(system_script_extension('Linux'), '.sh')
+
+    @patch.object(platform, 'system')
+    def test_returns_sh_by_default(self, system_method):
+        system_method.return_value = 'Random OS'
+
+        self.assertEquals(system_script_extension(), '.sh')
+        self.assertEquals(system_script_extension('Random OS'), '.sh')
+
+
+if __name__ == '__main__':
+    unittest.main()
+```
