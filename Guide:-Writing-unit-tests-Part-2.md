@@ -62,7 +62,7 @@ class SystemSpecificUnzippingTests(unittest.TestCase):
         self.dest_dir = os.path.join(os.path.dirname(__file__), 'extract_dir')
 
     def tearDown(self):
-        shutil.rmtree(self.dest_dir)
+        shutil.rmtree(self.dest_dir, ignore_errors=True)
 
     def test_raises_exception_on_invalid_zipfile(self):
         pass
@@ -77,7 +77,7 @@ class SystemSpecificUnzippingTests(unittest.TestCase):
         self.dest_dir = os.path.join(os.path.dirname(__file__), 'extract_dir')
 
     def tearDown(self):
-        shutil.rmtree(self.dest_dir)
+        shutil.rmtree(self.dest_dir, ignore_errors=True)
 
     def test_raises_exception_on_invalid_zipfile(self):
         system_specific_unzipping(__file__, self.dest_dir)
@@ -110,7 +110,7 @@ class SystemSpecificUnzippingTests(unittest.TestCase):
         self.dest_dir = os.path.join(os.path.dirname(__file__), 'extract_dir')
 
     def tearDown(self):
-        shutil.rmtree(self.dest_dir)
+        shutil.rmtree(self.dest_dir, ignore_errors=True)
 
     def test_raises_exception_on_invalid_zipfile(self):
         self.assertRaises(Exception, system_specific_unzipping, __file__, self.dest_dir)
@@ -123,7 +123,7 @@ class SystemSpecificUnzippingTests(unittest.TestCase):
         self.dest_dir = os.path.join(os.path.dirname(__file__), 'extract_dir')
 
     def tearDown(self):
-        shutil.rmtree(self.dest_dir)
+        shutil.rmtree(self.dest_dir, ignore_errors=True)
 
     def test_raises_exception_on_invalid_zipfile(self):
         with self.assertRaises(Exception):
@@ -142,3 +142,52 @@ OK
 ```
 
 Awesome! Python now knows that an exception being raised here is a good thing, and lets the test pass.
+
+
+##### Testing that certain functions are called
+Now we focus ourselves on this snippet of the function we are testing:
+```python
+    if not os.path.exists(dest_dir):
+        os.mkdir(dest_dir)
+```
+
+It's essentially testing if our destination dir for extraction exists, and creates it if it doesn't exist yet. Now there are two ways to test this. The most obvious one is to let the function run, and then see if `dest_dir` is created through the `os.path.exists` function inside our test.
+
+However, there is another way to test this using the `mock` library: we test this snippet instead by testing if `os.mkdir` is called exactly once. I'll be using this method of testing for this tutorial.
+
+To start off, let's create an empty `test_if_dest_dir_created` function:
+```python
+class SystemSpecificUnzippingTests(unittest.TestCase):
+
+    def setUp(self):
+        self.dest_dir = os.path.join(os.path.dirname(__file__), 'extract_dir')
+
+    def tearDown(self):
+        shutil.rmtree(self.dest_dir, ignore_errors=True)
+
+    def test_raises_exception_on_invalid_zipfile(self):
+        with self.assertRaises(Exception):
+            system_specific_unzipping(__file__, self.dest_dir)
+
+    def test_if_dest_dir_created(self):
+        pass
+```
+
+Next, we want to make sure that `os.path.exists` always returns `False`, to ensure that `os.mkdir` is always called. To do that, we use the `mock` library:
+```python
+class SystemSpecificUnzippingTests(unittest.TestCase):
+
+    def setUp(self):
+        self.dest_dir = os.path.join(os.path.dirname(__file__), 'extract_dir')
+
+    def tearDown(self):
+        shutil.rmtree(self.dest_dir, ignore_errors=True)
+
+    def test_raises_exception_on_invalid_zipfile(self):
+        with self.assertRaises(Exception):
+            system_specific_unzipping(__file__, self.dest_dir)
+
+    @patch.object(os.path, 'exists')
+    def test_if_dest_dir_created(self, exists_method):
+        exists_method.return_value = False
+```
