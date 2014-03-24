@@ -77,7 +77,24 @@ class SystemScriptExtensionTests(unittest.TestCase):
         self.assertEquals(system_script_extension('Windows'), '.bat')
 ```
 
-Cool! However, the first assertion will only succeed if we're running the test on a Windows machine! Now, we want to have this test be portable across different OSes, and not just succeed on the Windows platform. This is where the `mock` library comes in: we want to basically mock and hijack the `platform.system()` function to always return `Windows` for the scope of this function.
+We can run it within the `fle_utils` dir with the command `python testing/platforms_test.py`. I get an output like this:
+```
+F
+======================================================================
+FAIL: test_returns_bat_on_windows (__main__.SystemScriptExtensionTests)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "testing/platforms_test.py", line 49, in test_returns_bat_on_windows
+    self.assertEquals(system_script_extension(), '.bat')
+AssertionError: '.sh' != '.bat'
+
+----------------------------------------------------------------------
+Ran 1 test in 0.003s
+
+FAILED (failures=1)
+```
+
+Oh no! The first assertion will only succeed if we're running the test on a Windows machine! Now, we want to have this test be portable across different OSes, and not just succeed on the Windows platform. This is where the `mock` library comes in: we want to basically mock and hijack the `platform.system()` function to always return `Windows` for the scope of this function.
 
 I won't go into the details of how to use the mock library (check it out [here](http://www.voidspace.org.uk/python/mock/patch.html#patch-object)), so i'll just throw in the end result:
 
@@ -93,7 +110,16 @@ class SystemScriptExtensionTests(unittest.TestCase):
         self.assertEquals(system_script_extension('Windows'), '.bat')
 ```
 
-As you can see, we "patch" the system function to always have a `return_value` of `'Windows'`. With that, our function succeeds, and all is well! Tests for the other OSes plus our default return value of `.sh` should be pretty easy to formulate now based on how we did this test for Windows. Can you try doing them? After you've done so, you can compare your answers to the ones I've written way down below:
+Running that, we get this output:
+```
+.
+----------------------------------------------------------------------
+Ran 1 test in 0.001s
+
+OK
+```
+
+Nice! As you can see, we "patch" the system function to always have a `return_value` of `'Windows'`. With that, our function succeeds, and all is well! Tests for the other OSes plus our default return value of `.sh` should be pretty easy to formulate now based on how we did this test for Windows. Can you try doing them? After you've done so, you can compare your answers to the ones I've written way down below:
 * 
 * 
 * 
@@ -140,3 +166,13 @@ class SystemScriptExtensionTests(unittest.TestCase):
         self.assertEquals(system_script_extension(), '.sh')
         self.assertEquals(system_script_extension('Random OS'), '.sh')
 ```
+
+If you run the file with that command, you should get this output:
+```
+....
+----------------------------------------------------------------------
+Ran 4 tests in 0.002s
+
+OK
+```
+And all is well in unittest-land. To make sure your tests are working perfectly, try to change the outputs of `system_specific_extension` a bit. Add a few letters here and there. You'll find that our tests will fail. We are now a little confident about this function :+1:
