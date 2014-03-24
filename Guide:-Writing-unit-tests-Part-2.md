@@ -1,0 +1,1 @@
+Nice to see you again! I'll assume you've been through [Part 1](https://github.com/learningequality/ka-lite/wiki/Guide:-Writing-unit-tests---Part-1) already. If not, go there first! We're picking up where we left off from there.
