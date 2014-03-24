@@ -114,8 +114,8 @@ from django.test import TestCase
 from django.utils.translation import ugettext as _
 
 from fle_utils.testing.browser import BrowserTestCase  # All FLE imports also appear here.
-from kalite.facility.models import Facility, FacilityGroup, FacilityUser
 from kalite import i18n  # All KA Lite imports are prefaced with kalite.
+from kalite.facility.models import Facility, FacilityGroup, FacilityUser
 from kalite.main.models import ExerciseLog
 from kalite.main.topic_tools import get_exercise_paths
 ```
