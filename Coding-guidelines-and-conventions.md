@@ -80,6 +80,7 @@ In order to do this, we follow the following conventions:
 
 In order to promote reduced inter-app dependencies, we suggest that **commits be separated by app**.  In some cases, this is an absolute necessity (due to the use of `git subtree`); however, we use this as a project-wide convention.
 
+<a name="imports"></a>
 #### Imports 
 
 Below are the general rules we follow.  At the end, find an example that shows each.
