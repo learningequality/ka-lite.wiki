@@ -38,7 +38,7 @@ import os
 import sys
 import unittest
 
-sys.path += [os.path.realpath('..')]
+sys.path += [os.path.realpath('..'), os.path.realpath('.')]
 
 if __name__ == '__main__':
     unittest.main()
