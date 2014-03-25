@@ -93,6 +93,6 @@ Apps are now self-contained entities with as few inter-app and global project de
 * Each app contains relevant standard Django files (`forms.py`, `models.py`, `views.py`, `urls.py`)
 * Some apps have both HTML views as well as API/JSON views.  These are defined by `api_xxx.py` files, such as `api_views.py`, `api_urls.py`, etc.
 * Any shared functions across the app/module with other apps should be defined within the `__init__.py` file
-* App-specific settings should be put inside the app's `settings.py` file.  This includes required middleware and context processors.
-* App-related templates should be put inside the `{app}/templates/{app}/` folder (or any subfolders), and referenced as `{app}/template.html` from view functions.
-* App-related static files should be put inside the `{app}/static/[css|images|js]/{app}/` folder, and referenced as `{% static 'static/[css|images|js]/{app}/file.ext' %}` from template files.
+* App-specific **settings** should be put inside the app's `settings.py` file.  This includes required middleware and context processors.
+* App-related **template files** should be put inside the `{app}/templates/{app}/` folder (or any subfolders), and referenced as `{app}/template.html` from view functions.
+* App-related **static files** should be put inside the `{app}/static/[css|images|js]/{app}/` folder, and referenced as `{% static 'static/[css|images|js]/{app}/file.ext' %}` from template files.
