@@ -87,8 +87,12 @@ Internal helpers - Other projects we authored, but that is used without modifica
 <a name="app-structure"></a>
 ## App file structure
 
+Apps are now self-contained entities with as few inter-app and global project dependencies as possible.
+
 ### Files
 * Each app contains relevant standard Django files (`forms.py`, `models.py`, `views.py`, `urls.py`)
 * Some apps have both HTML views as well as API/JSON views.  These are defined by `api_xxx.py` files, such as `api_views.py`, `api_urls.py`, etc.
 * Any shared functions across the app/module with other apps should be defined within the `__init__.py` file
-* Some apps have additional functionality, especially for central server - distributed server interactions (e.g. `api_client.py`).  This may get refactored...
+* App-specific settings should be put inside the app's `settings.py` file.  This includes required middleware and context processors.
+* App-related templates should be put inside the `{app}/templates/{app}/` folder (or any subfolders), and referenced as `{app}/template.html` from view functions.
+* App-related static files should be put inside the `{app}/static/[css|images|js]/{app}/` folder, and referenced as `{% static 'static/[css|images|js]/{app}/file.ext' %}` from template files.
