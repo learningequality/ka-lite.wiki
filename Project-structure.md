@@ -84,7 +84,7 @@ Internal helpers - Other projects we authored, but that is used without modifica
 * playground
 
 
-	
+<a name="app-structure"></a>
 ## App file structure
 
 ### Files
