@@ -84,24 +84,24 @@ In order to do this, we follow the following conventions:
 In order to promote reduced inter-app dependencies, we suggest that **commits be separated by app**.  In some cases, this is an absolute necessity (due to the use of `git subtree`); however, we use this as a project-wide convention.
 
 <a name="imports"></a>
-#### App References in Imports and URL Confs
+#### Imports 
 
-Below are the general rules for referencing apps that we follow.  This includes app references inside imports, within URL Confs, and other places.
+Below are the general rules we follow.  At the end, find an example that shows each.
 
-* We separate our imports into 3 sections:
-    1. Libraries that can be installed via `requirements.txt` (but are currently contained in `python-packages`)
-    2. Django imports
-    3. FLE apps (including KA Lite apps as well as apps in other FLE projects, such as `securesync` and `fle-utils`).
+We separate our imports into 3 sections:
+1. Libraries that can be installed via `requirements.txt` (but are currently contained in `python-packages`)
+2. Django imports
+3. FLE apps (including KA Lite apps as well as apps in other FLE projects, such as `securesync` and `fle-utils`).
 
-* We have the following conventions:
-    * Imports within an app should use relative imports
-    * Imports across apps should use absolute import paths
+We have the following conventions:
+* Imports within an app should use relative imports
+* Imports across apps should use absolute import paths
 
-* We order our imports by:
-    * Putting all `import {module}` before `from {module} import {function}` lines.
-    * Alphabetizing within `import` and `from` sub-sections
+We order our imports by:
+* Putting all `import {module}` before `from {module} import {function}` lines.
+* Alphabetizing within `import` and `from` sub-sections
 
-Import Example:
+Example:
 ```python
 import re  # First section is for external packages that could be installed via requirements.txt
 import time
@@ -116,8 +116,6 @@ from django.core.urlresolvers import reverse  # Django goes second.  No "import 
 from django.test import TestCase
 from django.utils.translation import ugettext as _
 
-from .classes import MyCommand  # from the classes module within this directory.
-from ...models import Blah  # from the models module, if this was a command within that module.
 from fle_utils.testing.browser import BrowserTestCase  # All FLE imports also appear here.
 from kalite import i18n  # All KA Lite imports are prefaced with kalite.
 from kalite.facility.models import Facility, FacilityGroup, FacilityUser
@@ -125,32 +123,6 @@ from kalite.main.models import ExerciseLog
 from kalite.main.topic_tools import get_exercise_paths
 ```
 
-URL Conf Example (note the use of `__package__` to make internal references all relative)
-```python
-from django.conf.urls.defaults import include, patterns, url
-
-from . import api_urls
-
-
-urlpatterns = patterns(__package__ + '.views',
-    url(r'^add/teacher/$', 'add_facility_teacher', {},'add_facility_teacher'),
-    url(r'^add/student/$', 'add_facility_student', {}, 'add_facility_student'),
-    url(r'^edit/(?P<id>\w+)/$', 'edit_facility_user', {}, 'edit_facility_user'),
-
-    url(r'^facility/new/$', 'facility_edit', {"id": "new"}, 'add_facility'),
-    url(r'^facility/(?P<id>\w+)/$', 'facility_edit', {}, 'facility_edit'),
-
-    url(r'^addgroup/$', 'add_group', {}, 'add_group'),
-    url(r'^userlist/$', 'user_list', {}, 'user_list'),
-
-    url(r'^login/$', 'login', {}, 'login'),
-    url(r'^logout/$', 'logout', {}, 'logout'),
-)
-
-urlpatterns += patterns(__package__ + '.api_views',
-    url(r'^api/', include(api_urls)),
-)
-```
 
 ### Project-independent Libraries: Python-packages directory
 
