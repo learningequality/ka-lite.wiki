@@ -6,9 +6,9 @@ KA Lite is an installable, offline-capable web server enabling mastery-based lea
 
 This User's Manual covers use of KA Lite post-install (visit the [KA Lite website for installation instructions](http://kalite.learningequality.org/wiki/installation)).  Documentation is separated by user type:
 
-* **[[Students's Manual]]** is for users interested to create accounts, view videos, do exercise, and track progress.
-* **[[Teacher's Manual]]** is for users interested in the coach reporting tools.
-* **[[Admin's Manual]]** is for users who must create user accounts, updating content, languages and software, and viewing overall usage.
+* **[[Student Manual]]** is for users interested to create accounts, view videos, do exercise, and track progress.
+* **[[Teacher Manual]]** is for users interested in the coach reporting tools.
+* **[[Admin Manual]]** is for users who must create user accounts, updating content, languages and software, and viewing overall usage.
 
 Please choose the manual relevant to you!
 
