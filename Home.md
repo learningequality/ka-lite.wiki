@@ -22,6 +22,12 @@ Welcome to the ka-lite wiki!  Use this page to get to know our dev processes and
 * [Unit tests Part 1](https://github.com/learningequality/ka-lite/wiki/Guide:-Writing-unit-tests---Part-1)
 * [Unit tests Part 2](https://github.com/learningequality/ka-lite/wiki/Guide:-Writing-unit-tests-Part-2)
 
+#### User's Manual ####
+* [[User's Manual]]
+* [[Admin's Manual]]
+* [[Teacher's Manual]]
+* [[Student's Manual]]
+
 <a name="deliverables"></a>
 ## Deliverables
 
