@@ -60,6 +60,9 @@ Paths
 File pointers:
 * `with open('fil.txt') as fp:"`
 
+### Miscellaneous python nitpicks and tips
+
+* Always use `disttuils.version.StrictVersion` for comparing version strings. 
 
 ## Code Structure Guidelines
 
