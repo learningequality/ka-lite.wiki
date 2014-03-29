@@ -35,15 +35,9 @@ Welcome to the ka-lite wiki!  Use this page to get to know our dev processes and
 Check the [dev calendar](https://www.google.com/calendar/embed?src=bGVhcm5pbmdlcXVhbGl0eS5vcmdfdGU2cmpkdnBkMXJhbjNzamNtMnQ3dTd0YTRAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ) for planned deliverable milestones and release dates
 
 #### Current deliverables ####
-* `Nalanda RCT` ([issues](https://github.com/learningequality/ka-lite/issues?milestone=23&page=1&state=open)) - enabling research of KA Lite's efficacy through better data collection and simplified setup / admin experience.
-* `Release 0.12` ([issues](https://github.com/learningequality/ka-lite/issues?milestone=31&state=open)) ([description](https://github.com/learningequality/ka-lite/wiki/Release-0.12)) - Community-building via refactoring, documentation, and improving test coverage.
-* `Release 0.11.2` ([issues](https://github.com/learningequality/ka-lite/issues?milestone=30&state=open)) (description) - Iterative release (bugfixes & small feature extensions)
+* `Nalanda RCT` ([issues](https://github.com/learningequality/ka-lite/issues?milestone=23&page=1&state=open)) - enabling research of KA Lite's efficacy through better data collection and simplified setup / admin experience.  Secondary features include: using a refactored codebase, making KA Lite more mobile-friendly.
 
-#### Future deliverables ####
-
-* `Release 0.13` ([issues](https://github.com/learningequality/ka-lite/issues?milestone=21&page=1&state=open)) ([description](https://github.com/learningequality/ka-lite/wiki/Release-0.13)) - Installation & Registration streamlining
-
-#### Recent deliverables ####
+#### Past deliverables ####
 
 You can get a sense of what we've completed by reviewing these.
 * `Release 0.11.1` ([issues](https://github.com/learningequality/ka-lite/issues?milestone=8&page=1&state=open)) ([description](https://github.com/learningequality/ka-lite/wiki/Release-0.11)) - Internationalization (translations, dubbed videos, language pack downloads and updates)
