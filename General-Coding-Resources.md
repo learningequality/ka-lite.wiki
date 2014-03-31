@@ -17,6 +17,7 @@ from scratch. All the coding is done in the browser, through small, bite size ch
 [The Django Tutorial](https://docs.djangoproject.com/en/1.4/intro/tutorial01/) is the best introduction to how Django works to create a web application. Completion of this tutorial will help you figure out your models from your views, and get you introduced the the Django templating language. (_Back End Focus_)
 
 For a jumpstart on templating see this intro to [Django templating](http://jeffcroft.com/blog/2006/feb/21/django-templates-an-introduction/). (_Front End Focus_)
+
 [More templating tutorials](https://code.djangoproject.com/wiki/Tutorials#Templates).
 
 ### jQuery
