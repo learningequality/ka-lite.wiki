@@ -11,7 +11,7 @@
 
 *1-2 sentence description of what you expected to happen*
 
-**Expected Behavior**: 
+**Current Behavior**: 
 
 *1-2 sentence description of what is currently happening*
 
