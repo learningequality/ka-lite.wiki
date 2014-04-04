@@ -22,6 +22,8 @@ For a jumpstart on templating see this intro to [Django templating](http://jeffc
 
 ### jQuery
 
+[Codecademy's jQuery class](http://www.codecademy.com/tracks/jquery). (_Front End Focus_)
+
 [jQuery 101](https://learn.jquery.com/javascript-101/) has a good overview of the basics of jQuery, the Javascript library that powers much of the front end code of KA Lite. (_Front End Focus_)
 
 ## I can see my house from here!
