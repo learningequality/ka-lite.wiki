@@ -3,7 +3,7 @@ KA Lite is a medium-size project, so keeping a well-defined structure is essenti
 Below is an outline of the directory structure for the project, as well as how apps are currently structured.
 
 
-## Directories
+## Project Directories
 The KA Lite project has the following subdirectories:
 
 ### Code
@@ -13,7 +13,6 @@ The KA Lite project has the following subdirectories:
 
 ### Resources
 * [content](https://github.com/learningequality/ka-lite/tree/master/content) - contains video files and video preview images
-* [data](https://github.com/learningequality/ka-lite/tree/develop/data) - private json data files the server uses
 * [docs](https://github.com/learningequality/ka-lite/tree/master/docs) - .md files for developers and KA Lite users
 * [locale](https://github.com/learningequality/ka-lite/tree/master/locale) - contains translations that are downloaded via language pack updates
 
