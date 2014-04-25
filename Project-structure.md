@@ -10,6 +10,7 @@ The KA Lite project has the following subdirectories:
 * [kalite](https://github.com/learningequality/ka-lite/tree/master/kalite) - Django apps we've created or downloaded and modified for the ka lite projects
 * [python-packages](https://github.com/learningequality/ka-lite/tree/master/python-packages) - Django apps and Python package dependencies for apps within `kalite`
 * [scripts](https://github.com/learningequality/ka-lite/tree/master/scripts) - OS-specific scripts for starting/stopping server (and other similar tasks)
+* [static-libraries](https://github.com/learningequality/ka-lite/tree/master/static-libraries) - Downloaded static libraries that are shared across all apps.
 
 ### Resources
 * [content](https://github.com/learningequality/ka-lite/tree/master/content) - contains video files and video preview images
