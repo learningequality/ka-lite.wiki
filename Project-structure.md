@@ -21,8 +21,6 @@ The KA Lite project has the following subdirectories:
 ### KA Lite created / modified apps
 
 Distributed server-specific - only used on the installable KA Lite server
-* chronograph - Like UNIX `cron`: runs jobs (Django management commands), keeps logs
-* config - generic app for setting server config options in the database
 * django_cherrypy_wsgiserver - wrapper around cherrypy for use in Django
 * khanload - code and commands for downloading Khan Academy's topic tree and user data
 * updates - sister app of chronograph; updates job status from back-end management commands to the front-end UI
@@ -36,16 +34,16 @@ Shared - Shared between both technologies
 * tests - framework for functional and performance testing
 * utils - app-independent utilities (could be shared with the world!)
 
-Central server-specific - only used on our online website and central data repository
-* central - main KA Lite website
-* contact - contact form
-* faq - FAQ page
-* registration - user registration and sign-in
-* stats - summaries of data shared centrally.
-
 ### Library apps
 
 These are located in the `python-packages` directory.
+
+Shared FLE libraries
+* fle_utils - includes:
+    * chronograph
+    * config
+* playground
+* securesync
 
 True libraries - usually get via `sudo apt-get`, but we download and ship for offline completeness
 * cherrypy
@@ -71,16 +69,12 @@ External helpers - Collected from around the web, we use this code without modif
 * iso8601
 * khanacademy
 * memory_profiler
-* mplayer
 * oauth
 * pbkdf2
 * polib
 * postmark
 * pyasn1
 * werkzeug
-
-Internal helpers - Other projects we authored, but that is used without modification here.
-* playground
 
 
 <a name="app-structure"></a>
