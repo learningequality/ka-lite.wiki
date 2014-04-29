@@ -19,6 +19,7 @@ Welcome to the ka-lite wiki!  Use this page to get to know our dev processes and
 #### Project (code) documentation ####
 * [Project structure](Project structure)
 * [Inter-app dependencies](Inter-app dependencies)
+* [[Common variables and values]]
 
 #### Guide to Testing ####
 * [[Creating new issues]]
