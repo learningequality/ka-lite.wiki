@@ -2,6 +2,20 @@ The relationship between apps should be explicit and intentional.
 
 **All** apps within the `kalite` directory are dependent on `settings.py` (at least until #1644 is complete).
 
+### KA Lite app definitions
+
+* `i18n`: knows about languages, language packs, and language mappings between `youtube_id` and `video_id` 
+* `facility`: authentication and user grouping system.  Accesses `i18n` to allow users to set a default language limited to the languages currently available.
+* `main`: associates `facility` users with khan academy (exercise & video logs) and login (userlog) data.
+* `khanload`: allow importing of data from khan academy, either into the `main` data sources, or into the database (`main` models)
+* `coachreports`: reports on top of `main` data
+* `control_panel`: views on users, user groups, and hooks into their data.
+* `updates`: allows updating of language packs (via `i18n`), videos (via `main`), and software.
+* `distributed`: combines all apps together.
+
+
+### KA Lite inter-app dependencies
+
 #### Project-independent (and so won't be included in the list of dependencies):
 * `fle-utils` - no dependencies. internal utilities for FLE. pretty much everything depends on it :)
 * `fle-utils/chronograph` - no dependencies.
@@ -23,7 +37,3 @@ The relationship between apps should be explicit and intentional.
 * `shared` - None / Not applicable
 * `testing` - None / Not applicable
 * `updates` - Depends on `main`... but could be refactored to become an independent library
-
-#### Suggestions:
-1. *(hard but important)* Remove all references of `i18n` from main (or vice verse), to avoid circular dependency.  Or, move relevant `i18n` code into `main`, as a fundamental circular dependency may indicate an arbitrary separation (in terms of apps)
-2. *(not fun at all)* Try to separate `updates` into parts that are more independent / related to `chronograph`, and parts that are more related to `distributed`.
