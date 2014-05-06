@@ -10,6 +10,12 @@ Because we want an extremely low friction cross-platform installation process, w
 
 Soft dependencies on a package with binaries is fine; e.g., for efficiency reasons, the project takes advantage of `python-m2crypto` if available, but falls back to `python-rsa` (a pure Python implementation) otherwise.
 
+### Git commits
+
+#### commit messages
+
+Try to use present-tense, imperative-mood sentences for your commit messages, as this is what Git uses for its merge commits by default. For example: "__Create__ a styling table for the frontpage" rather than "creates" or "created".
+
 ### Python 2.6 restrictions
 
 KA Lite lists Python 2.6 or 2.7 as a dependency, and thus any code written needs to be backwards compatible with Python 2.6, meaning:
