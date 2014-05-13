@@ -1,3 +1,5 @@
+Create a new issue by [signing in](https://github.com/login) to GitHub, visiting our [issues page](https://github.com/learningequality/ka-lite/issues) and clicking the green "New Issue" button. Please create your issue in the format specified below. 
+
 ### Issue format:
 `[issue title]` 
 
