@@ -55,7 +55,14 @@ There are a number of items that invalidate pages:
 
 * translated exercises - NYI
 
-### Viewing cache items
+### How to manipulate the cache:
 
-### Clearing cache items
+We have a Django command for viewing, clearing, or pre-generating the cache:
 
+* `manage.py cache create` pre-generates cache items for all items in the video topic tree and video/exercise pages.
+* `manage.py cache show` shows all URLs that currently have stored items in the cache.
+* `manage.py cache clear` clears all items from the cache.
+
+### How to disable caching:
+
+If you do need to turn off caching for debugging/development purposes, it is possible. However, please **do NOT** turn off caching by default. We need to use this code and make sure we find any bugs instead of our offline users. To turn off caching while debugging, add the line `CACHE_TIME=0` to your `local_settings.py` file.  Please remember to comment out that line after debugging, to re-enable caching.
