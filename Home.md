@@ -2,21 +2,11 @@ Welcome to KA Lite - an open-source project created and maintained by the [Found
 
 This wiki is the main source of documentation for **_developers_** working with (or contributing to) the KA Lite project. If this is your first time hearing about KA Lite, we recommend starting with the [KA Lite website](http://kalite.learningequality.org/). 
 
-## Dev team resources
-
-* Our [dev calendar](https://www.google.com/calendar/embed?src=bGVhcm5pbmdlcXVhbGl0eS5vcmdfdGU2cmpkdnBkMXJhbjNzamNtMnQ3dTd0YTRAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ), defining (online) dev meetings, deliverable dates, and milestones along the way.
-* Our [dev Google group](https://groups.google.com/a/learningequality.org/forum/#!forum/dev), where we send notifications and updates.
-* Our [HipChat dev room](https://www.hipchat.com/gep6eeoD7), a live chatroom where you can stop by and ask questions or hang out with other developers.
-* Soon to come: a [dev roster](KA-Lite-dev-roster), defining people, their areas of interest & expertise, and contact information.
-
-## Software documentation
-
-#### Guide to Contributing ####
-* [Getting started](Getting started)
-* [Coding tutorial resources](General Coding Resources)
-* [Coding guidelines and conventions](Coding guidelines and conventions)
-* [Submitting pull requests](Submitting pull requests)
-* [Tips and Tricks](Tips and tricks)
+## The Essentials  
+* [Getting started](Getting started): Everything you need to get KA Lite up and running and start exploring the code
+* [Communication & Coordination](Communication and Coordination): How to stay in touch with the team
+* [Coding guidelines and conventions](Coding guidelines and conventions): Important things to know before making contributions
+* [Submitting pull requests](Submitting pull requests): Once you've got an issue identified, here's how to make sure you've covered all your bases in your fix, and submit your first PR
 
 #### Project (code) documentation ####
 * [Project structure](Project structure)
@@ -24,7 +14,7 @@ This wiki is the main source of documentation for **_developers_** working with 
 * [[Common variables and values]]
 
 #### Guide to Testing ####
-* [[Creating new issues]]
+* [Creating Issues](Report Bugs by Creating Issues)  
 * [Unit tests Part 1](https://github.com/learningequality/ka-lite/wiki/Guide:-Writing-unit-tests---Part-1)
 * [Unit tests Part 2](https://github.com/learningequality/ka-lite/wiki/Guide:-Writing-unit-tests-Part-2)
 
@@ -45,3 +35,7 @@ Check the [dev calendar](https://www.google.com/calendar/embed?src=bGVhcm5pbmdlc
 You can get a sense of what we've completed by reviewing these.
 * `Release 0.11.1` ([issues](https://github.com/learningequality/ka-lite/issues?milestone=8&page=1&state=open)) ([description](https://github.com/learningequality/ka-lite/wiki/Release-0.11)) - Internationalization (translations, dubbed videos, language pack downloads and updates)
 * `Release 0.10.3` ([issues](https://github.com/learningequality/ka-lite/issues?milestone=25&state=closed)) ([description](https://github.com/learningequality/ka-lite/wiki/Release-0.10.3)) - iterative release (improved performance, topic update)
+
+### Extra goodies 
+* [Coding tutorial resources](General Coding Resources)
+* [Tips and Tricks](Tips and tricks)
