@@ -8,14 +8,14 @@
 
 from scratch. All the coding is done in the browser, through small, bite size chunks to get you independently coding.
 
-## Python
+## Diving Deeper
+
+### Python
 
 * [Awesome Python Experience](http://awesomepython.com/)
 * [learnpython.org](http://www.learnpython.org/)
 * [Wikibook on Python Programming](http://en.wikibooks.org/wiki/Python_Programming)
 * [Learn Python the Hard Way](http://learnpythonthehardway.org/book/) 
-
-## Diving Deeper
 
 ### Django
 
