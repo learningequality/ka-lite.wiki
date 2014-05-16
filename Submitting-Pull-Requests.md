@@ -2,7 +2,7 @@ Before submitting a Pull Request, please review each of the following items.
 
 ## Coding Guidelines and Conventions
 
-We expect submitted code to follow our [code conventions and styling](https://github.com/learningequality/ka-lite/wiki/Coding-guidelines-and-conventions).  We also have careful guidelines about [app structure and inter-app dependencies](https://github.com/learningequality/ka-lite/wiki/Coding-guidelines-and-conventions), including expectations about how commits are structured.
+We expect submitted code to follow our [code conventions and styling](https://github.com/learningequality/ka-lite/wiki/Coding-guidelines-and-conventions).  We also have careful guidelines about [app structure and inter-app dependencies](https://github.com/learningequality/ka-lite/wiki/Coding-guidelines-and-conventions#code-structure-guidelines), including expectations about how commits are structured.
 
 
 ## Documentation
@@ -89,5 +89,4 @@ Files should be contained within the app in a `tests` directory.
 `API Tests`
 
 `Browser Tests`
-
 
