@@ -1,0 +1,39 @@
+## Thanks for volunteering your time to help translate KA Lite! 
+
+Here's how to get started:
+
+1. Sign up for the [KA Lite Volunteer Translation Corp](http://eepurl.com/Nhvs1).
+2. Create an account on [CrowdIn](https://crowdin.net/project/ka-lite), our online translations portal.
+3. Start contributing translations on [CrowdIn](https://crowdin.net/project/ka-lite)!
+
+
+## Finished all of the KA Lite content?
+Head on over to [Khan Academy's CrowdIn](https://crowdin.net/project/khanacademy) and contribute translations to the following files and strings.  Note that these are the Khan Academy Topics, Exercises, and Video data--so your translations will be used by KA Lite and potentially Khan Academy too!
+Not all files and strings are used in KA Lite.  So please focus your translation efforts on files and strings that we use, which we've listed below:
+ 
+
+Find files in all directories, starting with "learn", and ending in "-exercises", "-videos", or without any ending at al
+
+Examples (for Polish (pl)):
+* _high_priority_content/learn.math.arithmetic-pl.po
+* _high_priority_content/learn.math.arithmetic-exercises-pl.po
+* _high_priority_content/learn.math.arithmetic-videos-pl.po
+
+and
+
+* learn.economics-finance-domain.macroeconomics-pl.po
+* learn.economics-finance-domain.macroeconomics-exercises-pl.po
+* learn.economics-finance-domain.macroeconomics-videos-pl.po
+
+Keep finding more, just like that! Also please translate these two critical files:
+
+* _high_priority_platform/_other_-pl.po
+* _high_priority_platform/content.chrome-pl.po
+
+Strings:  Within the files above, only translate strings that contain the following in their comment field:
+* ... of/for exercise ...
+* ... of/for video ...
+* ... of/for topic ...
+
+## Have some questions?
+Email us at translations@learningequality.org 
