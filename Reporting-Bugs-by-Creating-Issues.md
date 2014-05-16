@@ -1,4 +1,6 @@
-Create a new issue by [signing in](https://github.com/login) to GitHub, visiting our [issues page](https://github.com/learningequality/ka-lite/issues) and clicking the green "New Issue" button. Please create your issue in the format specified below. 
+If you encounter a bug while testing or using KA Lite, we'd love it if you could report it to us! In GitHub, bugs can be reported through the "Issue" feature. 
+
+You can create a new issue by [signing in](https://github.com/login) to GitHub, visiting our [issues page](https://github.com/learningequality/ka-lite/issues) and clicking the green "New Issue" button. Below, we've explained how to create a really great bug report, which will help our team of open source developers get a fix in as quickly as possible! 
 
 ### Issue format:
 **Issue title:** *1-sentence description of the issue* 
