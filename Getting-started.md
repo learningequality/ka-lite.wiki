@@ -1,6 +1,6 @@
 Firstly, thank you for your interest in contributing to KA Lite! The project was founded by volunteers dedicated to helping make educational materials more accessible to those in need, and every contribution makes a difference. 
 
-Feel free to follow the instructions below to start playing with the codebase.  When you're ready, take a look at the [GitHub issues page](https://github.com/learningequality/ka-lite/issues) (filter by milestone, based on [current deliverables](https://github.com/learningequality/ka-lite/wiki#deliverables)) and jump right in, or   contact us ([email](mailto:dev@learningequality.org) or [hipchat](https://www.hipchat.com/gep6eeoD7)) for more details about our latest priorities.
+Feel free to follow the instructions below to start playing with the codebase.  When you're ready, take a look at the [GitHub issues page](https://github.com/learningequality/ka-lite/issues) (filter by milestone, based on [current deliverables](https://github.com/learningequality/ka-lite/wiki#deliverables)) and jump right in, or contact us ([email](mailto:dev@learningequality.org) or [hipchat](https://www.hipchat.com/gep6eeoD7)) for more details about our latest priorities.
 
 ### Setting up KA Lite for development
 
@@ -28,9 +28,4 @@ You should be all set and ready to go! To check, run `python manage.py kaserve`,
 
 **Check out our [style guide](Coding guidelines and conventions) for tips on making changes and our [instructions for submitting pull requests](Submitting pull requests) to get your changes included in the main the project!**
 
-### Where does communication happen?
-
-1. Any public, general development questions/announcements can go on the [KA Lite dev Google group](groups.google.com/forum/?fromgroups#!forum/ka-lite-dev). (Join it so you'll receive these messages, too.)
-2. Our [HipChat dev room](https://www.hipchat.com/gep6eeoD7) is a public, live chatroom where you can stop by and ask questions or hang out with other developers.
-3. Feature requests/bug reports can go on the [GitHub issues page](https://github.com/learningequality/ka-lite/issues).
-4. [Like the project on Facebook](https://www.facebook.com/kaliteproject) and [follow it on Twitter](https://twitter.com/ka_lite) to stay in the loop.
+Now that you have KA Lite up and running, take a look at the [GitHub issues page](https://github.com/learningequality/ka-lite/issues) and jump right in, or contact us ([email](mailto:dev@learningequality.org) or [hipchat](https://www.hipchat.com/gep6eeoD7)) for more details about our latest priorities.
