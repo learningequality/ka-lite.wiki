@@ -3,7 +3,8 @@
 KA Lite contains a subset of content of Khan Academy.  We currently do not contain the following content:
 
 * SAT (200+ videos, 10+ exercises)
-* Partner content (Stanford University) ()
+* Partner content (Stanford University)
+* Partner content (Crash Course)
 * Computer science ()
 
 ## Functional
