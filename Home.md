@@ -1,4 +1,6 @@
-Welcome to the ka-lite wiki!  Use this page to get to know our dev processes and to join the project! 
+Welcome to KA Lite - an open-source project created and maintained by the [Foundation for Learning Equality](http://learningequality.org/) that provides offline access to Khan Academy materials to the 4.5 billion people around the world without Internet. 
+
+This wiki is the main source of documentation for **_developers_** working with (or contributing to) the KA Lite project. If this is your first time hearing about KA Lite, we recommend starting with the [KA Lite website](http://kalite.learningequality.org/). 
 
 ## Dev team resources
 
@@ -25,12 +27,6 @@ Welcome to the ka-lite wiki!  Use this page to get to know our dev processes and
 * [[Creating new issues]]
 * [Unit tests Part 1](https://github.com/learningequality/ka-lite/wiki/Guide:-Writing-unit-tests---Part-1)
 * [Unit tests Part 2](https://github.com/learningequality/ka-lite/wiki/Guide:-Writing-unit-tests-Part-2)
-
-#### User Manual ####
-* [[User Manual]] (top-level entry point)
-    * [[Admin Manual]]
-    * [[Teacher Manual]]
-    * [[Student Manual]]
 
 <a name="deliverables"></a>
 ## Deliverables
