@@ -8,7 +8,7 @@
 
 from scratch. All the coding is done in the browser, through small, bite size chunks to get you independently coding.
 
-Other Python resources include:
+## Python
 
 * [Awesome Python Experience](http://awesomepython.com/)
 * [learnpython.org](http://www.learnpython.org/)
