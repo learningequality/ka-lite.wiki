@@ -1,27 +1,27 @@
-Welcome to KA Lite - an open-source project created and maintained by the [Foundation for Learning Equality](http://learningequality.org/) that provides offline access to Khan Academy materials to the 4.5 billion people around the world without Internet. 
+# Welcome to the KA Lite Wiki! 
 
-This wiki is the main source of documentation for **_developers_** working with (or contributing to) the KA Lite project. If this is your first time hearing about KA Lite, we recommend starting with the [KA Lite website](http://kalite.learningequality.org/). 
+KA Lite is an open-source Python/Django project created and maintained by the [Foundation for Learning Equality](http://learningequality.org/) that provides offline access to Khan Academy materials to the 4.5 billion people around the world without Internet. 
 
-## The Essentials  
-* [Getting started](Getting started): Everything you need to get KA Lite up and running and start exploring the code
-* [Communication & Coordination](Communication and Coordination): How to stay in touch with the team
-* [Coding guidelines and conventions](Coding guidelines and conventions): Important things to know before making contributions
-* [Submitting pull requests](Submitting pull requests): Once you've got an issue identified, here's how to make sure you've covered all your bases in your fix, and submit your first PR
+This wiki is the main source of documentation for **_developers_** contributing to the KA Lite project. It has been organized like an FAQ, with outbound links to resources beneath commonly asked questions. 
 
-#### Project (code) documentation ####
-* [Project structure](Project structure)
-* [Inter-app dependencies](Inter-app dependencies)
-* [[Common variables and values]]
+## What is KA Lite and why is it important?
 
-#### Guide to Testing ####
-* [Creating Issues](Report Bugs by Creating Issues)  
-* [Unit tests Part 1](https://github.com/learningequality/ka-lite/wiki/Guide:-Writing-unit-tests---Part-1)
-* [Unit tests Part 2](https://github.com/learningequality/ka-lite/wiki/Guide:-Writing-unit-tests-Part-2)
+* Check out the [KA Lite website](https://kalite.learningequality.org/) to learn more about KA Lite!  
+* Read the [FLE Mission](https://learningequality.org/about/) page to understand why we started and what the ultimate vision is.
 
-<a name="deliverables"></a>
-## Deliverables
+## At a high-level, how does the app work? 
 
-Check the [dev calendar](https://www.google.com/calendar/embed?src=bGVhcm5pbmdlcXVhbGl0eS5vcmdfdGU2cmpkdnBkMXJhbjNzamNtMnQ3dTd0YTRAZ3JvdXAuY2FsZW5kYXIuZ29vZ2xlLmNvbQ) for planned deliverable milestones and release dates
+* Check out the [[Project structure]] page for an overview of how the code works. 
+
+## How do I get started contributing? 
+
+* Check out the [[Getting started]] page for instructions on setting up your dev environment and running the code. 
+* Once you've toyed around with things, check out our [style & structure guide](Coding guidelines and conventions) to understand more about the conventions we use. 
+* Now that you're up to speed on conventions, you're probably itching to make some contributions! Head over to the [GitHub issues page](https://github.com/learningequality/ka-lite/issues) and take a look at the current project priorities. Try filtering by milestone. If you find a bug in your testing, please [submit  your own issue](Report Bugs by Creating Issues)!
+* Once you've identified an issue and you're ready to start hacking on a solution, read through our instructions for [submitting pull requests](Submitting pull requests) so that you know you can cover all your bases when submitting your fix! 
+
+
+## What has been done thus far?
 
 #### Current deliverables ####
 * `Nalanda RCT` -  ([issues for release 1](https://github.com/learningequality/ka-lite/issues?milestone=23&page=1&state=open))enabling research of KA Lite's efficacy through better data collection and simplified setup / admin experience.  Secondary features include: using a refactored codebase, making KA Lite more mobile-friendly.
@@ -35,6 +35,28 @@ Check the [dev calendar](https://www.google.com/calendar/embed?src=bGVhcm5pbmdlc
 You can get a sense of what we've completed by reviewing these.
 * `Release 0.11.1` ([issues](https://github.com/learningequality/ka-lite/issues?milestone=8&page=1&state=open)) ([description](https://github.com/learningequality/ka-lite/wiki/Release-0.11)) - Internationalization (translations, dubbed videos, language pack downloads and updates)
 * `Release 0.10.3` ([issues](https://github.com/learningequality/ka-lite/issues?milestone=25&state=closed)) ([description](https://github.com/learningequality/ka-lite/wiki/Release-0.10.3)) - iterative release (improved performance, topic update)
+
+## Where can I read more in-depth docs?
+
+It's a work in progress, but we've created some specific docs on certain topics, and they're listed below: 
+
+* [Inter-app dependencies](Inter-app dependencies)
+* [[Common variables and values]]
+* [Creating Issues](Report Bugs by Creating Issues)  
+* [Unit tests Part 1](https://github.com/learningequality/ka-lite/wiki/Guide:-Writing-unit-tests---Part-1)
+* [Unit tests Part 2](https://github.com/learningequality/ka-lite/wiki/Guide:-Writing-unit-tests-Part-2)
+* [[Caching]]
+* [[Benchmarking the Raspberry Pi]]
+* [[Internationalization: Coding]]
+* [[Securesync: How Cross Computer Syncing Works]]
+* [[Student data records]]
+* [[The setup codepath]]
+* [[The topic tree]] 
+
+## How do I contact you people for help and support? 
+
+* To get (and stay) in touch with the team, check out our page on [communication & coordination](Communication and Coordination).
+
 
 ### Extra goodies 
 * [Coding tutorial resources](General Coding Resources)
