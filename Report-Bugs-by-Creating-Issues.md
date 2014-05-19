@@ -38,3 +38,7 @@ Steps to reproduce:
 **Issue title:** Deleting a facility doesn't work.
 
 **Issue Body:** I clicked the delete link but I just saw JSON.
+
+### Can't create a GitHub account
+
+If you aren't able to create a GitHub account, please feel free to email our dev team a bug report. Please format your report as instructed above, and email the report to support [at] learningequality.org and we will create the issue for you as long as it's correctly formatted! 
