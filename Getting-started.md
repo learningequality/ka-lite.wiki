@@ -1,6 +1,4 @@
-Firstly, thank you for your interest in contributing to KA Lite! The project was founded by volunteers dedicated to helping make educational materials more accessible to those in need, and every contribution makes a difference. 
-
-Feel free to follow the instructions below to start playing with the codebase.  When you're ready, take a look at the [GitHub issues page](https://github.com/learningequality/ka-lite/issues) (filter by milestone, based on [current deliverables](https://github.com/learningequality/ka-lite/wiki#deliverables)) and jump right in, or contact us ([email](mailto:dev@learningequality.org) or [hipchat](https://www.hipchat.com/gep6eeoD7)) for more details about our latest priorities.
+Firstly, thank you for your interest in contributing to KA Lite! The project was founded by volunteers dedicated to helping make educational materials more accessible to those in need, and every contribution makes a difference. The instructions below should get you up and running with the code in no time! 
 
 ### Setting up KA Lite for development
 
@@ -25,7 +23,3 @@ There are a couple of ways  to put a local copy of your fork into your local mac
   8. Run `python manage.py setup --username=admin --password=pass --noinput`
 
 You should be all set and ready to go! To check, run `python manage.py kaserve`, wait for the output to stop scrolling, and then visit `127.0.0.1:8000` in your browser.
-
-**Check out our [style guide](Coding guidelines and conventions) for tips on making changes and our [instructions for submitting pull requests](Submitting pull requests) to get your changes included in the main the project!**
-
-Now that you have KA Lite up and running, take a look at the [GitHub issues page](https://github.com/learningequality/ka-lite/issues) and jump right in, or contact us ([email](mailto:dev@learningequality.org) or [hipchat](https://www.hipchat.com/gep6eeoD7)) for more details about our latest priorities.
