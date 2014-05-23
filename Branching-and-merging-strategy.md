@@ -54,7 +54,8 @@ Here is a further breakdown of the type of fixes that will go to each branch, an
                                                   \
                                                    \
                                                     \
-                                                     \  Develop -- long-term public features
+                                                     \  Develop -- 
+                                                      \ long-term public features
                                                        ---------
 
 ```
