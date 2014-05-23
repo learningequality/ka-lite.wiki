@@ -30,7 +30,7 @@ Here is a further breakdown of the type of fixes that will go to each branch, an
 
 
  Master -- hotfixes
----------\
+-------->\
           \
            \
             \
@@ -39,7 +39,7 @@ Here is a further breakdown of the type of fixes that will go to each branch, an
                \   Release branches -- 
                 \  noncritical fixes, 
                  \ short-term public features
-                  -----------\
+                  ->-------->\
                               \
                                \
                                 \
@@ -47,7 +47,7 @@ Here is a further breakdown of the type of fixes that will go to each branch, an
                                   \
                                    \  Project branches -- 
                                     \ project-specific features
-                                     ---------\
+                                     ->------>\
                                                \
                                                 \
                                                  \
@@ -56,6 +56,6 @@ Here is a further breakdown of the type of fixes that will go to each branch, an
                                                     \
                                                      \  Develop -- 
                                                       \ long-term public features
-                                                       ---------
+                                                       ->------>
 
 ```
