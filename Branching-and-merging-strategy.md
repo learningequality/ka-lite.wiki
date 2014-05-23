@@ -15,9 +15,9 @@ We have decided to arrange these branches into a roughly linear sequence, to sim
 Choosing where to branch off from and target a pull request depends on an assessment of three factors: how urgent the fix/feature is, how risky (in terms of introducing other bugs) the required changes are, and how long it will take to develop.
 
 ```
-                      Master     Release                          Projects     Develop
-                    <------------------------------------------------------------------->
-                      More urgent                                             More risky
+      Master     Release                          Projects     Develop
+    <------------------------------------------------------------------->
+      More urgent                                             More risky
 
 ```
 
