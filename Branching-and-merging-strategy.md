@@ -15,9 +15,41 @@ We have decided to arrange these branches into a roughly linear sequence, to sim
 Choosing where to branch off from and target a pull request depends on an assessment of three factors: how urgent the fix/feature is, how risky (in terms of introducing other bugs) the required changes are, and how long it will take to develop.
 
 ```
-  develop <- project <- release <- master
-<---- more risky, err towards this end ----
---- more urgent, err towards this end ---->
+                      Master     Release                          Projects     Develop
+                    <------------------------------------------------------------------->
+                      More urgent                                             More risky
+
+```
+
+```
+
+
+
+  Master -- hotfixes
+--------------------\
+                     \
+                      \
+                       \
+                        \
+                         \
+                          \  Release branches -- noncritical fixes, short-term public features
+                           -------------------\
+                                               \
+                                                \
+                                                 \
+                                                  \
+                                                   \
+                                                    \  Project branches -- project-specific features
+                                                     ---------------------\
+                                                                           \
+                                                                            \
+                                                                             \
+                                                                              \
+                                                                               \
+                                                                                \
+                                                                                 \  Develop -- long-term public features
+                                                                                  ----------------------
+
 ```
 
 For example, a critical hotfix that involves a small, low-risk code change should branch from and target back to the master branch, whereas a more involved, and simply "nice to have", feature should target the develop branch. 
