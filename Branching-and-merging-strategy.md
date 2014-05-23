@@ -28,29 +28,30 @@ Here is a further breakdown of the type of fixes that will go to each branch, an
 
 
 
-  Master -- hotfixes
--------------------->
-                     \
-                      \
-                       \
-                        \    Release branches
-                         \   noncritical fixes,
-                          \  short-term public features
-                           ->----------------->
+
+ Master -- hotfixes
+---------\
+          \
+           \
+            \
+             \
+              \
+               \  Release branches -- noncritical fixes, short-term public features
+                ----------\
+                           \
+                            \
+                             \
+                              \
+                               \
+                                \  Project branches -- project-specific features
+                                 ---------\
+                                           \
+                                            \
+                                             \
+                                              \
                                                \
                                                 \
-                                                 \
-                                                  \
-                                                   \
-                                                    \  Project branches -- project-specific features
-                                                     ->------------------->
-                                                                           \
-                                                                            \
-                                                                             \
-                                                                              \
-                                                                               \
-                                                                                \
-                                                                                 \  Develop -- long-term public features
-                                                                                  ->------------------->
+                                                 \  Develop -- long-term public features
+                                                  ---------
 
 ```
