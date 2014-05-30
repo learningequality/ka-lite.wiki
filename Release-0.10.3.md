@@ -2,9 +2,7 @@
 
 _**Target release date**_: End of January, 2014
 
-_**Status**_: central server has been released; distributed server has not. 
-
-_**Outstanding issues**_: [found here](https://github.com/learningequality/ka-lite/issues?milestone=25&state=open)
+_**Status**_: [released](https://github.com/learningequality/ka-lite/releases/tag/v0.10.3)
 
 ### Goals ###
 
