@@ -24,7 +24,7 @@ This wiki is the main source of documentation for **_developers_** contributing 
 ## What has been done thus far?
 
 #### Current deliverables ####
-* `Nalanda RCT` - enabling research of KA Lite's efficacy through better data collection and simplified setup / admin experience.  Secondary features include: using a refactored codebase, making KA Lite more mobile-friendly.
+* `Nalanda RCT` ([closed issues](https://github.com/learningequality/ka-lite/issues?milestone=23&state=closed)) - enabling research of KA Lite's efficacy through better data collection and simplified setup / admin experience.  Secondary features include: using a refactored codebase, making KA Lite more mobile-friendly.
 * `KA Lite v.0.12.0` ([description](https://github.com/learningequality/ka-lite/wiki/Release-0.12) / [issues](https://github.com/learningequality/ka-lite/issues?milestone=36&page=1&state=open)) - Issues needing to be resolved before a public release of the Nalanda RCT1 feature branch.
 
 #### Planned deliverables ####
@@ -33,7 +33,7 @@ This wiki is the main source of documentation for **_developers_** contributing 
 
 #### Past deliverables ####
 You can get a sense of what we've completed by reviewing these.
-* `Release 0.11.1` ([description](https://github.com/learningequality/ka-lite/wiki/Release-0.11)) - Internationalization (translations, dubbed videos, language pack downloads and updates)
+* `Release 0.11.1` ([description](https://github.com/learningequality/ka-lite/wiki/Release-0.11) / [closed issues](https://github.com/learningequality/ka-lite/issues?milestone=34&state=closed)) - Internationalization (translations, dubbed videos, language pack downloads and updates)
 * `Release 0.10.3` ([description](https://github.com/learningequality/ka-lite/wiki/Release-0.10.3) / [closed issues](https://github.com/learningequality/ka-lite/issues?milestone=25&state=closed)) - iterative release (improved performance, topic update)
 
 ## Where can I read more in-depth docs?
