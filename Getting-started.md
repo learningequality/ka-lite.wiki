@@ -22,4 +22,4 @@ There are a couple of ways  to put a local copy of your fork into your local mac
   7. Run `echo "DEBUG = True" > local_settings.py`
   8. Run `python manage.py setup --username=admin --password=pass --noinput`
 
-You should be all set and ready to go! To check, run `python manage.py kaserve`, wait for the output to stop scrolling, and then visit `127.0.0.1:8000` in your browser.
+You should be all set and ready to go! To check, run `python manage.py kaserve`, wait for the output to stop scrolling, and then visit `127.0.0.1:8008` in your browser.
