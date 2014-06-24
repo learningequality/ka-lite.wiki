@@ -141,3 +141,8 @@ This directory contains code from external projects, and as such should not be m
 The file `khan-site.css` is from khan-exercises, and we don't want to modify it, in case we want to update it from there in the future. Instead, most CSS styling goes in khan-lite.css, and will override any styles defined in `khan-site.css`. 
 
 For styles that will only ever be used on a single page, they can be defined in a `<style>` block inside `{% block headcss %}`. Avoid using inline (tag attribute) styles at all costs.
+
+
+### Django templates
+
+We have a custom `static` tag that automatically appends a hash to the static url. This makes sure that we reload the assets whenever we update the server through the update process. We strongly recommend that you enable this to make sure that your assets are reloaded on every software update. To do so, just do a `{% load kalite_staticfiles %}` instead of a `{% load staticfiles %}` in your templates.
