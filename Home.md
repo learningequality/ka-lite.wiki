@@ -28,7 +28,7 @@ This wiki is the main source of documentation for **_developers_** contributing 
 * `KA Lite v.0.12.0` ([description](https://github.com/learningequality/ka-lite/wiki/Release-0.12) / [issues](https://github.com/learningequality/ka-lite/issues?milestone=36&page=1&state=open)) - Issues needing to be resolved before a public release of the Nalanda RCT1 feature branch.
 
 #### Planned deliverables ####
-* `Nalanda RCT Release 2` ([issues](https://github.com/learningequality/ka-lite/issues?milestone=33&page=1&state=open)) - Continuing Nalanda RCT Release 1 with playlists, summative assessments, and granular data collection
+* `Nalanda RCT Release 2` ([closed issues](https://github.com/learningequality/ka-lite/issues?milestone=33&page=1&state=closed)) - Continuing Nalanda RCT Release 1 with playlists, summative assessments, and granular data collection
 * `Nalanda RCT Release 3` ([issues](https://github.com/learningequality/ka-lite/issues?milestone=32&page=1&state=open)) - Continuing Nalanda RCT Release 2 to complete the RCT toggling, documentation, and more.
 
 #### Past deliverables ####
