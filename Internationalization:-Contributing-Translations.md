@@ -1,6 +1,10 @@
 ## Thanks for volunteering your time to help translate KA Lite! 
 
-Here's how to get started:
+As of release 0.11.1 on March 13, 2014, KA Lite supports internationalization! ([Read more...](https://learningequality.org/blog/2014/i18n-released/))
+
+However, we only officially support a language once over 70% of the videos and user interface has been translated, and in order to read that threshold we need your help! You can read more about dubbing videos on [Khan Academy's website](http://khanacademy.desk.com/customer/portal/articles/353905-can-i-dub-your-videos-in-another-language-). Only videos that are included on official Khan Academy YouTube language channels will be included in KA Lite. 
+
+For user interface translations, we use a website called CrowdIn. In order to contribute translations, follow the steps below: 
 
 1. Sign up for the [KA Lite Volunteer Translation Corp](http://eepurl.com/Nhvs1).
 2. Create an account on [CrowdIn](https://crowdin.net/project/ka-lite), our online translations portal.
