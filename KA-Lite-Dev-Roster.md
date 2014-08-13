@@ -17,4 +17,5 @@ Please add your name, interests/skills, and a link to your GitHub profile.
 ----
 
 #### [Dylan Barth](https://github.com/dylanjbarth)
-
+- Familiar with (in order of experience) fle-home (incl. map), ka-lite, ka-lite-central
+- Particular interest and experience in UX, information architecture, and operational and learning processes (e.g. how the dev team works as a unit, how a developer can learn actively) 
