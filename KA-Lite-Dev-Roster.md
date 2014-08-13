@@ -9,6 +9,8 @@ Please add your name, interests/skills, and a link to your GitHub profile.
 ----
 
 #### [Richard Tibbles](https://github.com/rtibbles)
+- Familiar with ka-lite, ka-lite-central, and KA-API-Py.
+- Particular interest and experience, for ka-lite, in front end, API endpoints, and munging KA topic trees.
 
 ----
 
