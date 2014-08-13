@@ -16,8 +16,8 @@ Please add your name, interests/skills, and a link to your GitHub profile.
 ----
 
 #### [Aron Asor](https://github.com/aronasorman)
-- Familiar with ka-lite (i18n specially)
-- Interests are building internal tools, improving dev processes
+- Familiar with ka-lite (i18n specially).
+- Interests are building internal tools, improving dev processes.
 ----
 
 #### [Dylan Barth](https://github.com/dylanjbarth)
