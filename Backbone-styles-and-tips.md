@@ -8,6 +8,7 @@
 
 - Use [`listenTo`](http://backbonejs.org/#Events-listenTo) anytime you want to bind a view to an event. That way, when you later run `my_view.remove()`, the view is not only removed from the DOM, it also has its listeners unbound to avoid "phantom listeners" later.
 - Some models encapsulate persistent state (e.g. a log record that is saved to the server), while others represent temporary state to do with the user's current interactions with the interface. It's best to keep this in separate models. 
+- Views can have subviews. For now, we generally just keep track of these subviews as an attribute on the parent view, or as a list of views as an attribute on the parent view (if there are many of the same type). This way, we can loop over them later, e.g. to "remove" them and thereby clear their event listeners.
 
 ## Styles
 
