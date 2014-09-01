@@ -1,0 +1,1 @@
+I am using KA Lite version 0.12.0 on Windows 7 professional. While downloading the videos, I've got this error. Error during update: Error: 'NoneType' object has no attribute '__getitem__'
