@@ -1,21 +1,19 @@
 Before submitting a Pull Request, please review each of the following items.
 
-## [How to create a Pull Request (c/o Github)](https://help.github.com/articles/using-pull-requests)
-
 ## Getting started
 
 First, you need to determine where to branch from before writing your code. This will depend on several things (whether it's a bug fix or a larger feature, where we are in the current release cycle, etc). See the [strategy document for branching and merging](https://github.com/learningequality/ka-lite/wiki/Branching-and-merging-strategy) for guidance, but always ask if you're not sure.
 
 Once you've decided what branch to work off of -- let's say it's `develop` -- do the following:
 ```
-git checkout develop
+git checkout upstream/develop
 git checkout -b name_of_your_feature
 ```
 And after making and committing changes, push them to a branch on your fork using:
 ```
 git push origin name_of_your_feature
 ```
-Then, go to your fork and click the "New pull request" button. Someone will review your code and you can push new commits to your branch to have the updates added to the open PR (pull request).
+Then, go to your fork and click the "New pull request" button. Someone will review your code and you can push new commits to your branch to have the updates added to the open PR (pull request). See GitHub's notes for [how to create a Pull Request](https://help.github.com/articles/using-pull-requests).
 
 ## Coding Guidelines and Conventions
 
