@@ -25,21 +25,17 @@ For example, a critical hotfix that involves a small, low-risk code change shoul
 
 Here is a further breakdown of the type of fixes that will go to each branch, and the general flow of the code with the implemented merge strategy:
 ```
-
- Master (hotfixes)
- ------->\
-          \
-           \    Release branches 
-            \   (noncritical fixes, 
-             \   short-term public features)
-              ->-------->\
-                          \
-                           \   Project branches
-                            \  (project-specific features)
-                             ->------>\
-                                       \
-                                        \
-                                         \   Develop
-                                          \  (long-term public features)
-                                           ->------>
+Master (hotfixes)
+---->\
+      \    Release branches 
+       \   (noncritical fixes, 
+        \   short-term public features)
+         ->-------->\
+                     \
+                      \   Project branches
+                       \  (project-specific features)
+                        ->------>\
+                                  \   Develop
+                                   \  (long-term public features)
+                                    ->------>
 ```
