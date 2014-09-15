@@ -15,9 +15,9 @@ These branches are arranged in a roughly linear sequence, to simplify our merge/
 Choosing where to branch off from and target a pull request depends on an assessment of three factors: how urgent the fix/feature is, how risky (in terms of introducing other bugs) the required changes are, and how long it will take to develop. A good heuristic is to see how urgent the code you're committing vs. how risky or potentially breaking it is:
 
 ```
-      Master     Release                          Projects     Develop
-    <------------------------------------------------------------------->
-      More urgent                                             More risky
+      Master     Release                 Projects     Develop
+    <-------------------------------------------------------->
+      More urgent                                 More risky
 
 ```
 
@@ -29,23 +29,17 @@ Here is a further breakdown of the type of fixes that will go to each branch, an
  Master (hotfixes)
  ------->\
           \
-           \
-            \
-             \    Release branches 
-              \   (noncritical fixes, 
-               \   short-term public features)
-                ->-------->\
-                            \
-                             \
-                              \
-                               \   Project branches
-                                \  (project-specific features)
-                                 ->------>\
-                                           \
-                                            \
-                                             \
-                                              \
-                                               \   Develop
-                                                \  (long-term public features)
-                                                 ->------>
+           \    Release branches 
+            \   (noncritical fixes, 
+             \   short-term public features)
+              ->-------->\
+                          \
+                           \   Project branches
+                            \  (project-specific features)
+                             ->------>\
+                                       \
+                                        \
+                                         \   Develop
+                                          \  (long-term public features)
+                                           ->------>
 ```
