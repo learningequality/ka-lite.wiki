@@ -1,4 +1,4 @@
-Here are some tips on working with KA-Lite on your code editor of choice.  If it's not listed here, you may ping using one of our [Communication and Coordination](https://github.com/learningequality/ka-lite/wiki/Communication-and-Coordination) links in case one of us uses your code editor.
+Here are some tips on working with KA-Lite on your code editor of choice.  If it's not listed here, you may ping using one of our [Communication and Coordination](Communication-and-Coordination) links in case one of us uses your code editor.
 
 ## Editing Tips for configuring Sublime Text 2 for KA Lite dev
 
