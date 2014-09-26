@@ -8,7 +8,19 @@ Below are guidelines for what central server to use when, and how to set them up
 
 ### Development central server
 
+**As of September 26, 2014**
+
+http://kalite.learningequality.org:7007 now redirects to https://hub.learningequality.org/ so we use http://staging.learningequality.org (another alternative is http://globe.learningequality.org:8008 which I think is a mirror).
+
+In your `local_settings.py` use these:
+
+```python
+CENTRAL_SERVER_HOST = "staging.learningequality.org"
+SECURESYNC_PROTOCOL = "http"
 ```
+
+**These are the previous values prior to the September 26, 2014 edit above.**
+```python
 CENTRAL_SERVER_HOST="kalite.learningequality.org:7007"
 SECURESYNC_PROTOCOL="http"
 ```
