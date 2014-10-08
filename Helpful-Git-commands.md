@@ -28,3 +28,8 @@ git push origin $BRANCH:$DIFFERENT_BRANCH
 ```bash
 git reset --hard HEAD
 ```
+
+#### Find a string amongst all files tracked by Git
+```bash
+git grep $STRING
+```
