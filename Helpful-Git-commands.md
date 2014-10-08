@@ -18,3 +18,13 @@ git merge upstream/$BRANCH
 ```bash
 git push origin $BRANCH
 ```
+
+#### Push your current branch to a branch that has a different name
+```bash
+git push origin $BRANCH:$DIFFERENT_BRANCH
+```
+
+#### Restore your working copy to the latest committed version on the current branch
+```bash
+git reset --hard HEAD
+```
