@@ -1,4 +1,4 @@
-You should clone from your forked repo for this to work:
+You should clone from your [forked repo](https://help.github.com/articles/fork-a-repo/) for this to work:
 
 #### Set up your upstream remote
 ```
