@@ -1,7 +1,7 @@
 You should clone from your [forked repo](https://help.github.com/articles/fork-a-repo/) for this to work:
 
 #### Set up your upstream remote
-```
+```bash
 git remote add upstream git@github.com:learningequality/ka-lite.git
 ```
 
@@ -15,6 +15,6 @@ git merge upstream/$BRANCH
 ```
 
 #### Push your branch to your remote repo on GitHub
-```
+```bash
 git push origin $BRANCH
 ```
