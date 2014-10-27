@@ -13,6 +13,12 @@ The "static" folder directly under the "kalite" directory is where static files 
             "folder_exclude_patterns": ["kalite/static"]
 		}
 	]
+        "settings":
+        {
+                "tab_size": 4,
+                "trim_trailing_white_space_on_save": true,
+                "translate_tabs_to_spaces": true
+        },
 }
 ```
 
