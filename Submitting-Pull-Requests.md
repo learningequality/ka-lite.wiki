@@ -104,3 +104,14 @@ Files should be contained within the app in a `tests` directory.
 `API Tests`
 
 `Browser Tests`
+
+
+### Code review guidelines
+
+After submitting your pull request, someone will review your code and provide feedback. Here are the guidelines you and the code reviewers should follow:
+
+- Be thorough. We should try to get all bugs, ugliness, and confusion out of the code before it is merged into the main repository, so don’t let anything slide. This is the primary filter point.
+- Don’t make anything personal, and don’t take anything personally. This is about leveraging collective intelligence to best improve the code. We all have lots to learn from each other.
+- It’s OK to have points in the code that could use further development (as long as they’re not making the user’s experience worse or introducing bugs/security vulnerabilities). However, any incomplete pieces in the code should be clearly noted as a TODO, with a username, e.g.:
+`# TODO(jamalex): this could be made more efficient by doing the requests in bulk`
+- If a piece of code is confusing, don’t hesitate to ask for it to be made clearer, or at least better-commented. Readable code is critical to the long-term sustainability of the codebase. If a piece of code requires an explanation during the review process, this explanation should be condensed into comments in the code for the benefit of those who weren’t on the code review.
