@@ -10,10 +10,6 @@ We use an automated, Django-based tool for finding and extracting translatable s
 
 Below, we've linked to tutorials for how to use Django's built-in internationalization features when writing code for KA Lite. 
 
-## i18n on OSX
-
-1. [locale.getlocale() problems on OSX](http://stackoverflow.com/a/17966818/845481)
-
 
 ## How to wrap strings in Django:
 
@@ -25,6 +21,12 @@ Below, we've linked to tutorials for how to use Django's built-in internationali
 	`document.write(gettext('this is to be translated'));`
 
 4. [Handlebars](http://handlebarsjs.com/) templates must use the `{{_ "hello world" }}` helper function.  Use literal strings because variables cannot be picked-up by the `makemessages` management command for i18n.  TODO(cpauya): This is still being tested manually if translations does happen for handlebars templates.
+
+
+## i18n on OSX
+
+1. [locale.getlocale() problems on OSX](http://stackoverflow.com/a/17966818/845481)
+
 
 ## How to manually check translations.
 
