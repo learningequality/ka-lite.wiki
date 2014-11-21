@@ -19,7 +19,7 @@ Below, we've linked to tutorials for how to use Django's built-in internationali
 3. [Javascript](https://docs.djangoproject.com/en/1.0/topics/i18n/#translations-and-javascript). We import the JavaScript translation dictionary into our base template, so no need to worry about importing. In your js code, simple wrap strings in a gettext function like the following example:
 	`document.write(gettext('this is to be translated'));`
 
-4. [Handlebars](http://handlebarsjs.com/) templates must use the `{{_ "hello world" }}` helper function.  Use literal strings because variables cannot be picked-up by the `makemessages` management command for i18n.
+4. [Handlebars](http://handlebarsjs.com/) templates must use the `{{_ "hello world" }}` helper function.  Use literal strings because variables cannot be picked-up by the `makemessages` management command for i18n.  TODO(cpauya): This is still being tested manually if translations does happen for handlebars templates.
 
 ## How to check translations.
 
@@ -68,4 +68,4 @@ You may use any other texts like "Add a new Facility" as long as it is used both
 
 ## TODOs: 
 1. Documentation about how the language pack building process works. Use the [i18n doc](https://github.com/learningequality/ka-lite/blob/master/docs/I18N.md) as a starting place. 
-
+1. Manually test if handlebars templates are translated.
