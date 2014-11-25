@@ -57,7 +57,6 @@ Below, we've linked to tutorials for how to use Django's built-in internationali
 For this example, we will translate the "Facility" text because it is used both at the Django and Handlebars templates.
 
 1. At the central server, run `python manage.py update_language_packs --no-srts --no-dubbed -l en` which will save to `/_crowdin_cache/kalite-en.zip` and generate the language pack.
-1. Note: If the `/_crowdin_cache` directory is not inside the root directory it will cause an error `401 Unauthorized while trying to access the CrowdIn API`
 1. Extract the `kalite-en.zip`.
 1. Edit `kalite-en/versioned/0.13-djangojs.po`.
 	1. Add `msgid "Facility"` if it doesn't exist.  Add/edit it's `msgstr "Facility--djangojs.po--0.13"` then save `0.13-djangojs.po`.
