@@ -40,4 +40,4 @@ Strings:  Within the files above, only translate strings that contain the follow
 * ... of/for topic ...
 
 ## Have some questions?
-Email us at translations@learningequality.org 
+Join the [translations Google Group](https://groups.google.com/a/learningequality.org/forum/#!forum/i18n) or email it at translations@learningequality.org 
