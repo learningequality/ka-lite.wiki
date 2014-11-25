@@ -41,9 +41,12 @@ Below, we've linked to tutorials for how to use Django's built-in internationali
 
 * Central must be running at http://127.0.0.1:8000/ based on `master` branch
 	* `local_settings.py` must have these entries:
-		> DEBUG = True
-		> CROWDIN_PROJECT_ID = "ka-lite"
-		> CROWDIN_PROJECT_KEY = "<project-key-here>"
+	
+		```python
+		DEBUG = True
+		CROWDIN_PROJECT_ID = "ka-lite"
+		CROWDIN_PROJECT_KEY = "<project-key-here>"
+		```
 	* an alternative is to get a copy of the `kalite-en.zip` and save it to `_crowdin_cache/kalite-en.zip`
 	* follow the doc on [local_settings.py setup](https://github.com/fle-internal/ka-lite-central#local_settingspy-setup)
 	* the `*CROWDIN_PROJECT_*` keys are private; you'll have to get in touch with a (FLE) team member who has them.
