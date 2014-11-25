@@ -47,7 +47,7 @@ Below, we've linked to tutorials for how to use Django's built-in internationali
 		CROWDIN_PROJECT_ID = "ka-lite"
 		CROWDIN_PROJECT_KEY = "<project-key-here>"
 		```
-	* an alternative is to get a copy of the `kalite-en.zip` and save it to `_crowdin_cache/kalite-en.zip`
+	* an alternative is to get a copy of the `kalite-en.zip` and save it to `/_crowdin_cache/kalite-en.zip`
 	* follow the doc on [local_settings.py setup](https://github.com/fle-internal/ka-lite-central#local_settingspy-setup)
 	* the `*CROWDIN_PROJECT_*` keys are private; you'll have to get in touch with a (FLE) team member who has them.
 * Distributed must be running at http://127.0.0.1:8008/ based on `develop` branch and must be [pointing to central server running locally](https://github.com/fle-internal/ka-lite-central#pointing-distributed-ka-lite-servers-to-local-central-server)
@@ -56,7 +56,7 @@ Below, we've linked to tutorials for how to use Django's built-in internationali
 
 For this example, we will translate the "Facility" text because it is used both at the Django and Handlebars templates.
 
-1. At the central server, run `python manage.py update_language_packs --no-srts --no-dubbed -l en` which will save to `_crowdin_cache/kalite-en.zip` and generate the language pack.
+1. At the central server, run `python manage.py update_language_packs --no-srts --no-dubbed -l en` which will save to `/_crowdin_cache/kalite-en.zip` and generate the language pack.
 1. Extract the `kalite-en.zip`.
 1. Edit `kalite-en/versioned/0.13-djangojs.po`.
 	1. Add `msgid "Facility"` if it doesn't exist.  Add/edit it's `msgstr "Facility--djangojs.po--0.13"` then save `0.13-djangojs.po`.
@@ -64,7 +64,7 @@ For this example, we will translate the "Facility" text because it is used both 
 1. Edit `kalite-en/versioned/0.13-django.po`.
 	1. Add `msgid "Facility"` if it doesn't exist.  Add/edit it's `msgstr "Facility--django.po--0.13"` then save `0.13-django.po`.
 	1. Save and close.
-1. compress your edits back to `_crowdin_cache/kalite-en.zip`, overwrite it if needed
+1. compress your edits back to `/_crowdin_cache/kalite-en.zip`, overwrite it if needed
 1. Re-run `python manage.py update_language_packs --no-srts --no-dubbed -l en` to re-generate the `/centralserver/language_packs/0.13/en.zip` file.
 1. Note: The `0.13/en.zip` file is now served by the Central server, so the Distributed server can download it now.
 1. At the distributed server, call `python manage.py languagepackdownload -l en --commandline`.
