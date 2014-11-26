@@ -68,7 +68,7 @@ For this example, we will translate the "Facility" text because it is used both 
 1. Re-run `python manage.py update_language_packs --no-srts --no-dubbed -l en` to re-generate the `/centralserver/media/language_packs/0.13/en.zip` file.
 	1. Some notes: 
 		1. The `0.13/en.zip` file is now served by the Central server, so the Distributed server can download it now.
-		1. Verify that the "Facility--djangojs.po--0.13" text is merged at the built `/data/i18n/build/en/0.13/djangojs.po`.
+		1. Verify that the `Facility--djangojs.po--0.13` text is merged at the built `/data/i18n/build/en/0.13/djangojs.po`.
 1. At the distributed server, call `python manage.py languagepackdownload -l en --commandline`.
 1. Restart the distributed server to load the language pack.
 1. Visit the Coach Reports page and check that the "Facility" entry of the facility dropdown is translated to "Facility--django.po--0.13".  If not, this means that the `{{_ "Facility" }}` handlebars helper function did not use the i18n key and was not able to translate the "Facility" text.
