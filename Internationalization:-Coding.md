@@ -13,11 +13,11 @@ Below, we've linked to tutorials for how to use Django's built-in internationali
 
 ## How to wrap strings in Django:
 
-1. [templates](https://docs.djangoproject.com/en/1.0/topics/i18n/#in-template-code)
+1. [Django templates](https://docs.djangoproject.com/en/1.5/topics/i18n/translation/#internationalization-in-template-code)
 
-2. [view code](https://docs.djangoproject.com/en/1.0/topics/i18n/#how-to-specify-translation-strings)
+2. [Python code](https://docs.djangoproject.com/en/1.5/topics/i18n/translation/#internationalization-in-python-code)
 	
-3. [Javascript](https://docs.djangoproject.com/en/1.0/topics/i18n/#translations-and-javascript). We import the JavaScript translation dictionary into our base template, so no need to worry about importing. In your js code, simple wrap strings in a gettext function like the following example:
+3. [Javascript](https://docs.djangoproject.com/en/1.5/topics/i18n/translation/#internationalization-in-javascript-code). We import the JavaScript translation dictionary into our base template, so no need to worry about importing. In your js code, simple wrap strings in a `gettext` function like the following example:
 	`document.write(gettext('this is to be translated'));`
 
 4. [Handlebars](http://handlebarsjs.com/) templates must use the `{{_ "hello world" }}` helper function.  Use literal strings because variables cannot be picked-up by the `makemessages` management command for i18n.  TODO(cpauya): This is still being tested manually if translations does happen for handlebars templates.
@@ -65,7 +65,7 @@ For this example, we will translate the "Facility" text because it is used both 
 	1. Add `msgid "Facility"` if it doesn't exist.  Add/edit it's `msgstr "Facility--django.po--0.13"` then save `0.13-django.po`.
 	1. Save and close.
 1. compress your edits back to `/_crowdin_cache/kalite-en.zip`, overwrite it if needed
-1. Re-run `python manage.py update_language_packs --no-srts --no-dubbed -l en` to re-generate the `/centralserver/language_packs/0.13/en.zip` file.
+1. Re-run `python manage.py update_language_packs --no-srts --no-dubbed -l en` to re-generate the `/centralserver/media/language_packs/0.13/en.zip` file.
 1. Note: The `0.13/en.zip` file is now served by the Central server, so the Distributed server can download it now.
 1. At the distributed server, call `python manage.py languagepackdownload -l en --commandline`.
 1. Restart the distributed server to load the language pack.
