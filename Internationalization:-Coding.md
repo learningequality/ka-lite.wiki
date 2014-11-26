@@ -20,7 +20,7 @@ Below, we've linked to tutorials for how to use Django's built-in internationali
 3. [Javascript](https://docs.djangoproject.com/en/1.5/topics/i18n/translation/#internationalization-in-javascript-code). We import the JavaScript translation dictionary into our base template, so no need to worry about importing. In your js code, simple wrap strings in a `gettext` function like the following example:
 	`document.write(gettext('this is to be translated'));`
 
-4. [Handlebars](http://handlebarsjs.com/) templates must use the `{{_ "hello world" }}` helper function.  Use literal strings because variables cannot be picked-up by the `makemessages` management command for i18n.  TODO(cpauya): This is still being tested manually if translations does happen for handlebars templates.
+4. [Handlebars](http://handlebarsjs.com/) templates must use the `{{_ "hello world" }}` helper function.  Use literal strings because variables cannot be picked-up by the `makemessages` management command for i18n.
 
 
 ## i18n on OSX
@@ -70,12 +70,8 @@ For this example, we will translate the "Facility" text because it is used both 
 		1. The `0.13/en.zip` file is now served by the Central server, so the Distributed server can download it now.
 		1. Verify that the `Facility--djangojs.po--0.13` text is merged at the built `/data/i18n/build/en/0.13/djangojs.po`.
 1. At the distributed server, call `python manage.py languagepackdownload -l en --commandline`.
+1. Ensure the `ka-lite/kalite/i18n/static/js/i18n/en.js` is created. If not `Internationalization: in JavaScript code` failed to translate.
 1. Restart the distributed server to load the language pack.
 1. Visit the Coach Reports page and check that the "Facility" entry of the facility dropdown is translated to "Facility--django.po--0.13".  If not, this means that the `{{_ "Facility" }}` handlebars helper function did not use the i18n key and was not able to translate the "Facility" text.
 
 You may use any other texts like "Add a new Facility" as long as it is used both in the Django, Javascript and Handlebars files to verify that translations work.
-
-
-## TODOs: 
-1. Documentation about how the language pack building process works. Use the [i18n doc](https://github.com/learningequality/ka-lite/blob/master/docs/I18N.md) as a starting place. 
-1. Manually test if handlebars templates are translated.
