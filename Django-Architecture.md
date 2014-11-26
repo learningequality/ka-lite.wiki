@@ -1,13 +1,14 @@
-TODO(AmodiaRichard): 
+TODO(@AmodiaRichard): 
 
 ## Here's an image of our Django architecture.
+* TODO
 
 ## Add to List:
 * Django Templates
 * Django Context processors
 * [TastyPie](http://tastypieapi.org/)
 * [Backbone.js](http://backbonejs.org/)
-* [Handlebarsjs](http://handlebarsjs.com/)
+* [Handlebars](http://handlebarsjs.com/)
 
 References:
 * [The Django Request-Response Cycle](http://irisbeta.com/article/245366784/the-django-request-response-cycle/)
