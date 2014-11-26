@@ -9,6 +9,8 @@ TODO(@AmodiaRichard):
 * [TastyPie](http://tastypieapi.org/)
 * [Backbone.js](http://backbonejs.org/)
 * [Handlebars](http://handlebarsjs.com/)
+* Javascript/Coffeescript
+* CSS/LESS
 
 References:
 * [The Django Request-Response Cycle](http://irisbeta.com/article/245366784/the-django-request-response-cycle/)
