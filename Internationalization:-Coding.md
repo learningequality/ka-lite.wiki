@@ -69,9 +69,7 @@ For this example, we will translate the "Facility" text because it is used both 
 1. Note: The `0.13/en.zip` file is now served by the Central server, so the Distributed server can download it now.
 1. At the distributed server, call `python manage.py languagepackdownload -l en --commandline`.
 1. Restart the distributed server to load the language pack.
-1. Visit the Coach Reports page and check that the "Facility" entry of the facility dropdown is translated.
-
-This means that the `{{_ "Facility" }}` handlebars helper function did not use the i18n key and was not able to translate the "Facility" text.  Or perhaps I'm missing something.
+1. Visit the Coach Reports page and check that the "Facility" entry of the facility dropdown is translated to "Facility--django.po--0.13".  If not, this means that the `{{_ "Facility" }}` handlebars helper function did not use the i18n key and was not able to translate the "Facility" text.
 
 You may use any other texts like "Add a new Facility" as long as it is used both in the Django, Javascript and Handlebars files to verify that translations work.
 
