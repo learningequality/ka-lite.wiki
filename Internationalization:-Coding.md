@@ -56,7 +56,7 @@ Below, we've linked to tutorials for how to use Django's built-in internationali
 
 For this example, we will translate the "Facility" text because it is used both at the Django and Handlebars templates.
 
-1. At the central server, run `python manage.py update_language_packs --no-srts --no-dubbed -l en` which will save to `/_crowdin_cache/kalite-en.zip` and generate the language pack.
+1. At the central server, run `python manage.py update_language_packs --no-srts --no-dubbed --no-ka-trans -l en` which will save to `/_crowdin_cache/kalite-en.zip` and generate the language pack.
 1. Extract the `kalite-en.zip`.
 1. Edit `kalite-en/versioned/0.13-djangojs.po`.
 	1. Add `msgid "Facility"` if it doesn't exist.  Add/edit it's `msgstr "Facility--djangojs.po--0.13"` then save `0.13-djangojs.po`.
@@ -65,7 +65,7 @@ For this example, we will translate the "Facility" text because it is used both 
 	1. Add `msgid "Facility"` if it doesn't exist.  Add/edit it's `msgstr "Facility--django.po--0.13"` then save `0.13-django.po`.
 	1. Save and close.
 1. compress your edits back to `/_crowdin_cache/kalite-en.zip`, overwrite it if needed
-1. Re-run `python manage.py update_language_packs --no-srts --no-dubbed -l en` to re-generate the `/centralserver/media/language_packs/0.13/en.zip` file.
+1. Re-run `python manage.py update_language_packs --no-srts --no-dubbed --no-ka-trans -l en` to re-generate the `/centralserver/media/language_packs/0.13/en.zip` file.
 	1. Some notes: 
 		1. The `0.13/en.zip` file is now served by the Central server, so the Distributed server can download it now.
 		1. Verify that the `Facility--djangojs.po--0.13` text is merged at the built `/data/i18n/build/en/0.13/djangojs.po`.
