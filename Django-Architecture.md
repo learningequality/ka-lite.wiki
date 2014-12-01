@@ -11,7 +11,7 @@
 	* Web Server
 		* WSGI
 		* Request (middleware / tastypie)
-		...
+		* ...
 
 
 **References**
