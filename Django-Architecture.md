@@ -11,6 +11,7 @@
 		* Handlebars
 		* Backbone JS
 		* CSS/LESS
+		* TODO(@AmodiaRichard): Bootstrap
 
 	* Web Server
 		* WSGI
