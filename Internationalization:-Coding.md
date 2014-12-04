@@ -28,6 +28,10 @@ Below, we've linked to tutorials for how to use Django's built-in internationali
 1. [locale.getlocale() problems on OSX](http://stackoverflow.com/a/17966818/845481)
 
 
+## KA-Lite Internationalization Kitchen:
+* http://kitchen.learningequality.org:1187/
+
+
 ## How to manually check translations.
 
 ### References:
