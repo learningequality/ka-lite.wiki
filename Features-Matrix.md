@@ -15,11 +15,12 @@ This shows a list of features that already exist or doesn't exist, being develop
 Feature | master | develop | release-0.12.0 | nalanda-rct3 | wch
 --------|--------|---------|----------------|------------- | ---
 sample feature | :+1:  | :-1:  | :question: | :bomb: | :clock1: 
-khan-exercises | Y | Y | Y | Y | Y | ?
-content log | - | Y | - | - | ?
-* content log - video | - | Y | - | - | ?
-* content log - audio | - | Y | - | - | ?
-* content log - pdf | - | Y | - | - | ?
-* content log - exercise | - | Y | - | - | ?
-coach reports | ? | ? | ? | ? | ? 
-scatter reports | ? | ? | ? | ? | :bulb:  
+khan-exercises | :+1: | :+1: | :+1: | :+1: | :+1: | :question:
+Perseus-exercises | :question: | :question: | :question: | :question: | :question: | :question:
+content log | :-1: | :+1: | :-1: | :-1: | :question:
+* content log - video | :-1: | :+1: | :-1: | :-1: | :question:
+* content log - audio | :-1: | :+1: | :-1: | :-1: | :question:
+* content log - pdf | :-1: | :+1: | :-1: | :-1: | :question:
+* content log - exercise | :-1: | :+1: | :-1: | :-1: | :question:
+coach reports | :question: | :question: | :question: | :question: | :question: 
+scatter reports | :question: | :question: | :question: | :question: | :bulb:  
