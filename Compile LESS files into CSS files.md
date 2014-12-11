@@ -39,8 +39,10 @@ to generate the `perseus.css` file.
 
 ## Using PyCharm 3.x
 
-Just install the [CSS LESS Compiler Plugin](http://plugins.jetbrains.com/plugin?pr=idea&pluginId=7059) plugin which will watch .css on your projects and automatically compile them.  The good thing is that it will compile into one .css file including mixins.
+1. Use the [CSS LESS Compiler Plugin](http://plugins.jetbrains.com/plugin?pr=idea&pluginId=7059) plugin which will watch .css on your projects and automatically compile them.  
 
-I advise against enabling the LESS watcher of PyCharm 3.x because it will compile all `.less` files you have changed.  This will include the mixins which must be compiled into the main `.less` file.
+2. Or enable the LESS watcher of PyCharm 3.x which will do the same for each .less file you edit.
 
-	Example: The `widgets/image.less` is imported by the `perseus.less` file and must not be compiled on its own but included on the resulting `perseus.css`.  With the `LESS watcher` enabled, you will get a "compile error because the @baseFontFamily is undefined" error.
+	However, the LESS watcher may or may not work properly.
+
+	Example: The `widgets/image.less` is imported by the `perseus.less` file and must be compiled on its own but included on the resulting `perseus.css`.  With the `LESS watcher` enabled, you may get a "compile error because the @baseFontFamily is undefined" error.
