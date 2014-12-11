@@ -21,7 +21,7 @@ You can add `less.js` then `less.watch` to the `base.html` of the project.
 ```
 Alternatively, you can just go put `less.watch()` in your browser`s console.
 
-## Use the lessjs compiler
+## Use the lessc compiler
 
 [Install lesscss](http://lesscss.org/#using-less-installation)
 
