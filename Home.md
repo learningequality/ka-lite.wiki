@@ -7,7 +7,7 @@ This wiki is the main source of documentation for **_developers_** contributing 
 ## What is KA Lite and why is it important?
 
 * Check out the [KA Lite website](https://learningequality.org/ka-lite/) to learn more about KA Lite!  
-* Read the [FLE Mission](https://learningequality.org/about/) page to understand why we started and what the ultimate vision is.
+* Read the [Learning Equality homepage](https://learningequality.org/) page to understand why we started and what the ultimate vision is.
 
 ## At a high-level, how does the app work? 
 
