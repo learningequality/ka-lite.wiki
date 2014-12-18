@@ -28,6 +28,6 @@ Please add your name, interests/skills, and a link to your GitHub profile.
 ----
 
 #### [Cyril Pauya](https://github.com/cpauya)
-- Familiar with ka-lite.
+- Familiar with ka-lite and ka-lite-central.
 - As a newcomer, have touched unit-tests, middlewares, model migrations, api, front-end templates, and some deployment scripts on linux/osx.
 - Interests for ka-lite in testing, bug-fixing, documentation, and deployment.
