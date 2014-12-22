@@ -1,4 +1,4 @@
-![](https://photos-2.dropbox.com/t/1/AADGWRnYauSXnWWCxHrmJxB_6c0cFneOFaoil1NcmocLvg/12/165210948/png/1024x768/3/1417410000/0/2/ka-lite-django-architecture.png/OQd5lNEBSP8wlMf4mMovqjO6fl_QYsk8lXCdbJHeMaU)
+![ka-lite-django-architecture](https://cloud.githubusercontent.com/assets/8663934/5520481/9abac9cc-89bd-11e4-9a16-b144177306a6.png)
 
 **References**
 * [The Django Request-Response Cycle](http://irisbeta.com/article/245366784/the-django-request-response-cycle/)
