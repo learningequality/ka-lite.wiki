@@ -23,3 +23,7 @@ There are a couple of ways  to put a local copy of your fork into your local mac
   8. Run `python manage.py setup --username=admin --password=pass --noinput`
 
 You should be all set and ready to go! To check, run `python manage.py kaserve`, wait for the output to stop scrolling, and then visit `127.0.0.1:8008` in your browser.
+
+### Getting your changes back into KA Lite
+
+See the guide to [opening pull requests](https://github.com/learningequality/ka-lite/wiki/Submitting-Pull-Requests).
