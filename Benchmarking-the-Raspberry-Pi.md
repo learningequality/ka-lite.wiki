@@ -71,7 +71,7 @@ cd ka-lite/
 ## switch to develop branch
 git checkout develop
 ## install KA-Lite
-python kalite/manage.py install --username="admin" --password="admin" --noinput
+python kalite/manage.py setup --username="admin" --password="admin" --noinput
 ## create a facility
 kalite/manage.py generaterealdata facility
 ## set ka-lite to autostart on boot
