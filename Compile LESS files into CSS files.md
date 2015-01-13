@@ -3,7 +3,7 @@ HowTo compile LESS files into CSS files
 
 ## During development
 
-This is documented in the [/docs/FRONTEND.md](https://github.com/learningequality/ka-lite/blob/master/docs/FRONTEND.md) file. 
+This is documented in the [Getting started: Frontend](wiki:Getting started: Frontend). 
 
 You can add `less.js` then `less.watch` to the `base.html` of the project.
 
