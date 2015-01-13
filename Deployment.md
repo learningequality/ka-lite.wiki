@@ -2,7 +2,7 @@
 
 This wiki section concerns various methods of deploying KA Lite using HTTP servers and application servers different from the bundled CherryPy.
 
-KA Lite includes a web server implemented in pure Python for serving the website (see the [main installation docs for instructions](../INSTALL.md) on getting it set up), capable of handling hundreds of simultaneous users while using very little memory. It is therefore not necessary to deploy KA Lite as a normal Django project, unless you have very specific needs.
+KA Lite includes a web server implemented in pure Python for serving the website (see the [main installation docs for instructions](https://github.com/learningequality/ka-lite/blob/master/INSTALL.md) on getting it set up), capable of handling hundreds of simultaneous users while using very little memory. It is therefore not necessary to deploy KA Lite as a normal Django project, unless you have very specific needs.
 
 ## Nginx + UWSGI
 
