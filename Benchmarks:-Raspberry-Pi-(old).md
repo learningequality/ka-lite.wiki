@@ -1,6 +1,6 @@
 ## KA-LITE Raspberry Pi benchmark
 
-See also: 
+See also: https://github.com/learningequality/ka-lite/wiki/Benchmarks:-Raspberry-Pi
 
 *Initial version 2 by Gimick*
 
