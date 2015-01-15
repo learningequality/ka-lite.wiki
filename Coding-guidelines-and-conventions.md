@@ -142,7 +142,16 @@ The file `khan-site.css` is from khan-exercises, and we don't want to modify it,
 
 For styles that will only ever be used on a single page, they can be defined in a `<style>` block inside `{% block headcss %}`. Avoid using inline (tag attribute) styles at all costs.
 
+### Django
 
-### Django templates
+#### MVT
+
+Django uses model-view-template pattern, and naturally so do we. Some overall ideas for following MVT is:
+
+ * Fat models and skinny views. Centralize your logic in models, don't disperse it in views.
+ * Template logic is template logic! If you want to put a link, use the `{% url %}` template tage, don't resolve to solutions like putting the link in your context.
+ * Furthermore, template logic is also presentation logic. Whether you want 25 or 50 rows displayed on a page is not the view's responsibility but goes in the template. That way, local template overrides can control more, and UI designers can too (without bothering about Python code). If you find yourself putting presentation logic in your view, it's probably because you've forgotten about writing custom template tags :)
+
+#### On templates
 
 We have a custom `static` tag that automatically appends a hash to the static url. This makes sure that we reload the assets whenever we update the server through the update process. We strongly recommend that you enable this to make sure that your assets are reloaded on every software update. To do so, just do a `{% load kalite_staticfiles %}` instead of a `{% load staticfiles %}` in your templates.
