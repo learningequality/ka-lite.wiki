@@ -17,7 +17,7 @@ Below, we've linked to tutorials for how to use Django's built-in internationali
 
 2. [Python code](https://docs.djangoproject.com/en/1.5/topics/i18n/translation/#internationalization-in-python-code)
 	
-3. [Javascript](https://docs.djangoproject.com/en/1.5/topics/i18n/translation/#internationalization-in-javascript-code). We import the JavaScript translation dictionary into our base template, so no need to worry about importing. In your js code, simple wrap strings in a `gettext` function like the following example:
+3. [Javascript](https://docs.djangoproject.com/en/1.5/topics/i18n/translation/#internationalization-in-javascript-code). We import the JavaScript translation dictionary into our base template, so no need to worry about importing. In your js code, simply wrap strings in a `gettext` function like the following example:
 	`document.write(gettext('this is to be translated'));`
 
 4. [Handlebars](http://handlebarsjs.com/) templates must use the `{{_ "hello world" }}` helper function.  Use literal strings because variables cannot be picked-up by the `makemessages` management command for i18n.
@@ -94,15 +94,15 @@ Sample Usage:
 #### Hot links: how to wrap strings in Django templates and views 
 How to wrap strings in Django:
 	
-1. [templates](https://docs.djangoproject.com/en/1.0/topics/i18n/#in-template-code)
+1. [templates](https://docs.djangoproject.com/en/1.5/topics/i18n/translation/#internationalization-in-template-code)
 
-2. [view code](https://docs.djangoproject.com/en/1.0/topics/i18n/#how-to-specify-translation-strings)
+2. [Python code (views, models, etc)](https://docs.djangoproject.com/en/1.5/topics/i18n/translation/#internationalization-in-python-code)
 	
-3. [Javascript](https://docs.djangoproject.com/en/1.0/topics/i18n/#translations-and-javascript). We import the JavaScript translation dictionary into our base template, so no need to worry about importing. In your js code, simple wrap strings in a gettext function like the following example:
+3. [Javascript](https://docs.djangoproject.com/en/1.5/topics/i18n/translation/#internationalization-in-javascript-code). We import the JavaScript translation dictionary into our base template, so no need to worry about importing. In your js code, simple wrap strings in a gettext function like the following example:
 	`document.write(gettext('this is to be translated'));`
 
-#### <a id="testing-i18n"></a>Creating and Testing Interface Translations
-Note: many questions about i18n with Django can be answered via the [Django i18n Docs](https://docs.djangoproject.com/en/dev/topics/i18n/translation/). Also, check out the i18n management commands for shortcuts on following the steps below. 
+#### <a name="testing-i18n"></a>Creating and Testing Interface Translations
+Note: many questions about i18n with Django can be answered via the [Django i18n Docs](https://docs.djangoproject.com/en/1.5/topics/i18n/translation/). Also, check out the i18n management commands for shortcuts on following the steps below. 
 
 1. First, make sure you have the [GNU gettext toolset](https://www.gnu.org/software/gettext/) installed. If you have any trouble, try Googling "[How to install GNU gettext toolset for [insert-operating-system-here]](http://lmgtfy.com/?q=how+do+I+install+GNU+gettext+toolset+on+Mac)"
 
@@ -139,7 +139,7 @@ Note: many questions about i18n with Django can be answered via the [Django i18n
 
 8. Now, restart your local server (`python manage.py runserver`) and check out your translations! Note: Not seeing your translations? It *could* be a caching problem! Try opening in a different browser, clearing your cache, or turning caching off. 
 
-##### <a id="errors"></a> Common Error Messages
+##### <a name="errors"></a> Common Error Messages
 
 - Error: This script should be run from the Django SVN tree or your project or app tree. If you did indeed run it from the SVN checkout or your project or application, maybe you are just missing the conf/locale (in the django tree) or locale (for project and application) directory? It is not created automatically, you have to create it by hand if you want to enable i18n for your project or application. 
 	- **Solution**: You need to create an empty `locale` directory in the project root `path-to-kalite/ka-lite/locale/`. After creating, try running `makemessages` again. 
@@ -149,7 +149,7 @@ Note: many questions about i18n with Django can be answered via the [Django i18n
 
 
 #### <a id="finding-strings"></a>Finding unwrapped strings and wrapping them
-*This should be done periodically. As the codebase changes, it is likely that user-facing strings will be added, and these will need to wrapped in the appropriate translation tags so that they can appear in our po template files and be translated.*
+*This should be done periodically. As the codebase changes, it is likely that user-facing strings will be added, and these will need to be wrapped in the appropriate translation tags so that they can appear in our po template files and be translated.*
 
 1. The easiest way to identify unwrapped strings in the codebase is to translate the interface into something wacky like asterisks, and see what's left in plain english. Then you just find that spot in the code, wrap it in translation tags, and move on with your day! Therefore, the first step in this process is following steps 1-5 in the above section [Creating and Testing Interface Translations](#testing-i18n)
 
@@ -157,22 +157,22 @@ Note: many questions about i18n with Django can be answered via the [Django i18n
 
 3. Once some msgstrs have been filled in, follow steps 7-8 in the above section [Creating and Testing Interface Translations](#testing-i18n) to compile the translations and view them. 
 
-4. Walk through all of the views in the interface. When you see something in English, you know that string needs to be wrapped. Follow the instructions in the [Django i18n Docs](https://docs.djangoproject.com/en/dev/topics/i18n/translation/) to wrap the offending string in the correct translation tags. You can use examples in other parts of the codebase as well for help. 
+4. Walk through all of the views in the interface. When you see something in English, you know that string needs to be wrapped. Follow the instructions in the [Django i18n Docs](https://docs.djangoproject.com/en/1.5/topics/i18n/translation/) to wrap the offending string in the correct translation tags. You can use examples in other parts of the codebase as well for help. 
 
-	**Important**: When running `compilemessages` you will probably run into the error: `a format specification for argument 'variable_name' doesn't exist in 'msgstr'`. Check out the line it specifies in the file. You'll probably see something like `'%(variable_name)s'` in msgid. This is how variables appear. You simply need to copy and paste this variable name (e.g. `'%(variable_name)s'`) into the asterisk filled msgstr. There shouldn't be too many, so doing it manually isn't a killer. E.g. `msgstr "***** '%(facility_name)s'"`. This is just how Django ensures that variables get carried over through the translation process. 
+	**Important**: When running `compilemessages` you will probably run into the error: `a format specification for argument 'variable_name' doesn't exist in 'msgstr'`. Check out the line it specifies in the file. You'll probably see something like `'%(variable_name)s'` in `msgid`. This is how variables appear. You simply need to copy and paste this variable name (e.g. `'%(variable_name)s'`) into the asterisk filled `msgstr`. There shouldn't be too many, so doing it manually isn't a killer. E.g. `msgstr "***** '%(facility_name)s'"`. This is just how Django ensures that variables get carried over through the translation process. 
 
 
 5. Once you think you've found everything, repeat the steps in this section. See if you find anything else. Rinse and repeat! 
 
-6. Once you're done testing, be sure to delete the po and mo files you have created. Translations are not overwritten by creating running the makemessages command, so you will want clear the tests you created so that people using KA Lite in English won't just see a bunch of asterisks :). 
+6. Once you're done testing, be sure to delete the po and mo files you have created. Translations are not overwritten by creating running the `makemessages` command, so you will want clear the tests you created so that people using KA Lite in English won't just see a bunch of asterisks :). 
 
 
 #### <a id="management"></a> How to use i18n Management Commands
-[Django management command](https://docs.djangoproject.com/en/dev/howto/custom-management-commands/) are basically tools you can use from the command line to automate processes. We use them in our code for lots of things: handling video and subtitle downloads for instance. You've used management commands already if you've followed along in the previous sections. `makemessages` and `compilemessages` are built-in Django commands for i18n. You can also write custom management commands. For i18n we have two so far.
+[Django management command](https://docs.djangoproject.com/en/1.5/howto/custom-management-commands/) are basically tools you can use from the command line to automate processes. We use them in our code for lots of things: handling video and subtitle downloads for instance. You've used management commands already if you've followed along in the previous sections. `makemessages` and `compilemessages` are built-in Django commands for i18n. You can also write custom management commands. For i18n we have two so far.
 
-##### Command: `update_po`
+##### Command: `update_pot`
 
-- This command is useful for automating some of the processes described below, including generating po files and compiling translations. You can run `python manage.py update_po -h` to see available options.  
+- This command is useful for automating some of the processes described below, including generating po files and compiling translations. You can run `python manage.py update_pot -h` to see available options.  
 
 ##### Command: `generate_dubbed_video_mappings`
 
