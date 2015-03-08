@@ -6,6 +6,8 @@ First of all, make sure you've forked the main KA Lite repository ([sign up and 
 
 If you would like to learn more about using Git, try this [tutorial](https://pcottle.github.io/learnGitBranching/)!
 
+Before proceeding, make sure you [register your SSH keys on GitHub](https://help.github.com/articles/generating-ssh-keys/).
+
 There are a couple of ways  to put a local copy of your fork into your local machine for development:
 
 #### Unix (Mac OS X/Linux) installation
