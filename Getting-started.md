@@ -12,10 +12,6 @@ There are a couple of ways  to put a local copy of your fork into your local mac
 
 #### Unix (Mac OS X/Linux) installation
 
-##### Easy: 
-* Download this [script](https://gist.github.com/aronasorman/f3c02b962daac446217b), then run `python setupkalite.py` in the same directory as the script.
-
-##### Hard:
   0. Make sure you have `git` and `python` available in your system. Installation varies by distribution. Consult Google for that.
   1. Fork `learningequality/ka-lite`
   2. In your console, type in `git clone git@github.com:$USERNAME/ka-lite.git` where $USERNAME is your github username.
@@ -25,11 +21,10 @@ There are a couple of ways  to put a local copy of your fork into your local mac
   6. To ensure you have the required packages:
      - [install pip](https://pypi.python.org/pypi/pip) if you don't have it already.
      - Install the dependencies listed in requirements.txt: `pip install -r requirements.txt`
-  6. Run `cd kalite`.
-  7. Run `echo "DEBUG = True" > local_settings.py`
-  8. Run `python manage.py setup --username=admin --password=pass --noinput`
+  7. Run `echo "DEBUG = True" > kalite/local_settings.py`
+  8. Run `bin/kalite manage setup --username=admin --password=pass --noinput`
 
-You should be all set and ready to go! To check, run `python manage.py kaserve`, wait for the output to stop scrolling, and then visit `127.0.0.1:8008` in your browser.
+You should be all set and ready to go! To check, run `bin/kalite start`, wait for the output to stop scrolling, and then visit `127.0.0.1:8008` in your browser.
 
 ### Getting your changes back into KA Lite
 
