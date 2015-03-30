@@ -22,6 +22,9 @@ There are a couple of ways  to put a local copy of your fork into your local mac
   3. Once the cloning is done, run `cd ka-lite`.
   4. Add the upstream remote so you can pull in the most recent changes: `git remote add upstream git@github.com:learningequality/ka-lite.git`
   5. Run `git checkout develop` to get you into the latest changes in KA Lite.
+  6. To ensure you have the required packages:
+     - [install pip](https://pypi.python.org/pypi/pip) if you don't have it already.
+     - Install the dependencies listed in requirements.txt: `pip install -r requirements.txt`
   6. Run `cd kalite`.
   7. Run `echo "DEBUG = True" > local_settings.py`
   8. Run `python manage.py setup --username=admin --password=pass --noinput`
