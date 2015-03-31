@@ -20,7 +20,7 @@ There are a couple of ways  to put a local copy of your fork into your local mac
   5. Run `git checkout develop` to get you into the latest changes in KA Lite.
   6. To ensure you have the required packages:
      - [install pip](https://pypi.python.org/pypi/pip) if you don't have it already.
-     - Install the dependencies listed in requirements.txt: `pip install -r requirements.txt`
+     - Install the dependencies listed in requirements.txt: `pip install -r requirements.txt` and `pip install -r dev_requirements.txt`
   7. Run `echo "DEBUG = True" > kalite/local_settings.py`
   8. Run `bin/kalite manage setup --username=admin --password=pass --noinput`
 
