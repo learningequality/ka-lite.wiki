@@ -26,6 +26,8 @@ There are a couple of ways  to put a local copy of your fork into your local mac
 
 You should be all set and ready to go! To check, run `bin/kalite start`, wait for the output to stop scrolling, and then visit `127.0.0.1:8008` in your browser.
 
+It's generally good practice to use [virtualenv](https://virtualenv.pypa.io/en/latest/) for Python development so it will isolate your project/s and allow you to install different packages even with different versions.
+
 ### Getting your changes back into KA Lite
 
 See the guide to [opening pull requests](https://github.com/learningequality/ka-lite/wiki/Submitting-Pull-Requests).
