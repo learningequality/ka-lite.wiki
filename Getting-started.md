@@ -18,7 +18,7 @@ There are a couple of ways  to put a local copy of your fork into your local mac
   4. Fetch the latest version of KA Lite by running `git checkout develop`.
   4. Run `vagrant up` in your terminal.
  
-  That should set up your computer with a virtual machine that's ready to run KA Lite. Once the command finishes running, enter `vagrant ssh` in the terminal and you should be able to get a terminal into the VM. Type `cd /kalite` to enter the KA Lite directory from the VM, and that's it! 
+  That should set up your computer with a virtual machine that's ready to run KA Lite. Once the command finishes running, enter `vagrant ssh` in the terminal and you should be able to get a terminal into the VM.
 
   5. To set up the server for development, run `bin/kalite manage setup` while in the VM's terminal. 
   6. When your VM is ready, run the `bin/kalite start` command. 
