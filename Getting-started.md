@@ -14,8 +14,8 @@ There are a couple of ways  to put a local copy of your fork into your local mac
   0. Install [Virtualbox](https://www.virtualbox.org/wiki/Downloads).
   1. Install [Vagrant](https://www.vagrantup.com/downloads.html).
   2. Fork and then clone your fork of the [KA Lite repo](https://github.com/learningequality/ka-lite).
-  3. Open your terminal, `cd` into your copy of the `KA Lite` repo.
-  4. Run `vagrant up`.
+  3. Open your terminal, `cd` into your copy of the `KA Lite` repo into your local machine.
+  4. Run `vagrant up` in your terminal.
  
   That should set up your computer with a virtual machine that's ready to run KA Lite. Once the command finishes running, enter `vagrant up` in the terminal and you should be able to get a terminal into the VM. Type `cd /kalite` to enter the KA Lite directory from the VM, and that's it! 
 
