@@ -21,11 +21,11 @@ There are a couple of ways  to put a local copy of your fork into your local mac
   That should set up your computer with a virtual machine that's ready to run KA Lite. Once the command finishes running, enter `vagrant ssh` in the terminal and you should be able to get a terminal into the VM.
 
   5. To set up the server for development, run `bin/kalite manage setup` while in the VM's terminal. 
-  6. When your VM is ready, run the `bin/kalite start` command. 
+  6. When your VM is ready, run the `bin/kalite manage kaserve` command. 
 
   Remember that whenever you want to start KA Lite development, enter the `ka-lite` directory and run `vagrant up`. Once the VM is up, enter the VM's environment by entering `vagrant ssh` into the terminal. To exit the environment, press `Ctrl+D`. To shut down the VM and free up your resources, enter `vagrant halt`.
 
-#### Manually fetching KA Lite from source
+#### Manually setting up KA Lite
 
   0. Make sure you have `git` and `python` available in your system. Installation varies by distribution. Consult Google for that.
   1. Fork `learningequality/ka-lite`
