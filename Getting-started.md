@@ -19,6 +19,8 @@ There are a couple of ways  to put a local copy of your fork into your local mac
  
   That should set up your computer with a virtual machine that's ready to run KA Lite. Once the command finishes running, enter `vagrant up` in the terminal and you should be able to get a terminal into the VM. Type `cd /kalite` to enter the KA Lite directory from the VM, and that's it! To start the server, enter `bin/kalite start`.
 
+  5. While inside the VM, run `bin/kalite manage createsuperuser`. 
+
 #### Unix (Mac OS X/Linux) installation
 
   0. Make sure you have `git` and `python` available in your system. Installation varies by distribution. Consult Google for that.
