@@ -10,6 +10,15 @@ Before proceeding, make sure you [register your SSH keys on GitHub](https://help
 
 There are a couple of ways  to put a local copy of your fork into your local machine for development:
 
+#### Installing through Vagrant
+  0. Install [Virtualbox](https://www.virtualbox.org/wiki/Downloads)
+  1. Install [Vagrant](https://www.vagrantup.com/downloads.html)
+  2. Fork and then clone your fork of the [KA Lite repo](https://github.com/learningequality/ka-lite).
+  3. Open your terminal, `cd` into your copy of the `KA Lite` repo.
+  4. Run `vagrant up`.
+ 
+  That should set up your computer with a virtual machine that's ready to run KA Lite. Once the command finishes running, enter `vagrant up` in the terminal and you should be able to get a terminal into the VM. Type `cd /kalite` to enter the KA Lite directory from the VM, and that's it! To start the server, enter `bin/kalite start`.
+
 #### Unix (Mac OS X/Linux) installation
 
   0. Make sure you have `git` and `python` available in your system. Installation varies by distribution. Consult Google for that.
