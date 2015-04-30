@@ -2,13 +2,15 @@
 
 As of release 0.11.1 on March 13, 2014, KA Lite supports internationalization! ([Read more...](https://learningequality.org/blog/2014/i18n-released/))
 
-However, we only officially support a language once over 70% of the videos and user interface has been translated, and in order to read that threshold we need your help! You can read more about dubbing videos on [Khan Academy's website](http://khanacademy.desk.com/customer/portal/articles/353905-can-i-dub-your-videos-in-another-language-). Only videos that are included on official Khan Academy YouTube language channels will be included in KA Lite. 
+We release the "language pack" for a language once a sufficient portion of the content (videos and user interface) have been translated, and in order to read those thresholds we need your help!
+
+You can read more about dubbing videos on [Khan Academy's website](http://khanacademy.desk.com/customer/portal/articles/353905-can-i-dub-your-videos-in-another-language-). Only videos that are included on official Khan Academy YouTube language channels, and mapped to their English counterparts in KA's API, will be included in KA Lite. 
 
 For user interface translations, we use a website called CrowdIn. In order to contribute translations, follow the steps below: 
 
 1. Sign up for the [KA Lite Volunteer Translation Corp](http://eepurl.com/Nhvs1).
 2. Create an account on [CrowdIn](https://crowdin.net/project/ka-lite), our online translations portal.
-3. Start contributing translations on [CrowdIn](https://crowdin.net/project/ka-lite)!
+3. Start contributing translations on [CrowdIn](https://crowdin.net/project/ka-lite)! You will want to focus on the files for the version you're targeting -- for instance, to translate the strings for KA Lite 0.13, you should focus on translating strings in `0.13-django.po` and `0.13-djangojs.po`.
 
 
 ## Finished all of the KA Lite content?
