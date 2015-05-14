@@ -1,6 +1,8 @@
-### Target Release Date ###
+### Release Status ###
 
-End of March, 2014
+_**Target release date**_: End of March, 2014
+
+_**Status**_: [released](https://github.com/learningequality/ka-lite/releases/tag/v0.13.1)
 
 ### Goals ###
 
