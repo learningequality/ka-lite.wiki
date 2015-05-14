@@ -2,9 +2,7 @@
 
 _**Target release date**_: End of April, 2014
 
-_**Status**_: In active development
-
-_**Outstanding issues**_: [found here](https://github.com/learningequality/ka-lite/issues?labels=&milestone=36&page=1&state=open)
+_**Status**_: [released](https://github.com/learningequality/ka-lite/releases/tag/v0.12.10)
 
 ### Goals ###
 
