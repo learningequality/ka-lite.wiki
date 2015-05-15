@@ -31,7 +31,7 @@ Very similar to OAA extension, no reports, **[docs and latest release on GitHub]
 **[https://addons.mozilla.org/en-US/firefox/addon/wave-toolbar/](https://addons.mozilla.org/en-US/firefox/addon/wave-toolbar/)**  
 Nice visual tool, **[Chrome](https://chrome.google.com/webstore/detail/wave-evaluation-tool/jbbplnpkjmmeebjpijfedlgcdilocofh)** version is more recent.
 ### Accessibility Evaluation Toolbar
-**[https://addons.mozilla.org/en-US/firefox/addon/accessibility-evaluation-toolb/](https://addons.mozilla.org/en-US/firefox/addon/accessibility-evaluation-toolb/)**
+**[https://addons.mozilla.org/en-US/firefox/addon/accessibility-evaluation-toolb/](https://addons.mozilla.org/en-US/firefox/addon/accessibility-evaluation-toolb/)**  
 Good set of checkers, no updates for a while.
 ### Jim Thatcher’s Favelets
 **[http://jimthatcher.com/favelets/](http://jimthatcher.com/favelets/)**  
