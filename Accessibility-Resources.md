@@ -26,7 +26,7 @@ My favourite sidebar (full WCAG support with the possibility to generate and exp
 Good for checking ARIA features, tables and color contrast.
 ### AInspector Sidebar
 **[https://addons.mozilla.org/en-US/firefox/addon/ainspector-sidebar/](https://addons.mozilla.org/en-US/firefox/addon/ainspector-sidebar/)**  
-Very similar to OAA extension, no reports, **[docs and latest release on GitHub](http://ainspector.github.io/)**
+Very similar to OAA extension, no reports, **[docs and latest release on GitHub](http://ainspector.github.io/)**.
 ### WAVE Web Accessibility Evaluation Toolbar
 **[https://addons.mozilla.org/en-US/firefox/addon/wave-toolbar/](https://addons.mozilla.org/en-US/firefox/addon/wave-toolbar/)**  
 Nice visual tool, **[Chrome](https://chrome.google.com/webstore/detail/wave-evaluation-tool/jbbplnpkjmmeebjpijfedlgcdilocofh)** version is more recent.
@@ -54,3 +54,16 @@ Sitewide evaluation and reports (requires registration).
 **[http://www.cynthiasays.com/](http://www.cynthiasays.com/)**
 ### TENON
 **[http://tenon.io](http://tenon.io)**	
+
+
+## _**(TODO)**_ Options for automated A11y testing  
+**[Choosing an Automated Accessibility Testing Tool: 13 Questions you should ask](http://www.karlgroves.com/2013/06/28/choosing-an-automated-accessibility-testing-tool-13-questions-you-should-ask/)**  
+
+### [pa11ly](https://github.com/nature/pa11y)
+Requires Node.js and PhantomJS; **[Custom Reporters option](https://github.com/nature/pa11y#custom-reporters)**.  
+### quails
+**<http://quailjs.org/>**  
+jQuery plugin; comes with a collection of **[250 tests from which to pick and choose or write our own in YAML/JSON](http://quail.readthedocs.org/en/latest/)**.
+### Tanaguru
+**<https://github.com/Tanaguru/Tanaguru>**  
+Very complete website a11y assessment tool; **[basic](http://tanaguru.readthedocs.org/en/develop/userdoc-scenario-audit/)** and **[advanced](http://tanaguru.readthedocs.org/en/develop/userdoc-scenario-audit-advanced/)** Scenario audits based on Selenium).
