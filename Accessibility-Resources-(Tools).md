@@ -1,5 +1,8 @@
 # List of recommended A11y testing tools
 ## Color Contrast tools
+### Color Safe
+**[http://colorsafe.co/](http://colorsafe.co/)**  
+Accessible color palettes based on WCAG Guidelines of text and background contrast ratios.
 ### WCAG Contrast checker
 **[ https://addons.mozilla.org/ca/firefox/addon/wcag-contrast-checker/](https://addons.mozilla.org/ca/firefox/addon/wcag-contrast-checker/)**  
 Firefox addon; very complete sidebar contrast checker, on top of which is provided a filter to simulate 4 types of colorblindness.
