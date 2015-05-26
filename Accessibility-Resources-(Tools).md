@@ -1,5 +1,8 @@
 # List of recommended A11y testing tools
 ## Color Contrast tools
+### Accessibility Color Wheel  
+**[http://gmazzocato.altervista.org/colorwheel/wheel.php](http://gmazzocato.altervista.org/colorwheel/wheel.php)**  
+Find an accessible color pair and compare contrast with simulation of three types of color deficiency: deuteranopia, protanopia and tritanopia.  
 ### CONTRAST-A-WEB
 **[http://dasplankton.de/ContrastA/](http://dasplankton.de/ContrastA/)**  
 Web application that allows users to experiment with color combinations, examine them under the aspect of accessibility guidelines and to create custom color palettes.
