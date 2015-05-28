@@ -1,8 +1,36 @@
 ## Work in Progress
-
+### General A11y
 **[Accessibility APIs: A Key To Web Accessibility](http://www.smashingmagazine.com/2015/03/16/web-accessibility-with-accessibility-api/)**  
 By Léonie Watson & Chaals McCathie Nevile  
 March 16th, 2015
 
 **[Making Color Contrast Checks a Part of Your Web Workflow](http://thesiteslinger.com/blog/making-color-contrast-checks-a-part-of-your-web-workflow/)**  
-February 20, 2015
+February 20, 2015  
+
+### Accessible Learning and Assessment  
+(to be shared with [Perseus](https://github.com/Khan/perseus))  
+
+**[MathMLCloud](https://github.com/benetech/mmlc-api)**  
+Open-source tool that converts math expressions from AsciiMath or LaTex to accessible MathML, text descriptions, SVGs and PNGs. 
+
+**[Accessible Dynamic Scientific Graphics](http://diagramcenter.org/accessible-dynamic-scientific-graphics.html)**  
+DIAGRAM Center, October 2013
+
+**[Item Writer Guidelines for Greater Accessibility](http://ncam.wgbh.org/about/news/item-writer-guidelines)**  
+NCAM, February 5, 2015  
+
+**[Guidelines for Describing Images for Assessments](http://ncam.wgbh.org/experience_learn/educational_media/describing-images-for-enhanced/guidelines-for-describing-imag)**  
+
+**[New Models for Creating Accessible Interactive Widgets for STEM Learning](http://diagramcenter.org/webinars.html#kyle)**  (webinar)  
+DIAGRAM Center, August 7, 2014
+
+**[Accessible Image Sample Book](http://diagramcenter.org/webinars.html#aisb)**  (webinar)  
+DIAGRAM Center, February 6, 2014
+
+**[Tools for Creating Accessible Math](http://diagramcenter.org/webinars.html#aisb)**  (webinar)  
+DIAGRAM Center, July 18, 2013
+
+**[Describler](http://describler.com/#intro)**  
+A tool for making SVG images accessible and reusable
+
+ 
