@@ -14,7 +14,10 @@ February 20, 2015
 Open-source tool that converts math expressions from AsciiMath or LaTex to accessible MathML, text descriptions, SVGs and PNGs. 
 
 **[Accessible Dynamic Scientific Graphics](http://diagramcenter.org/accessible-dynamic-scientific-graphics.html)**  
-DIAGRAM Center, October 2013
+DIAGRAM Center, October 2013  
+
+**[Image Description Examples & Explanations (Professional Development for Educators)](http://ncam.wgbh.org/experience_learn/educational_media/describing-images-for-enhanced/professional-development-for-e)**  
+NCAM
 
 **[Item Writer Guidelines for Greater Accessibility](http://ncam.wgbh.org/about/news/item-writer-guidelines)**  
 NCAM, February 5, 2015  
