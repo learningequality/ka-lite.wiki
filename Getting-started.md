@@ -43,6 +43,12 @@ You should be all set and ready to go! To check, run `bin/kalite start` (`python
 
 It's generally good practice to use [virtualenv](https://virtualenv.pypa.io/en/latest/) for Python development so it will isolate your project/s and allow you to install different packages even with different versions.
 
+### Putting some sample data into KA Lite 
+
+To generate sample Learner and Facility data to help you test KA Lite features, run the 'generaterealdata' management command from the command line:  
+
+```bin/kalite manage generaterealdata``` 
+
 ### Getting your changes back into KA Lite
 
-See the guide to [opening pull requests](https://github.com/learningequality/ka-lite/wiki/Submitting-Pull-Requests).
+See the guide for [opening pull requests](https://github.com/learningequality/ka-lite/wiki/Submitting-Pull-Requests).
