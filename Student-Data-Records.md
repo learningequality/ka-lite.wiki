@@ -4,6 +4,9 @@ We keep logs of student progress in order to help teachers assess student progre
 
 Here is documentation about the fields that we store when a student interacts with videos or exercises
 
+To generate example student data, you can run the 'generaterealdata' management command by typing this in the command line:
+```bin/kalite manage generaterealdata```
+
 ### Exercise Log
 
 As students do exercises, they can check their answer and be right or wrong, or get hints.  
