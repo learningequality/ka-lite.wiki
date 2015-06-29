@@ -49,8 +49,9 @@ To generate sample Learner and Facility data to help you test KA Lite features, 
 
 ```bin/kalite manage generaterealdata``` 
 
-### Adding assessment items (exercises)  
-- Run the following command (beware it can take a while, zip size is over 400Mb):  
+### Adding assessment items (exercises) 
+
+- If you skipped the step for adding assessment items during install, run the following command (beware it can take a while, zip size is over 400Mb):  
  
 `./manage.py unpack_assessment_zip -f https://learningequality.org/downloads/ka-lite/0.14/content/assessment.zip`  
 
