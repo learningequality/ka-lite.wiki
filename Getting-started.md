@@ -43,11 +43,19 @@ You should be all set and ready to go! To check, run `bin/kalite start` (`python
 
 It's generally good practice to use [virtualenv](https://virtualenv.pypa.io/en/latest/) for Python development so it will isolate your project/s and allow you to install different packages even with different versions.
 
-### Putting some sample data into KA Lite 
+### Putting some sample user data into KA Lite 
 
 To generate sample Learner and Facility data to help you test KA Lite features, run the 'generaterealdata' management command from the command line:  
 
 ```bin/kalite manage generaterealdata``` 
+
+### Adding assessment items (exercises)  
+- Run the following command (beware it can take a while, zip size is over 400Mb):  
+ 
+`./manage.py unpack_assessment_zip -f https://learningequality.org/downloads/ka-lite/0.14/content/assessment.zip`  
+
+- You can alternatively download the zip file from https://learningequality.org/downloads/ka-lite/0.14/content/assessment.zip and unpack it locally 
+
 
 ### Getting your changes back into KA Lite
 
