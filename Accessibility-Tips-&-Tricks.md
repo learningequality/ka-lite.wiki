@@ -9,7 +9,29 @@ Irregardless of icon set you decide to use (Font Awesome, Glyphicons, etc...), h
 <span class="sr-only">Home</span>
 ```
 For detailed explanation, see the post by @hanshillen here: 
-[Making font based icon sets accessible](https://github.com/FortAwesome/Font-Awesome/issues/6133) 
+[Making font based icon sets accessible](https://github.com/FortAwesome/Font-Awesome/issues/6133)  
+
+***
+## DO NOT use semantic tags to assign style to font based icons
+Define additional class to style the icons according to your needs. 
+
+**NO**
+```
+<h1 class="glyphicon ...></h1>
+```  
+
+**YES**
+```
+<span class="icon-h1 glyphicon ...></span>
+```
+```
+CSS
+.icon-h1 {
+    (define your style here)
+}
+```
+
+***
 
 ## Elements with presentational content  
 Decorative images and graphics that do not have any functional, interactive, or structural relevance, should include `role=”presentation”`, preferably together with `aria-hidden="true"`. Example:  
@@ -19,3 +41,4 @@ Decorative images and graphics that do not have any functional, interactive, or 
 ```  
 
 For detailed explanation with test cases, see this resource: [HTML5 Accessibility: aria-hidden and role=”presentation”](http://john.foliot.ca/aria-hidden/). 
+
