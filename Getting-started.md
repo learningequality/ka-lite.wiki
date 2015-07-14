@@ -45,13 +45,13 @@ It's generally good practice to use [virtualenv](https://virtualenv.pypa.io/en/l
 
 ### Putting some sample user data into KA Lite 
 
-To generate sample Learner and Facility data to help you test KA Lite features, run the 'generaterealdata' management command from the command line:  
+To generate sample Learner and Facility data to help you test KA Lite features, run the `generaterealdata` management command from the command line:  
 
 ```bin/kalite manage generaterealdata``` 
 
 ### Adding assessment items (exercises) 
 
-- If you skipped the step for adding assessment items during install, run the following command (beware it can take a while, zip size is over 400Mb):  
+- If you skipped the step for adding assessment items during install, run the following command (beware it can take a while, zip size is over 500Mb):  
  
 `./manage.py unpack_assessment_zip -f https://learningequality.org/downloads/ka-lite/0.14/content/assessment.zip`  
 
