@@ -12,7 +12,7 @@ The "static" folder directly under the "kalite" directory is where static files 
             "path": "ka-lite",
             "folder_exclude_patterns": ["kalite/static"]
 		}
-	]
+	],
         "settings":
         {
                 "tab_size": 4,
