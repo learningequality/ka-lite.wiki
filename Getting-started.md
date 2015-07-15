@@ -36,10 +36,15 @@ There are a couple of ways  to put a local copy of your fork into your local mac
   6. To ensure you have the required packages:
      - [install pip](https://pypi.python.org/pypi/pip) if you don't have it already.
      - Install the dependencies listed in requirements.txt: `pip install -r requirements.txt` and `pip install -r requirements_dev.txt`
+     - [install node](http://nodejs.org/download/) if you don't have it already.
+     - Install the dependencies listed in packages.json: `npm install`
   7. Run `echo "DEBUG = True" > kalite/local_settings.py`
   8. Run `bin/kalite manage setup --username=admin --password=pass --noinput`
+  9. Run `node compile_javascript.js`.
 
 You should be all set and ready to go! To check, run `bin/kalite start` (`python.exe bin/kalite start` on Windows), wait for the output to stop scrolling, and then visit `127.0.0.1:8008` in your browser.
+
+To run in development mode, run `bin/kalite start --foreground --watch --settings=kalite.project.settings.dev`.
 
 It's generally good practice to use [virtualenv](https://virtualenv.pypa.io/en/latest/) for Python development so it will isolate your project/s and allow you to install different packages even with different versions.
 
