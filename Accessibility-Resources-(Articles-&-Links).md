@@ -1,5 +1,9 @@
 ## Work in Progress
 ### General A11y
+
+**[edX Accessibility Best Practices Guidance for Content Providers](https://edx.readthedocs.org/projects/edx-partner-course-staff/en/latest/accessibility/index.html)**  
+[edX](http://www.edx.org) documentation for content providers on how to develop courses that can serve the widest possible audience.
+
 **[Accessibility APIs: A Key To Web Accessibility](http://www.smashingmagazine.com/2015/03/16/web-accessibility-with-accessibility-api/)**  
 By Léonie Watson & Chaals McCathie Nevile  
 March 16th, 2015  
