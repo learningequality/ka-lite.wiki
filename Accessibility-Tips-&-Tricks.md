@@ -11,7 +11,9 @@ Irregardless of icon set you decide to use (Font Awesome, Glyphicons, etc...), h
 
 Use the same technique inside `handlebars`:
 ```
-<span class="icon-{{ kind }}" aria-hidden="true"></span>
+<span aria-hidden="true">
+    <i class="icon-{{ kind }}"></i>
+</span>
 <span class="sr-only">{{ kind }}</span>
 ``` 
 
