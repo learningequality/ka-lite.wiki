@@ -11,11 +11,15 @@ E.g. (if your module name is `modname`):
 For an example, and to see how we use this within Backbone.js, see the code in:
 https://github.com/learningequality/ka-lite/pull/2313/files
 
+
 #### Conditions in .handlebars files
 For examples on how to use conditions in your handlebar files, see the code here:  
 https://github.com/learningequality/ka-lite/blob/develop/kalite/coachreports/static/js/coachreports/student_progress/hbtemplates/playlist-progress-details.handlebars
 
 
 For list of logical operators available, check the helper function inside `handlebars.js` file:  
-https://github.com/learningequality/ka-lite/blob/develop/kalite/distributed/static/js/distributed/base/handlebars.js
+https://github.com/learningequality/ka-lite/blob/develop/kalite/distributed/static/js/distributed/base/handlebars.js  
+
+Good SO discussion with samples:
+http://stackoverflow.com/questions/8853396/logical-operator-in-a-handlebars-js-if-conditional
  
