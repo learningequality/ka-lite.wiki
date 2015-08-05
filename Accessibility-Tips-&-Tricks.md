@@ -8,6 +8,13 @@ Irregardless of icon set you decide to use (Font Awesome, Glyphicons, etc...), h
 </span>
 <span class="sr-only">Home</span>
 ```
+
+Use the same technique inside `handlebars`:
+```
+<span class="icon-{{ kind }}" aria-hidden="true"></span>
+<span class="sr-only">{{ kind }}</span>
+``` 
+
 For detailed explanation, see the post by @hanshillen here: 
 [Making font based icon sets accessible](https://github.com/FortAwesome/Font-Awesome/issues/6133)  
 
