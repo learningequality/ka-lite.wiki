@@ -44,5 +44,8 @@ DIAGRAM Center, July 18, 2013
 **[Describler](http://describler.com/#intro)**  
 A tool for making SVG images accessible and reusable
 
+**[Poet Image Description Tool - Training](https://diagram.herokuapp.com/training/when_to_describe)**  
+
+
 **[Real Connections: Making Distance Learning Accessible to Everyone](http://www.washington.edu/doit/videos/index.php?vid=22)**  
 Guidelines for designing fully inclusive distance learning courses.  
