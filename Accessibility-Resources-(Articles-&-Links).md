@@ -1,6 +1,9 @@
 ## Work in Progress
 ### General A11y
 
+**[How Blind People Use the Web](https://www.youtube.com/watch?v=ymDf1CNMKzY)**  
+Video
+
 **[edX Accessibility Best Practices Guidance for Content Providers](https://edx.readthedocs.org/projects/edx-partner-course-staff/en/latest/accessibility/index.html)**  
 [edX](http://www.edx.org) documentation for content providers on how to develop courses that can serve the widest possible audience.
 
