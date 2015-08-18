@@ -18,6 +18,9 @@ March 5, 2015
 **[Making Color Contrast Checks a Part of Your Web Workflow](http://thesiteslinger.com/blog/making-color-contrast-checks-a-part-of-your-web-workflow/)**  
 February 20, 2015  
 
+**[Ensuring Accessibility for People With Color-Deficient Vision](http://www.uxmatters.com/mt/archives/2007/02/ensuring-accessibility-for-people-with-color-deficient-vision.php)**  
+Older but more detailed resource to understand color deficiencies, with examples of good color combinations.    
+
 ### Accessible Learning and Assessment  
 (to be shared with [Perseus](https://github.com/Khan/perseus))  
 
