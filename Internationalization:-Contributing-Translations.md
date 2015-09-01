@@ -8,7 +8,7 @@ There are two aspects to translation of KA Lite:
 - Translating the KA content itself (dubbing videos, subtitling, and translating titles/descriptions). This is done [through Khan Academy](https://www.khanacademy.org/contribute). Only videos that are included on official Khan Academy YouTube language channels, and mapped to their English counterparts in Khan Academy's API, will be included in KA Lite. 
 - Translating the KA Lite interface text. For user interface translations, we use a website called CrowdIn. In order to contribute translations, follow the steps below: 
 
-1. Sign up for the [KA Lite Volunteer Translation Corp](http://eepurl.com/Nhvs1).
+1. Sign up for the [KA Lite Volunteer Translation Group](https://groups.google.com/a/learningequality.org/forum/#!forum/i18n).
 2. Create an account on [CrowdIn](https://crowdin.net/project/ka-lite), our online translations portal.
 3. Start contributing translations on [CrowdIn](https://crowdin.net/project/ka-lite)! You will want to focus on the files for the version you're targeting -- for instance, to translate the strings for KA Lite 0.13, you should focus on translating strings in `0.13-django.po` and `0.13-djangojs.po`.
 
