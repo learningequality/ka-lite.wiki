@@ -10,7 +10,7 @@ There are two aspects to translation of KA Lite:
 
 1. Sign up for the [KA Lite Volunteer Translation Group](https://groups.google.com/a/learningequality.org/forum/#!forum/i18n).
 2. Create an account on [CrowdIn](https://crowdin.net/project/ka-lite), our online translations portal.
-3. Start contributing translations on [CrowdIn](https://crowdin.net/project/ka-lite)! You will want to focus on the files for the version you're targeting -- for instance, to translate the strings for KA Lite 0.13, you should focus on translating strings in `0.13-django.po` and `0.13-djangojs.po`.
+3. Start contributing translations on [CrowdIn](https://crowdin.net/project/ka-lite)! You will want to focus on the files for the version you're targeting -- for instance, to translate the strings for KA Lite 0.14, you should focus on translating strings in `0.14-django.po` and `0.14-djangojs.po`.
 
 
 ## Finished all of the KA Lite content?
