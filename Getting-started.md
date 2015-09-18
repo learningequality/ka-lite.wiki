@@ -25,7 +25,12 @@ There are a couple of ways  to put a local copy of your fork into your local mac
      - Install the dependencies listed in packages.json: `npm install`
   7. Run `echo "DEBUG = True" > kalite/local_settings.py`
   8. Run `bin/kalite manage setup --username=admin --password=pass --noinput`
-  9. Run `node build.js`.
+  9. Run `node build.js --debug`.
+      - Mac OSX users may run into an error message similar to the following:  
+      `Error: EMFILE, open '/Users/.../package.json'`.  
+      A current workaround is to add this line of code to your `~/.bash_profile` file:  
+      `ulimit -n 2560`  
+      Then, re-run the command `node build.js --debug`. 
 
 You should be all set and ready to go! To check, run `bin/kalite start` (`python.exe bin/kalite start` on Windows), wait for the output to stop scrolling, and then visit `127.0.0.1:8008` in your browser.
 
