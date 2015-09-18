@@ -8,22 +8,7 @@ If you would like to learn more about using Git, try this [tutorial](https://pco
 
 Before proceeding, make sure you [register your SSH keys on GitHub](https://help.github.com/articles/generating-ssh-keys/).
 
-There are a couple of ways  to put a local copy of your fork into your local machine for development:
-
-#### Standard installation procedure
-  0. Install [Virtualbox](https://www.virtualbox.org/wiki/Downloads).
-  1. Install [Vagrant](https://www.vagrantup.com/downloads.html).
-  2. Fork and then clone your fork of the [KA Lite repo](https://github.com/learningequality/ka-lite).
-  3. Open your terminal, `cd` into your copy of the `KA Lite` repo into your local machine.
-  4. Fetch the latest version of KA Lite by running `git checkout develop`.
-  4. Run `vagrant up` in your terminal.
- 
-  That should set up your computer with a virtual machine that's ready to run KA Lite. Once the command finishes running, enter `vagrant ssh` in the terminal and you should be able to get a terminal into the VM. Once inside the VM's environment you can cd into the `ka-lite` directory to get to ka-lite from inside the VM.
-
-  5. To set up the server for development, run `bin/kalite manage setup` while in the VM's terminal. 
-  6. When your VM is ready, run the `bin/kalite manage kaserve` command. 
-
-  Remember that whenever you want to start KA Lite development, enter the `ka-lite` directory and run `vagrant up`. Once the VM is up, enter the VM's environment by entering `vagrant ssh` into the terminal. To exit the environment, press `Ctrl+D`. To shut down the VM and free up your resources, enter `vagrant halt`.
+There are a couple of ways  to put a local copy of your fork into your local machine for development
 
 #### Manually setting up KA Lite
 
@@ -47,6 +32,21 @@ You should be all set and ready to go! To check, run `bin/kalite start` (`python
 To run in development mode, run `bin/kalite manage runserver --settings=kalite.project.settings.dev`.
 
 It's generally good practice to use [virtualenv](https://virtualenv.pypa.io/en/latest/) for Python development so it will isolate your project/s and allow you to install different packages even with different versions.
+
+#### Virtualbox installation procedure (currently broken)
+  0. Install [Virtualbox](https://www.virtualbox.org/wiki/Downloads).
+  1. Install [Vagrant](https://www.vagrantup.com/downloads.html).
+  2. Fork and then clone your fork of the [KA Lite repo](https://github.com/learningequality/ka-lite).
+  3. Open your terminal, `cd` into your copy of the `KA Lite` repo into your local machine.
+  4. Fetch the latest version of KA Lite by running `git checkout develop`.
+  4. Run `vagrant up` in your terminal.
+ 
+  That should set up your computer with a virtual machine that's ready to run KA Lite. Once the command finishes running, enter `vagrant ssh` in the terminal and you should be able to get a terminal into the VM. Once inside the VM's environment you can cd into the `ka-lite` directory to get to ka-lite from inside the VM.
+
+  5. To set up the server for development, run `bin/kalite manage setup` while in the VM's terminal. 
+  6. When your VM is ready, run the `bin/kalite manage kaserve` command. 
+
+  Remember that whenever you want to start KA Lite development, enter the `ka-lite` directory and run `vagrant up`. Once the VM is up, enter the VM's environment by entering `vagrant ssh` into the terminal. To exit the environment, press `Ctrl+D`. To shut down the VM and free up your resources, enter `vagrant halt`.
 
 ### Putting some sample user data into KA Lite 
 
