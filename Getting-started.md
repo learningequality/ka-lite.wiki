@@ -23,7 +23,7 @@ There are a couple of ways  to put a local copy of your fork into your local mac
      - Install the dependencies listed in requirements.txt: `pip install -r requirements.txt` and `pip install -r requirements_dev.txt`
      - [install node](http://nodejs.org/download/) if you don't have it already.
      - Install the dependencies listed in packages.json: `npm install`
-  7. Run `echo "DEBUG = True" > kalite/local_settings.py`
+  7. Run `bin/kalite manage init_content_items`. If this errors out with `Too many SQL Variables` error, then run this instead: `bin/kalite manage init_content_items --overwrite --no-bulk-create`.
   8. Run `bin/kalite manage setup --username=admin --password=pass --noinput`
   9. Run `node build.js --debug`.
       - Mac OSX users may run into an error message similar to the following:  
