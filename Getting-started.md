@@ -12,6 +12,8 @@ There are a couple of ways  to put a local copy of your fork into your local mac
 
 #### Manually setting up KA Lite
 
+It's generally good practice to use [virtualenv](https://virtualenv.pypa.io/en/latest/) for Python development so it will isolate your project/s and allow you to install different packages even with different versions.
+
   0. Make sure you have `git` and `python` available in your system. Installation varies by distribution. Consult Google for that.
   1. Fork `learningequality/ka-lite`
   2. In your console, type in `git clone git@github.com:$USERNAME/ka-lite.git` where $USERNAME is your github username.
@@ -35,8 +37,6 @@ There are a couple of ways  to put a local copy of your fork into your local mac
 You should be all set and ready to go! To check, run `bin/kalite start` (`python.exe bin/kalite start` on Windows), wait for the output to stop scrolling, and then visit `127.0.0.1:8008` in your browser.
 
 To run in development mode, run `bin/kalite manage runserver --settings=kalite.project.settings.dev`.
-
-It's generally good practice to use [virtualenv](https://virtualenv.pypa.io/en/latest/) for Python development so it will isolate your project/s and allow you to install different packages even with different versions.
 
 #### Virtualbox installation procedure (currently broken)
   0. Install [Virtualbox](https://www.virtualbox.org/wiki/Downloads).
