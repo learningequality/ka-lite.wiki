@@ -36,7 +36,11 @@ It's generally good practice to use [virtualenv](https://virtualenv.pypa.io/en/l
 
 You should be all set and ready to go! To check, run `bin/kalite start` (`python.exe bin/kalite start` on Windows), wait for the output to stop scrolling, and then visit `127.0.0.1:8008` in your browser.
 
-To run in development mode, run `bin/kalite manage runserver --settings=kalite.project.settings.dev`.
+To run in development mode, run `bin/kalite manage runserver --settings=kalite.project.settings.dev`. 
+
+In case you want to access your development server from another IP in the network, you need to add an additional argument: `bin/kalite manage runserver 0.0.0.0:8008 --settings=kalite.project.settings.dev` 
+
+
 
 #### Virtualbox installation procedure (currently broken)
   0. Install [Virtualbox](https://www.virtualbox.org/wiki/Downloads).
