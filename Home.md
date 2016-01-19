@@ -8,7 +8,7 @@ This wiki is the main source of documentation for **_developers_** contributing 
 
 There are two primary ways to contribute to KA Lite!
 
-* Use KA Lite and give us feedback on our [user documentation](http://ka-lite.readthedocs.org/en/latest/). You can email us directly, open an issue on github to discuss changes, or open a pull request to propose changes directly.
+* Use KA Lite and give us feedback on our [user documentation](http://ka-lite.readthedocs.org/en/latest/). If you'd like to change something in the documentation or seek clarification, you can email us directly, open an issue on github to discuss, or open a pull request to propose changes directly.
 * If you're a developer, you can contribute code. See our [[Getting started]] page for instructions on setting up your dev environment and running the code. 
 
 ## What is KA Lite anyway?
