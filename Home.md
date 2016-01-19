@@ -4,7 +4,14 @@ KA Lite is an open-source Python/Django project created and maintained by the no
 
 This wiki is the main source of documentation for **_developers_** contributing to the KA Lite project. It has been organized like an FAQ, with outbound links to resources beneath commonly asked questions. 
 
-## What is KA Lite and why is it important?
+## How do I get started contributing? 
+
+There are two primary ways to contribute to KA Lite!
+
+* Use KA Lite and give us feedback on our [user documentation](http://ka-lite.readthedocs.org/en/latest/). You can email us directly, open an issue on github to discuss changes, or open a pull request to propose changes directly.
+* If you're a developer, you can contribute code. See our [[Getting started]] page for instructions on setting up your dev environment and running the code. 
+
+## What is KA Lite anyway?
 
 * Check out the [KA Lite website](https://learningequality.org/ka-lite/) to learn more about KA Lite!  
 * Read the [Learning Equality homepage](https://learningequality.org/) page to understand why we started and what the ultimate vision is.
@@ -12,14 +19,6 @@ This wiki is the main source of documentation for **_developers_** contributing 
 ## At a high-level, how does the app work? 
 
 * Check out the [[Project structure]] page for an overview of how the code works. 
-
-## How do I get started contributing? 
-
-* Check out the [[Getting started]] page for instructions on setting up your dev environment and running the code. 
-* Once you've toyed around with things, check out our [style & structure guide](Coding guidelines and conventions) to understand more about the conventions we use. 
-* Now that you're up to speed on conventions, you're probably itching to make some contributions! Head over to the [GitHub issues page](https://github.com/learningequality/ka-lite/issues) and take a look at the current project priorities. Try filtering by milestone. If you find a bug in your testing, please [submit  your own issue](Report Bugs by Creating Issues)!
-* Once you've identified an issue and you're ready to start hacking on a solution, read through our instructions for [submitting pull requests](Submitting pull requests) so that you know you can cover all your bases when submitting your fix! You might wanna look at [some common Git commands](Helpful Git Commands) to get you up and running.
-
 
 ## Where can I read more in-depth docs?
 
