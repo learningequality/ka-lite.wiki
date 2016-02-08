@@ -18,13 +18,7 @@ Try to use present-tense, imperative-mood sentences for your commit messages, as
 
 ### Python 2.6 restrictions
 
-KA Lite lists Python 2.6 or 2.7 as a dependency, and thus any code written needs to be backwards compatible with Python 2.6, meaning:
-
-1. Do not use dictionary comprehensions (e.g. `{num, num**2 for num in range(100)}`).
-2. Do not use the `OrderedDict` data structure.
-3. Do not use the `argparse` module.
-4. Do not use the `viewkeys()`, `viewvalues()`, and `viewitems()` methods of the dict class.
-5. Do not define set literals using braces (e.g. `{4,5,6,7}`). Instead, use the set constructor (e.g. `set([4,5,6,7])`).
+We have decided to drop support for Python 2.6. Developers can freely use Python 2.7 features, like `OrderedDict` and set literals.
 
 ### i18n-everything
 
