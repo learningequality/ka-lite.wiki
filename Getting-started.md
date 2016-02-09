@@ -19,7 +19,7 @@ It's generally good practice to use [virtualenv](https://virtualenv.pypa.io/en/l
   2. In your console, type in `git clone git@github.com:$USERNAME/ka-lite.git` where $USERNAME is your github username.
   3. Once the cloning is done, run `cd ka-lite`.
   4. Add the upstream remote so you can pull in the most recent changes: `git remote add upstream git@github.com:learningequality/ka-lite.git`
-  5. Run `git checkout develop` to get you into the latest changes in KA Lite.
+  5. Run `git checkout develop` to get you into the latest changes in KA Lite. See the note below on which branch to work on.
   6. To ensure you have the required packages:
      - [install pip](https://pypi.python.org/pypi/pip) if you don't have it already.
      - Install the dependencies listed in requirements.txt: `pip install -r requirements.txt` and `pip install -r requirements_dev.txt`
@@ -40,6 +40,12 @@ To run in development mode, run `bin/kalite manage runserver --settings=kalite.p
 On Windows, you must specify a python interpreter: `C:\path\to\your\python.exe bin/kalite manage runserver --settings=kalite.project.settings.dev`
 
 In case you want to access your development server from another IP in the network, you need to add an additional argument: `bin/kalite manage runserver 0.0.0.0:8008 --settings=kalite.project.settings.dev` 
+
+### Which branch should I work on?
+
+The `develop` branch is reserved for active development. It's very unstable and may not be usable at any given point in time -- if you encounter an issue running it, please check with the development team to see if it's a known issue before reporting it.
+
+When we get close to releasing a new stable version of KA Lite, we generally fork the develop branch into a new branch (like `0.16.x`). If you're working on an issue tagged for example with the `0.16.0` milestone, then you should target changes to the `0.16.x` branch. Changes to such branches will later be pulled into `develop` again. If you're not sure which branch to target, ask the dev team!
 
 ### Putting some sample user data into KA Lite 
 
