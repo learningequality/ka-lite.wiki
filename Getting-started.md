@@ -25,7 +25,7 @@ It's generally good practice to use [virtualenv](https://virtualenv.pypa.io/en/l
      - Install the dependencies listed in requirements.txt: `pip install -r requirements.txt` and `pip install -r requirements_dev.txt`
      - [install node](http://nodejs.org/download/) if you don't have it already.
      - Install the dependencies listed in packages.json: `npm install`
-  7. Run `bin/kalite manage init_content_items`.
+  7. Run `bin/kalite manage retrievecontentpack download en`.
   8. Run `bin/kalite manage setup --username=admin --password=pass --noinput`
   9. Run `node build.js --debug`.
       - Mac OSX users may run into an error message similar to the following:  
@@ -53,13 +53,13 @@ To generate sample Learner and Facility data to help you test KA Lite features, 
 
 ```bin/kalite manage generaterealdata``` 
 
-### Adding assessment items (exercises) 
+### Adding content packs 
 
-- If you skipped the step for adding assessment items during install, run the following command (beware it can take a while, zip size is over 500Mb):  
+- If you skipped the step for adding content packs during install, run the following command (beware it can take a while, zip size is over 500Mb):  
  
-`./manage.py unpack_assessment_zip -f https://learningequality.org/downloads/ka-lite/0.14/content/assessment.zip`  
+`bin/kalite manage retrievecontentpack download en`  
 
-- You can alternatively download the zip file from https://learningequality.org/downloads/ka-lite/0.14/content/assessment.zip and unpack it locally 
+- You can alternatively download the zip file from http://pantry.learningequality.org/downloads/ka-lite/0.16/content/contentpacks/en.zip and unpack it locally by running `bin/kalite manage retrievecontentpack local en <path to zip>`
 
 
 ### Getting your changes back into KA Lite
