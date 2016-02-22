@@ -25,8 +25,8 @@ It's generally good practice to use [virtualenv](https://virtualenv.pypa.io/en/l
      - Install the dependencies listed in requirements.txt: `pip install -r requirements.txt` and `pip install -r requirements_dev.txt`
      - [install node](http://nodejs.org/download/) if you don't have it already.
      - Install the dependencies listed in packages.json: `npm install`
-  7. Run `bin/kalite manage retrievecontentpack download en`.
-  8. Run `bin/kalite manage setup --username=admin --password=pass --noinput`
+  7. Run `bin/kalite manage setup --username=admin --password=pass --noinput`
+  8. Run `bin/kalite manage retrievecontentpack download en`.
   9. Run `node build.js --debug`.
       - Mac OSX users may run into an error message similar to the following:  
       `Error: EMFILE, open '/Users/.../package.json'`.  
