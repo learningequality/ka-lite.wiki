@@ -9,17 +9,17 @@ For 0.16, we decided to combine both language packs and the assessment zip into 
 
 # Terminology
 
-- assessment resource zip: the zip file used for bundling assessment resources. Only contains assessment resources, and `assessmentitems.json`, which contains individual questions for each exercise. This is the only zip file needed by KA Lite versions 0.15 and below to work.
-- language packs: zip files containing language related resources. These include:
+- `assessment resource zip`: the zip file used for bundling assessment resources. Only contains assessment resources, and `assessmentitems.json`, which contains individual questions for each exercise. This is the only zip file needed by KA Lite versions 0.15 and below to work.
+- `language packs`: zip files containing language related resources. These include:
     - catalog files, for translating the interface and topic tree.
     - video subtitles
     - dubbed video mapping, to allow the admin to download videos dubbed in the language currently activated.
-- topic tree JSON files: for 0.15 and below, the Khan Academy topic tree data has been stored in 3 different JSON files: `exercise.json`, `topics.json`, and `content.json`. These are read and translated during startup for all languages installed.
+- `topic tree JSON files`: for 0.15 and below, the Khan Academy topic tree data has been stored in 3 different JSON files: `exercise.json`, `topics.json`, and `content.json`. These are read and translated during startup for all languages installed.
 
 - `unpack_assessment_zip`: the management command used to extract the contents of the assessment resource zip, and place it in the right location to make it serveable by KA Lite.
 - `languagepackdownload`: the management command used to extract the contents of a language pack, and place it in the right location. This makes them usable by Django and servable by KA Lite.
 
-- content pack: A zip file that contains the data from the assessment resource zip, language packs, and the topic tree JSON files. The most important thing it contains is the **content db**, which is the topic tree in a SQLite database, translated and availability annotated. The content db also has the assessment item metadata, also translated. For non-english content, each video node has also been mapped to its dubbed counterpart.
+- `content pack`: A zip file that contains the data from the assessment resource zip, language packs, and the topic tree JSON files. The most important thing it contains is the **content db**, which is the topic tree in a SQLite database, translated and availability annotated. The content db also has the assessment item metadata, also translated. For non-english content, each video node has also been mapped to its dubbed counterpart.
 
 A content pack may also have the following contents:
     - catalog files, for on-the-fly interface translation
@@ -35,4 +35,10 @@ As a transitionary release, 0.16 will have both `unpack_assessment_zip` and `ret
 - `en.zip`: the full content pack. Includes the content db, and assessment resources. About 500 MB in size.
 - `en-minimal.zip`: the minimal version of `en.zip`. Only includes the content db.
 `{fr,zh,pt-BR,de,etc.}.zip`: the various content packs, meant to replace 0.15's language packs. Includes the content db, interface catalog files, and subtitles.
+
 ## Migrating from `unpack_assessment_zip` to `retrievecontentpack`
+As of this writing, the output of `make assets` is an sdist prebundled with the content db. To achieve that, it runs `retrievecontentpack download en --minimal`, fetching `en-minimal.zip` and then packaging the content db with the final sdist.
+
+For installers, there are two options you can do, if you're using the sdist: continue using `unpack_assessment.zip` (link [here](http://pantry.learningequality.org/downloads/ka-lite/0.16/content/khan_assessment.zip)), or bundle in `en.zip` and unpack it using `kalite manage retrievecontentpack local en <en.zip path>`. Both have the same end result of including both content.db and the assessment resources.
+
+For the developer, it's recommended you use `bin/kalite manage retrievecontentpack download` moving forward. 
