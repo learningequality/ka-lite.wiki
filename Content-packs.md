@@ -39,6 +39,6 @@ As a transitionary release, 0.16 will have both `unpack_assessment_zip` and `ret
 ## Migrating from `unpack_assessment_zip` to `retrievecontentpack`
 As of this writing, the output of `make assets` is an sdist prebundled with the content db. To achieve that, it runs `retrievecontentpack download en --minimal`, fetching `en-minimal.zip` and then packaging the content db with the final sdist.
 
-For installers, there are two options you can do, if you're using the sdist: continue using `unpack_assessment.zip` (link [here](http://pantry.learningequality.org/downloads/ka-lite/0.16/content/khan_assessment.zip)), or bundle in `en.zip` and unpack it using `kalite manage retrievecontentpack local en <en.zip path>`. Both have the same end result of including both content.db and the assessment resources.
+For installers, there are two options you can do, if you're using the sdist: continue using `unpack_assessment.zip` (link [here](http://pantry.learningequality.org/downloads/ka-lite/0.16/content/khan_assessment.zip)), or bundle in `en.zip` (link [here](http://pantry.learningequality.org/downloads/ka-lite/0.16/content/contentpacks/en.zip)) and unpack it using `kalite manage retrievecontentpack local en <en.zip path>`. Both have the same end result of including both content.db and the assessment resources.
 
 For the developer, it's recommended you use `bin/kalite manage retrievecontentpack download` moving forward. 
