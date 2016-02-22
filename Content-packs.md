@@ -34,7 +34,7 @@ As a transitionary release, 0.16 will have both `unpack_assessment_zip` and `ret
 
 - `en.zip`: the full content pack. Includes the content db, and assessment resources. About 500 MB in size.
 - `en-minimal.zip`: the minimal version of `en.zip`. Only includes the content db.
-`{fr,zh,pt-BR,de,etc.}.zip`: the various content packs, meant to replace 0.15's language packs. Includes the content db, interface catalog files, and subtitles.
+- `{fr,zh,pt-BR,de,etc.}.zip`: the various content packs, meant to replace 0.15's language packs. Includes the content db, interface catalog files, and subtitles.
 
 ## Migrating from `unpack_assessment_zip` to `retrievecontentpack`
 As of this writing, the output of `make assets` is an sdist prebundled with the content db. To achieve that, it runs `retrievecontentpack download en --minimal`, fetching `en-minimal.zip` and then packaging the content db with the final sdist.
