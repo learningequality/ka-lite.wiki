@@ -9,7 +9,7 @@ For 0.16, we decided to combine both language packs and the assessment zip into 
 
 # Terminology
 
-- assessment resource zip: the zip file used for bundling assessment resources. Only contains assessment resources. This is the only zip file needed by KA Lite versions 0.15 and below to work.
+- assessment resource zip: the zip file used for bundling assessment resources. Only contains assessment resources, and `assessmentitems.json`, which contains individual questions for each exercise. This is the only zip file needed by KA Lite versions 0.15 and below to work.
 - language packs: zip files containing language related resources. These include:
     - catalog files, for translating the interface and topic tree.
     - video subtitles
@@ -19,4 +19,20 @@ For 0.16, we decided to combine both language packs and the assessment zip into 
 - `unpack_assessment_zip`: the management command used to extract the contents of the assessment resource zip, and place it in the right location to make it serveable by KA Lite.
 - `languagepackdownload`: the management command used to extract the contents of a language pack, and place it in the right location. This makes them usable by Django and servable by KA Lite.
 
-# Migrating from `unpack_assessment_zip` to `retrievecontentpack`
+- content pack: A zip file that contains the data from the assessment resource zip, language packs, and the topic tree JSON files. The most important thing it contains is the **content db**, which is the topic tree in a SQLite database, translated and availability annotated. The content db also has the assessment item metadata, also translated. For non-english content, each video node has also been mapped to its dubbed counterpart.
+
+A content pack may also have the following contents:
+    - catalog files, for on-the-fly interface translation
+    - video subtitles
+    - assessment resources
+
+
+    
+# 0.16
+## Lay of the land
+As a transitionary release, 0.16 will have both `unpack_assessment_zip` and `retrievecontentpack`, to ensure that we have enough time for testing the installers. We have the following content packs available:
+
+- `en.zip`: the full content pack. Includes the content db, and assessment resources. About 500 MB in size.
+- `en-minimal.zip`: the minimal version of `en.zip`. Only includes the content db.
+`{fr,zh,pt-BR,de,etc.}.zip`: the various content packs, meant to replace 0.15's language packs. Includes the content db, interface catalog files, and subtitles.
+## Migrating from `unpack_assessment_zip` to `retrievecontentpack`
