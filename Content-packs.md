@@ -22,9 +22,10 @@ For 0.16, we decided to combine both language packs and the assessment zip into 
 - `content pack`: A zip file that contains the data from the assessment resource zip, language packs, and the topic tree JSON files. The most important thing it contains is the **content db**, which is the topic tree in a SQLite database, translated and availability annotated. The content db also has the assessment item metadata, also translated. For non-english content, each video node has also been mapped to its dubbed counterpart.
 
 A content pack may also have the following contents:
-    - catalog files, for on-the-fly interface translation
-    - video subtitles
-    - assessment resources
+
+- catalog files, for on-the-fly interface translation
+- video subtitles
+- assessment resources
 
 
     
