@@ -32,7 +32,11 @@ It's generally good practice to use [virtualenv](https://virtualenv.pypa.io/en/l
       `Error: EMFILE, open '/Users/.../package.json'`.  
       A current workaround is to add this line of code to your `~/.bash_profile` file:  
       `ulimit -n 2560`  
-      Then, re-run the command `node build.js --debug`. 
+      Then, re-run the command `node build.js --debug`.
+      - If you get a missing module error, make sure you have the latest `npm`:  
+      Run `sudo npm install npm -g` (update for [Windows users ](https://github.com/felixrieseberg/npm-windows-upgrade)).  
+      Then re-run `npm install` and `node build.js --debug`. 
+    
 
 You should be all set and ready to go! To check, run `bin/kalite start` (`python.exe bin/kalite start` on Windows), wait for the output to stop scrolling, and then visit `127.0.0.1:8008` in your browser.
 
