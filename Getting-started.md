@@ -40,6 +40,8 @@ It's generally good practice to use [virtualenv](https://virtualenv.pypa.io/en/l
 
 You should be all set and ready to go! To check, run `bin/kalite start` (`python.exe bin/kalite start` on Windows), wait for the output to stop scrolling, and then visit `127.0.0.1:8008` in your browser.
 
+There won't be any content (like videos or exercises) until you add a [content pack](https://github.com/learningequality/ka-lite/wiki/Content-packs). See instructions below.
+
 To run in development mode, run `bin/kalite manage runserver --settings=kalite.project.settings.dev`. 
 On Windows, you must specify a python interpreter: `C:\path\to\your\python.exe bin/kalite manage runserver --settings=kalite.project.settings.dev`
 
