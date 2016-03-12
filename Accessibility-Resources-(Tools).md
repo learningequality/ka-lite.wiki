@@ -3,6 +3,9 @@
 ### Accessibility Color Wheel  
 **[http://gmazzocato.altervista.org/colorwheel/wheel.php](http://gmazzocato.altervista.org/colorwheel/wheel.php)**  
 Find an accessible color pair and compare contrast with simulation of three types of color deficiency: deuteranopia, protanopia and tritanopia.  
+### A11y Rocks Color Palette
+**[http://a11yrocks.com/colorPalette/](http://a11yrocks.com/colorPalette/)**  
+Tool helps you visualize a palette of colors with accessibility in mind. 
 ### CONTRAST-A-WEB
 **[http://dasplankton.de/ContrastA/](http://dasplankton.de/ContrastA/)**  
 Web application that allows users to experiment with color combinations, examine them under the aspect of accessibility guidelines and to create custom color palettes.
