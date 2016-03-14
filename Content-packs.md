@@ -34,7 +34,10 @@ A content pack may also have the following contents:
 As a transitionary release, 0.16 will have both `unpack_assessment_zip` and `retrievecontentpack`, to ensure that we have enough time for testing the installers. We have the following content packs available:
 
 - `en.zip`: the full content pack. Includes the content db, and assessment resources. About 500 MB in size.
-- `en-minimal.zip`: the minimal version of `en.zip`. Only includes the content db.
+- `en-minimal.zip`: the minimal version of `en.zip`. Only includes the content db. This can be downloaded by adding the `--minimal` flag to `retrievecontentpack`, like so:
+```
+bin/kalite manage retrievecontentpack download en --minimal
+```
 - `{fr,zh,pt-BR,de,etc.}.zip`: the various content packs, meant to replace 0.15's language packs. Includes the content db, interface catalog files, and subtitles.
 
 ## Migrating from `unpack_assessment_zip` to `retrievecontentpack`
