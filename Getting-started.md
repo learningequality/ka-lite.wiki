@@ -22,9 +22,9 @@ It's generally good practice to use [virtualenv](https://virtualenv.pypa.io/en/l
   5. Run `git fetch` and then `git checkout develop` to get you into the latest changes in KA Lite. See the note below on which branch to work on.
   6. To ensure you have the required packages:
      - [install pip](https://pypi.python.org/pypi/pip) if you don't have it already.
-     - Install the dependencies listed in requirements.txt: `pip install -r requirements.txt` and `pip install -r requirements_dev.txt`
+     - Install the Python dependencies: `pip install -r requirements.txt` and `pip install -r requirements_dev.txt`
      - [install node](http://nodejs.org/download/) if you don't have it already.
-     - Install the dependencies listed in packages.json: `npm install`
+     - Install the Node dependencies in packages.json: `npm install`
   7. Run `bin/kalite manage setup --username=admin --password=pass --noinput`
   8. Run `bin/kalite manage retrievecontentpack download en`.
   9. Run `node build.js --debug`.
