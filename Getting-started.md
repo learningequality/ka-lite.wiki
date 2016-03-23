@@ -19,7 +19,7 @@ It's generally good practice to use [virtualenv](https://virtualenv.pypa.io/en/l
   2. In your console, type in `git clone git@github.com:$USERNAME/ka-lite.git` where $USERNAME is your github username.
   3. Once the cloning is done, run `cd ka-lite`.
   4. Add the upstream remote so you can pull in the most recent changes: `git remote add upstream git@github.com:learningequality/ka-lite.git`
-  5. Run `git checkout develop` to get you into the latest changes in KA Lite. See the note below on which branch to work on.
+  5. Run `git fetch` and then `git checkout develop` to get you into the latest changes in KA Lite. See the note below on which branch to work on.
   6. To ensure you have the required packages:
      - [install pip](https://pypi.python.org/pypi/pip) if you don't have it already.
      - Install the dependencies listed in requirements.txt: `pip install -r requirements.txt` and `pip install -r requirements_dev.txt`
