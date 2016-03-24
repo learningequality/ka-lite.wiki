@@ -13,14 +13,19 @@ You'll need git, Python 2.7.x, [pip](https://pypi.python.org/pypi/pip), and Node
 
 ### Checking out the Code
 
- * Fork the [KA-Lite repo](https://github.com/learningequality/ka-lite).
- * Clone your fork to your local computer. In your console, use one of these commands with $USERNAME replaced by your GitHub username:
-  * `git clone git@github.com:$USERNAME/ka-lite.git` (if using SSH, make sure you [register your SSH keys on GitHub](https://help.github.com/articles/generating-ssh-keys/)
-  * `git clone https://github.com/$USERNAME/ka-lite.git` (if using HTTPS)
- * Run `cd ka-lite` to change into the newly cloned directory
- * Add the upstream remote so you can pull in the most recent changes:
-  * `git remote add upstream git@github.com:learningequality/ka-lite.git`
- * Run `git fetch` and then `git checkout develop` to get you into the latest changes in KA Lite. (See the note below for more about branches)
+Fork the [KA-Lite repo](https://github.com/learningequality/ka-lite).
+
+Then, clone your fork to your local computer. To do this, you can use one of these commands with `$USERNAME` replaced by your GitHub username:
+  * if using SSH - `git clone git@github.com:$USERNAME/ka-lite.git` (make sure you [register your SSH keys on GitHub](https://help.github.com/articles/generating-ssh-keys/)
+  * if using HTTPS - `git clone https://github.com/$USERNAME/ka-lite.git`
+
+Then:
+
+    cd ka-lite  # change into the newly cloned directory
+    git remote add upstream git@github.com:learningequality/ka-lite.git  # Add the upstream
+    git fetch
+    git checkout develop
+
 
 ### Install Dependencies
 
@@ -64,7 +69,7 @@ There won't be any content (like videos or exercises) until you add a [content p
 To run in development mode, run `./bin/kalite manage runserver --settings=kalite.project.settings.dev`. 
 On Windows, you must specify a python interpreter: `C:\path\to\your\python.exe bin/kalite manage runserver --settings=kalite.project.settings.dev`
 
-In case you want to access your development server from another IP in the network, you need to add an additional argument: `bin/kalite manage runserver 0.0.0.0:8008 --settings=kalite.project.settings.dev` 
+In case you want to access your development server from another IP in the network, you need to add an additional argument: `./bin/kalite manage runserver 0.0.0.0:8008 --settings=kalite.project.settings.dev` 
 
 
 ## Which branch should I work on?
@@ -77,15 +82,19 @@ When we get close to releasing a new stable version of KA Lite, we generally for
 
 To generate sample Learner and Facility data to help you test KA Lite features, run the `generaterealdata` management command from the command line:  
 
-```bin/kalite manage generaterealdata``` 
+
+    ./bin/kalite manage generaterealdata
+
 
 ## Adding content packs 
 
-- If you skipped the step for adding content packs during install, run the following command (beware it can take a while, zip size is over 500Mb):  
- 
-`bin/kalite manage retrievecontentpack download en`  
+In the steps above, we downloaded just a minimal content pack. To get more content, run
 
-- You can alternatively download the zip file from http://pantry.learningequality.org/downloads/ka-lite/0.16/content/contentpacks/en.zip and unpack it locally by running `bin/kalite manage retrievecontentpack local en <path to zip>`
+    ./bin/kalite manage retrievecontentpack download en
+
+_Warning: more than 500MB will be downloaded._
+ 
+You can alternatively download the zip file from http://pantry.learningequality.org/downloads/ka-lite/0.16/content/contentpacks/en.zip and unpack it locally by running `./bin/kalite manage retrievecontentpack local en <path to zip>`
 
 
 ## Getting your changes back into KA Lite
