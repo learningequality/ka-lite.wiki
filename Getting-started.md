@@ -48,7 +48,7 @@ KA-Lite uses `npm` to retrieve client-side javascript dependencies. To install t
 npm install
 ```
 
-If you see a few errors here, it's most likely okay.
+If you see a few errors here related to the `esprima` or `jquery-sparkline` packages, it's okay.
 
 ### Setup Installation
 
@@ -57,8 +57,8 @@ Run these commands to initialize the databases:
 ```bash
 ./bin/kalite manage setup --username=admin --password=pass --noinput
 ./bin/kalite manage retrievecontentpack download en --minimal
-./bin/kalite manage collectstatic
 node build.js --debug
+./bin/kalite manage collectstatic
 ```
 
 Notes:
