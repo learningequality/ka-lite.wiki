@@ -21,10 +21,12 @@ Then, clone your fork to your local computer. To do this, you can use one of the
 
 Then:
 
-    cd ka-lite  # change into the newly cloned directory
-    git remote add upstream git@github.com:learningequality/ka-lite.git  # Add the upstream
-    git fetch
-    git checkout develop
+```bash
+cd ka-lite  # change into the newly cloned directory
+git remote add upstream git@github.com:learningequality/ka-lite.git  # Add the upstream
+git fetch
+git checkout develop
+```
 
 
 ### Install Dependencies
@@ -35,12 +37,16 @@ If you're using `virtualenv`, [create a new virtual environment and activate it]
 
 To install the Python dependencies, make sure you're in the `ka-lite` directory and run:
 
-    pip install -r requirements.txt
-    pip install -r requirements_dev.txt
+```bash
+pip install -r requirements.txt
+pip install -r requirements_dev.txt
+```
 
 KA-Lite uses `npm` to retrieve client-side javascript dependencies. To install these dependencies, run:
 
-    npm install
+```bash
+npm install
+```
 
 If you see a few errors here, it's most likely okay.
 
@@ -48,10 +54,12 @@ If you see a few errors here, it's most likely okay.
 
 Run these commands to initialize the databases:
 
-    ./bin/kalite manage setup --username=admin --password=pass --noinput
-    ./bin/kalite manage retrievecontentpack download en --minimal
-    ./bin/kalite manage collectstatic
-    node build.js --debug
+```bash
+./bin/kalite manage setup --username=admin --password=pass --noinput
+./bin/kalite manage retrievecontentpack download en --minimal
+./bin/kalite manage collectstatic
+node build.js --debug
+```
 
 Notes:
 
@@ -83,14 +91,18 @@ When we get close to releasing a new stable version of KA Lite, we generally for
 To generate sample Learner and Facility data to help you test KA Lite features, run the `generaterealdata` management command from the command line:  
 
 
-    ./bin/kalite manage generaterealdata
+```bash
+./bin/kalite manage generaterealdata
+```
 
 
 ## Adding content packs 
 
 In the steps above, we downloaded just a minimal content pack. To get more content, run
 
-    ./bin/kalite manage retrievecontentpack download en
+```bash
+./bin/kalite manage retrievecontentpack download en
+```
 
 _Warning: more than 500MB will be downloaded._
  
