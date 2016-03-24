@@ -8,7 +8,7 @@ If you would like to learn more about using Git, try this [tutorial](https://pco
 
 ### Prerequisites
 
-You'll need git, Python 2.7.x, [pip](https://pypi.python.org/pypi/pip), and Node.js installed.
+You'll need git, Python 2.7.x, [pip](https://pypi.python.org/pypi/pip), and Node.js 0.12 or higher installed.
 
 
 ### Checking out the Code
