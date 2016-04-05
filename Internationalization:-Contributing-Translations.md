@@ -2,7 +2,7 @@
 
 As of release 0.11.1 on March 13, 2014, KA Lite supports internationalization! ([Read more...](https://learningequality.org/blog/2014/i18n-released/))
 
-We release a "language pack" for a language once a sufficient portion of the content (videos and user interface) have been translated, and in order to read those thresholds we need your help!
+We release a "language pack" for a language once a sufficient portion of the content (videos and user interface) have been translated, and in order to reach those thresholds we need your help!
 
 There are two aspects to translation of KA Lite:
 - Translating the KA content itself (dubbing videos, subtitling, and translating titles/descriptions). This is done [through Khan Academy](https://www.khanacademy.org/contribute). Only videos that are included on official Khan Academy YouTube language channels, and mapped to their English counterparts in Khan Academy's API, will be included in KA Lite. 
